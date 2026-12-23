@@ -315,6 +315,18 @@
                 android:key="choose_network_key"
                 android:title="@string/choose_network_title"
                 settings:controller="com.android.settings.network.telephony.gsm.OpenNetworkSelectPagePreferenceController"/>
+
+            <SwitchPreferenceCompat
+                android:key="force_lte_ca"
+                android:title="@string/force_lte_ca_title"
+                android:summary="@string/force_lte_ca_summary"/>
+
+            <SwitchPreferenceCompat
+                android:key="smart_5g"
+                android:title="@string/smart_5g_title"
+                android:persistent="false"
+                android:summary="@string/smart_5g_summary"
+                settings:controller="com.android.settings.network.telephony.Smart5gPreferenceController"/>
         </PreferenceCategory>
 
         <com.android.settingslib.widget.UntitledPreferenceCategory
@@ -368,7 +380,6 @@
             settings:searchable="false"
             settings:controller="com.android.settings.security.simprotection.MobileNetworkProtectSimPreferenceController"
             android:fragment="com.android.settings.security.simprotection.ProtectSimPrimaryScreenFragment"/>
-
     </PreferenceCategory>
 
     <com.android.settingslib.widget.UntitledPreferenceCategory android:order="20">

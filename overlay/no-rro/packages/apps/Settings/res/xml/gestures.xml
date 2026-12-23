@@ -37,18 +37,25 @@
         settings:controller="com.android.settings.gestures.DoubleTwistPreferenceController"/>
 
     <Preference
-        android:key="gesture_tap_screen_input_summary"
+        android:key="gesture_double_tap_screen_to_sleep_summary"
+        android:title="@string/double_tap_screen_to_sleep_title"
+        android:fragment="com.android.settings.gestures.DoubleTapScreenToSleepSettings"
+        settings:searchable="false"
+        settings:controller="com.android.settings.gestures.DoubleTapScreenToSleepPreferenceController"/>
+
+    <com.android.settingslib.PrimarySwitchPreference
+        android:key="gesture_tap"
         android:title="@string/ambient_display_tap_screen_title"
         android:fragment="com.android.settings.gestures.TapScreenGestureSettings"
         settings:searchable="false"
         settings:controller="com.android.settings.gestures.TapScreenGesturePreferenceController"/>
 
     <Preference
-        android:key="gesture_double_tap_screen_to_sleep_summary"
-        android:title="@string/double_tap_screen_to_sleep_title"
-        android:fragment="com.android.settings.gestures.DoubleTapScreenToSleepSettings"
-        settings:searchable="false"
-        settings:controller="com.android.settings.gestures.DoubleTapScreenToSleepPreferenceController"/>
+        android:key="double_tap"
+        android:title="@string/doze_double_tap_title"
+        android:fragment="com.android.settings.gestures.DoubleTapAmbientSettings"
+        settings:controller="com.android.settings.gestures.DoubleTapAmbientSettingsPreferenceController"
+        settings:userRestriction="no_ambient_display"/>
 
     <Preference
         android:key="gesture_double_tap_screen_input_summary"
@@ -57,7 +64,7 @@
         settings:searchable="false"
         settings:controller="com.android.settings.gestures.DoubleTapScreenPreferenceController"/>
 
-    <Preference
+    <com.android.settingslib.PrimarySwitchPreference
         android:key="gesture_pick_up_input_summary"
         android:title="@string/ambient_display_pickup_title"
         android:fragment="com.android.settings.gestures.PickupGestureSettings"

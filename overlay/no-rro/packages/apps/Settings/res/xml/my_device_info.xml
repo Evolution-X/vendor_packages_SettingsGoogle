@@ -94,6 +94,17 @@
         android:selectable="false"
         android:title="@string/my_device_info_device_details_category_title">
 
+        <!-- Radio info -->
+        <Preference
+            android:key="radio_info_settings"
+            android:order="6"
+            android:title="@string/radio_info_title"
+            settings:isPreferenceVisible="@bool/config_show_sim_info">
+            <intent android:action="android.intent.action.MAIN"
+                    android:targetPackage="com.android.phone"
+                    android:targetClass="com.android.phone.settings.RadioInfo"/>
+        </Preference>
+
         <!-- SIM status -->
         <Preference
             android:key="sim_status"
@@ -175,11 +186,19 @@
         <!-- Battery information -->
         <Preference
             android:key="battery_info"
-            android:order="45"
+            android:order="46"
             android:title="@string/battery_info"
             android:fragment="com.android.settings.deviceinfo.batteryinfo.BatteryInfoFragment"
             settings:keywords="@string/keywords_battery_info"
             settings:controller="com.android.settings.deviceinfo.batteryinfo.BatteryInfoPreferenceController"/>
+
+        <!-- Device deep sleep time -->
+        <Preference
+            android:key="sleep_time"
+            android:order="45"
+            android:title="@string/status_sleep_time"
+            android:summary="@string/summary_placeholder"
+            android:selectable="false"/>
     </PreferenceCategory>
 
     <PreferenceCategory
@@ -248,5 +267,4 @@
             android:title="@string/fcc_equipment_id"
             android:summary="@string/summary_placeholder"/>
     </PreferenceCategory>
-
 </PreferenceScreen>
