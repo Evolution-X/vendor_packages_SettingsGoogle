@@ -141,7 +141,7 @@ public class BatterySettingsFeatureProviderGoogleImpl extends BatterySettingsFea
 
     @Override
     public boolean isManufactureDateAvailable(Context context, long manufactureDateMs) {
-        return manufactureDateMs > 0;
+        return manufactureDateMs > DEFAULT_FIRST_USE_DATE_MS;
     }
 
     @Override
