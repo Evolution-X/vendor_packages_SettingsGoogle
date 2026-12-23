@@ -80,6 +80,10 @@ public class FaceEnrollTrampoline extends FragmentActivity {
             return;
         }
         mNextLaunched = true;
+        if (!isPixel()) {
+            startEnrollActivity(mExtras);
+            return;
+        }
         if (Build.IS_ENG || Build.IS_USERDEBUG) {
             if (new FaceEnrollOverlayLauncher(this).maybeLaunchOverlayParticipationFlow(mExtras)) {
                 return;
@@ -93,12 +97,18 @@ public class FaceEnrollTrampoline extends FragmentActivity {
         startEnrollActivity(mExtras);
     }
 
+    private static boolean isPixel() {
+        return "Google".equals(Build.MANUFACTURER);
+    }
+
     private void startEnrollActivity(Intent intent) {
         final Intent target;
         boolean useTrafficLight =
                 getResources().getBoolean(R.bool.config_face_enroll_use_traffic_light);
         if (!useTrafficLight) {
-            target = new Intent(this, FaceEnrollEnrolling.class);
+            target = new Intent(this, isPixel()
+                    ? FaceEnrollEnrolling.class
+                    : com.android.settings.biometrics.face.FaceEnrollEnrolling.class);
         } else {
             target =
                     new Intent(

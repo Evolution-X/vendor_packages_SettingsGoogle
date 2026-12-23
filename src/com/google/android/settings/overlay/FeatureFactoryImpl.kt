@@ -7,6 +7,8 @@ package com.google.android.settings.overlay
 import android.app.AppGlobals
 import android.content.Context
 import com.android.settings.R
+import com.android.settings.biometrics.face.FaceFeatureProvider
+import com.android.settings.biometrics.face.FaceFeatureProviderImpl
 import com.android.settings.overlay.SurveyFeatureProvider
 import com.android.settingslib.spaprivileged.framework.common.devicePolicyManager
 import com.google.android.settings.accessibility.AccessibilityFeedbackFeatureProviderGoogleImpl
@@ -104,7 +106,14 @@ abstract class FeatureFactoryImpl : com.android.settings.overlay.FeatureFactoryI
         BiometricsFeatureProviderGoogleImpl(appContext)
     }
 
-    override val faceFeatureProvider by lazy { FaceFeatureProviderGoogleImpl() }
+    // The Google screens are for the face HAL of Pixels, other devices use the ones of Settings.
+    override val faceFeatureProvider: FaceFeatureProvider by lazy {
+        if (android.os.Build.MANUFACTURER == "Google") {
+            FaceFeatureProviderGoogleImpl()
+        } else {
+            FaceFeatureProviderImpl(appContext)
+        }
+    }
 
     override val fingerprintFeatureProvider by lazy { FingerprintFeatureProviderGoogleImpl() }
 
