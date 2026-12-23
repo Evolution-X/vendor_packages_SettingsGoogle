@@ -41,7 +41,8 @@
     <!-- Biometrics -->
     <permission
         android:name="com.google.android.settings.biometrics.face.POSTURE_GUIDANCE"
-        android:protectionLevel="signature|privileged"/>
+        android:protectionLevel="signature|privileged"
+        tools:replace="android:protectionLevel"/>
 
     <!-- Vibration -->
     <permission
@@ -490,7 +491,8 @@
             android:exported="true"
             android:permission="com.google.android.settings.biometrics.face.POSTURE_GUIDANCE"
             android:screenOrientation="nosensor"
-            android:theme="@style/GlifV4Theme.DayNight">
+            android:theme="@style/GlifV4Theme.DayNight"
+            tools:replace="android:theme">
             <intent-filter>
                 <action android:name="com.google.android.settings.action.CONFIRM_FACE_ENROLLMENT"/>
                 <category android:name="android.intent.category.DEFAULT"/>
