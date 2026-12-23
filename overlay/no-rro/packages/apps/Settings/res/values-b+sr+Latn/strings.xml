@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Npr. Jovanov Pixel.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Dodirnite da biste podesili lice</string>
 
@@ -160,7 +157,7 @@
     <string name="battery_advance_info_menu">Rezimei potrošnje baterije</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Potrošnja baterije i vreme ispred ekrana se ne mere dok se telefon puni.\nUobičajeno trajanje baterije se izračunava na osnovu aktivnosti u poslednjih 14 dana.\nSistemske aplikacije predstavljaju osnovni softver za Pixel i ne mogu da se isključe. Da bismo pojednostavili, rezimei obuhvataju samo aplikacije koje aktivno koristite.</string>
+    <string name="battery_usage_screen_advance_footer">Potrošnja baterije i vreme ispred ekrana se ne mere dok se telefon puni.\nUobičajeno trajanje baterije se izračunava na osnovu aktivnosti u poslednjih 14 dana.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Uključite prilagodljivu bateriju</string>

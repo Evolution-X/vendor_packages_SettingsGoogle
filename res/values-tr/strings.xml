@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Bilgilendirici</string>
     <string name="battery_advance_info_positive_feedback_type_3">Anlaması kolay</string>
     <string name="battery_advance_info_positive_feedback_type_4">Faydalı işlemler</string>
-    <string name="battery_advance_info_settings_footer">Normal pil ömrü, son 14 gün içindeki etkinliğinize göre hesaplanır.\nSistem uygulamaları, Pixel cihazınız için gerekli yazılımlardır ve devre dışı bırakılamaz. Özetler yalnızca aktif olarak kullandığınız uygulamaları içerir.</string>
+    <string name="battery_advance_info_settings_footer">Normal pil ömrü, son 14 gün içindeki etkinliğinize göre hesaplanır.\nSistem uygulamaları, %1$s cihazınız için gerekli yazılımlardır ve devre dışı bırakılamaz. Özetler yalnızca aktif olarak kullandığınız uygulamaları içerir.</string>
     <string name="battery_advance_info_since_last_full_charge">Son tam şarjdan bu yana özet</string>
     <string name="battery_advance_info_update_action">Google Play Store\'da güncelleyin</string>
     <string name="battery_advance_info_version_error">Özeti görmek için %1$s uygulamasını güncelleyin</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Başınızı oka doğru çevirin</string>
     <string name="face_enrolling_turned_too_far">Başınızı daha az çevirin</string>
     <string name="fast_pair_device_not_found_dialog_title">Bağlanamadı</string>
-    <string name="fast_pair_device_not_found_other_device_description">Bu cihazı Pixel telefonunuza yaklaştırıp tekrar deneyin.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Kulaklık kılıfını açıp Pixel telefonunuza yaklaştırın ve tekrar deneyin.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Bu cihazı %1$s telefonunuza yaklaştırıp tekrar deneyin.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Kulaklık kılıfını açıp %1$s telefonunuza yaklaştırın ve tekrar deneyin.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Parmak izi ayarla</string>
     <string name="firmware_update_accessory_version_number_title">Aksesuar donanım yazılımı</string>
     <string name="firmware_update_status_category">Cihazın donanım yazılımı durumu</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Güncellemeler denetleniyor…</string>
     <string name="software_update_banner_up_to_date">Cihazınız güncel</string>
     <string name="software_update_banner_update_available">Güncellemeler var</string>
-    <string name="software_update_can_be_updated_header">Pixel\'inizi daha da iyi hale getirin</string>
+    <string name="software_update_can_be_updated_header">%1$s\'inizi daha da iyi hale getirin</string>
     <string name="software_update_detail_indication_1_update_available">1 güncelleme var</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d güncelleme var</string>
     <string name="software_update_detail_indication_action_required">İşlem gerekli</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Pixel\'inizi güncel tutun</string>
     <string name="software_update_pending_update_summary">Güncelleme bekleniyor</string>
     <string name="software_update_unknown_state_summary">Daha sonra tekrar kontrol edin</string>
-    <string name="software_update_up_to_date_header">Pixel\'iniz güncel durumda</string>
+    <string name="software_update_up_to_date_header">%1$s\'iniz güncel durumda</string>
     <string name="software_update_up_to_date_summary">Güncel</string>
     <string name="software_update_up_to_specific_date_summary">%1$s olarak güncellendi</string>
     <string name="software_update_update_available_summary">Güncelleme var</string>

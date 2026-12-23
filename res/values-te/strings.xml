@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">విశ్లేషణాత్మకంగా ఉంది</string>
     <string name="battery_advance_info_positive_feedback_type_3">అర్థం చేసుకోవడానికి సులభంగా ఉంది</string>
     <string name="battery_advance_info_positive_feedback_type_4">ఉపయోగకరమైన చర్యలు</string>
-    <string name="battery_advance_info_settings_footer">గత 14 రోజుల్లో మీ యాక్టివిటీ ఆధారంగా సాధారణ బ్యాటరీ లైఫ్‌ను లెక్కిస్తారు.\nమీ Pixel కోసం సిస్టమ్ యాప్‌లనేవి చాలా అవసరమైన సాఫ్ట్‌వేర్. వాటిని ఆఫ్ చేయడం సాధ్యం కాదు. సింప్లిఫై చేయడానికి, మీరు యాక్టివ్‌గా వాడే యాప్‌ల వివరాలను మాత్రమే ఈ సమ్మరీలు (సారాంశాలు) చూపిస్తాయి.</string>
+    <string name="battery_advance_info_settings_footer">గత 14 రోజుల్లో మీ యాక్టివిటీ ఆధారంగా సాధారణ బ్యాటరీ లైఫ్‌ను లెక్కిస్తారు.\nమీ %1$s కోసం సిస్టమ్ యాప్‌లనేవి చాలా అవసరమైన సాఫ్ట్‌వేర్. వాటిని ఆఫ్ చేయడం సాధ్యం కాదు. సింప్లిఫై చేయడానికి, మీరు యాక్టివ్‌గా వాడే యాప్‌ల వివరాలను మాత్రమే ఈ సమ్మరీలు (సారాంశాలు) చూపిస్తాయి.</string>
     <string name="battery_advance_info_since_last_full_charge">చివరిసారి పూర్తిగా ఛార్జ్ చేసినప్పటి నుండి సారాంశం</string>
     <string name="battery_advance_info_update_action">Google Play Storeలో అప్‌డేట్ చేయండి</string>
     <string name="battery_advance_info_version_error">సారాంశాన్ని చూడటానికి %1$s యాప్‌ను అప్‌డేట్ చేయండి</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">మీ తలను బాణం దిశగా తిప్పండి</string>
     <string name="face_enrolling_turned_too_far">తల కొద్దిగా తిప్పండి</string>
     <string name="fast_pair_device_not_found_dialog_title">కనెక్ట్ చేయడం విఫలమైంది</string>
-    <string name="fast_pair_device_not_found_other_device_description">ఈ డివైజ్‌ను మీ Pixel ఫోన్‌కు దగ్గరగా ఉంచి, ఆపై ట్రై చేయండి.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">ఇయర్‌బడ్స్ కేస్ తెరిచి, దాన్ని మీ Pixel ఫోన్‌కు దగ్గరగా ఉంచి, ఆపై మళ్లీ ట్రై చేయండి.</string>
+    <string name="fast_pair_device_not_found_other_device_description">ఈ డివైజ్‌ను మీ %1$s ఫోన్‌కు దగ్గరగా ఉంచి, ఆపై ట్రై చేయండి.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">ఇయర్‌బడ్స్ కేస్ తెరిచి, దాన్ని మీ %1$s ఫోన్‌కు దగ్గరగా ఉంచి, ఆపై మళ్లీ ట్రై చేయండి.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">వేలిముద్రను సెటప్ చేయండి</string>
     <string name="firmware_update_accessory_version_number_title">యాక్సెసరీ ఫర్మ్‌వేర్</string>
     <string name="firmware_update_status_category">పరికర ఫర్మ్‌వేర్ స్టేటస్</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">అప్‌డేట్‌ల కోసం చెక్ చేస్తోంది…</string>
     <string name="software_update_banner_up_to_date">మీ డివైజ్ అప్‌డేట్ అయ్యి ఉంది</string>
     <string name="software_update_banner_update_available">అప్‌డేట్‌లు అందుబాటులో ఉన్నాయి</string>
-    <string name="software_update_can_be_updated_header">మీ Pixelను మరింత మెరుగుపరచండి</string>
+    <string name="software_update_can_be_updated_header">మీ %1$sను మరింత మెరుగుపరచండి</string>
     <string name="software_update_detail_indication_1_update_available">1 అప్‌డేట్ అందుబాటులో ఉంది</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d అప్‌డేట్‌లు అందుబాటులో ఉన్నాయి</string>
     <string name="software_update_detail_indication_action_required">మీరు పూర్తి చేయాల్సిన చర్య</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">మీ Pixelను అప్‌డేట్ చేసి ఉంచండి</string>
     <string name="software_update_pending_update_summary">పెండింగ్‌లో ఉన్న అప్‌డేట్</string>
     <string name="software_update_unknown_state_summary">తర్వాత మళ్లీ చెక్ చేయండి</string>
-    <string name="software_update_up_to_date_header">మీ Pixel అప్‌డేట్ అయ్యి ఉంది</string>
+    <string name="software_update_up_to_date_header">మీ %1$s అప్‌డేట్ అయ్యి ఉంది</string>
     <string name="software_update_up_to_date_summary">అప్‌డేట్ అయ్యి ఉంది</string>
     <string name="software_update_up_to_specific_date_summary">%1$s తేదీన అప్‌డేట్ చేయబడింది</string>
     <string name="software_update_update_available_summary">అప్‌డేట్ అందుబాటులో ఉంది</string>

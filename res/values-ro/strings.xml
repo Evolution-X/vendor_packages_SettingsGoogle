@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Utile</string>
     <string name="battery_advance_info_positive_feedback_type_3">Ușor de înțeles</string>
     <string name="battery_advance_info_positive_feedback_type_4">Acțiuni utile</string>
-    <string name="battery_advance_info_settings_footer">Autonomia obișnuită se calculează pe baza activității tale din ultimele 14 zile.\nAplicațiile de sistem sunt programe software esențiale pentru dispozitivul Pixel și nu pot fi dezactivate. Pentru simplificare, rezumatele includ doar aplicațiile pe care le folosești în mod activ.</string>
+    <string name="battery_advance_info_settings_footer">Autonomia obișnuită se calculează pe baza activității tale din ultimele 14 zile.\nAplicațiile de sistem sunt programe software esențiale pentru dispozitivul %1$s și nu pot fi dezactivate. Pentru simplificare, rezumatele includ doar aplicațiile pe care le folosești în mod activ.</string>
     <string name="battery_advance_info_since_last_full_charge">Rezumat de la ultima încărcare completă</string>
     <string name="battery_advance_info_update_action">Actualizează în Magazinul Google Play</string>
     <string name="battery_advance_info_version_error">Actualizează aplicația %1$s pentru a vedea rezumatul</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Întoarce-ți capul înspre săgeată</string>
     <string name="face_enrolling_turned_too_far">Rotește-ți capul mai puțin</string>
     <string name="fast_pair_device_not_found_dialog_title">Nu s-a realizat conectarea</string>
-    <string name="fast_pair_device_not_found_other_device_description">Mută dispozitivul aproape de telefonul Pixel și încearcă din nou.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Deschide carcasa căștilor și apropie-o de telefonul Pixel, apoi încearcă din nou.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Mută dispozitivul aproape de telefonul %1$s și încearcă din nou.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Deschide carcasa căștilor și apropie-o de telefonul %1$s, apoi încearcă din nou.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Configurează amprenta</string>
     <string name="firmware_update_accessory_version_number_title">Firmware pentru accesorii</string>
     <string name="firmware_update_status_category">Starea firmware-ului dispozitivului</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Se caută actualizări…</string>
     <string name="software_update_banner_up_to_date">Dispozitivul este actualizat</string>
     <string name="software_update_banner_update_available">Actualizări disponibile</string>
-    <string name="software_update_can_be_updated_header">Optimizează-ți dispozitivul Pixel</string>
+    <string name="software_update_can_be_updated_header">Optimizează-ți dispozitivul %1$s</string>
     <string name="software_update_detail_indication_1_update_available">O actualizare disponibilă</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d actualizări disponibile</string>
     <string name="software_update_detail_indication_action_required">Acțiune necesară</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Menține dispozitivul Pixel actualizat</string>
     <string name="software_update_pending_update_summary">Actualizare în așteptare</string>
     <string name="software_update_unknown_state_summary">Verifică din nou mai târziu</string>
-    <string name="software_update_up_to_date_header">Dispozitivul Pixel este actualizat</string>
+    <string name="software_update_up_to_date_header">Dispozitivul %1$s este actualizat</string>
     <string name="software_update_up_to_date_summary">Actualizat</string>
     <string name="software_update_up_to_specific_date_summary">Actualizat pe %1$s</string>
     <string name="software_update_update_available_summary">Actualizare disponibilă</string>

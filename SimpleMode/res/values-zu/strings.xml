@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Kuvaliwe / Yenza uhlaka lwesikrini lube lula futhi wenze umbhalo ufundeke kalula</string>
     <string name="simple_mode_on_summary">Kuvuliwe / Yenza lube lula uhlaka lwesikrini futhi wenze umbhalo ufundeke kalula</string>
     <string name="simple_mode_summary">Thuthukisa ukufaneleka kombhalo, futhi wenze lula uhlaka lwesikrini nokufuna</string>
-    <string name="simple_mode_suw_description">Ukuze uthole umklamo ohlanzekile kanye nohlelo lokucathuliswa olulula, iPixel ingadawuniloda ngokuzenzakalelayo ama-app abalulekile kanye namawijethi, ithuthukise uhlaka lwesikrini, ilungise ifonti, kanye nokuningi</string>
+    <string name="simple_mode_suw_description">Ukuze uthole umklamo ohlanzekile kanye nohlelo lokucathuliswa olulula, i%1$s ingadawuniloda ngokuzenzakalelayo ama-app abalulekile kanye namawijethi, ithuthukise uhlaka lwesikrini, ilungise ifonti, kanye nokuningi</string>
     <string name="simple_mode_suw_done_button">Kwenziwe</string>
     <string name="simple_mode_switch_title">Sebenzisa Ukubuka Okulula</string>
     <string name="simple_mode_title">Ukubuka Okulula</string>

@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">ปิด/ปรับเลย์เอาต์หน้าจอและทำให้ข้อความอ่านง่ายขึ้น</string>
     <string name="simple_mode_on_summary">เปิด/ปรับเลย์เอาต์หน้าจอและทำให้ข้อความอ่านง่ายขึ้น</string>
     <string name="simple_mode_summary">ปรับปรุงข้อความให้อ่านง่ายขึ้น รวมถึงลดความซับซ้อนของเลย์เอาต์หน้าจอและการไปยังส่วนต่างๆ</string>
-    <string name="simple_mode_suw_description">Pixel สามารถดาวน์โหลดแอปและวิดเจ็ตที่จำเป็นโดยอัตโนมัติ เพิ่มประสิทธิภาพเลย์เอาต์หน้าจอ ปรับแบบอักษร และอื่นๆ เพื่อการออกแบบที่ดูสะอาดตาและการเริ่มต้นใช้งานที่เรียบง่าย</string>
+    <string name="simple_mode_suw_description">%1$s สามารถดาวน์โหลดแอปและวิดเจ็ตที่จำเป็นโดยอัตโนมัติ เพิ่มประสิทธิภาพเลย์เอาต์หน้าจอ ปรับแบบอักษร และอื่นๆ เพื่อการออกแบบที่ดูสะอาดตาและการเริ่มต้นใช้งานที่เรียบง่าย</string>
     <string name="simple_mode_suw_done_button">เสร็จสิ้น</string>
     <string name="simple_mode_switch_title">ใช้มุมมองเรียบง่าย</string>
     <string name="simple_mode_title">มุมมองเรียบง่าย</string>

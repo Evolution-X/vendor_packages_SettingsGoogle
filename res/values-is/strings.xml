@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Veitir innsýn</string>
     <string name="battery_advance_info_positive_feedback_type_3">Skiljanlegt</string>
     <string name="battery_advance_info_positive_feedback_type_4">Gagnlegar aðgerðir</string>
-    <string name="battery_advance_info_settings_footer">Venjuleg rafhlöðuending er reiknuð út frá virkni þinni síðustu 14 daga.\nKerfisforrit eru nauðsynlegur hugbúnaður fyrir Pixel-tækið þitt og ekki er hægt að slökkva á þeim. Til einföldunar innihalda samantektir aðeins forrit sem þú notar í raun og veru.</string>
+    <string name="battery_advance_info_settings_footer">Venjuleg rafhlöðuending er reiknuð út frá virkni þinni síðustu 14 daga.\nKerfisforrit eru nauðsynlegur hugbúnaður fyrir %1$s-tækið þitt og ekki er hægt að slökkva á þeim. Til einföldunar innihalda samantektir aðeins forrit sem þú notar í raun og veru.</string>
     <string name="battery_advance_info_since_last_full_charge">Samantekt frá síðustu fullu hleðslu</string>
     <string name="battery_advance_info_update_action">Uppfæra í Google Play Store</string>
     <string name="battery_advance_info_version_error">Uppfærðu %1$s-forritið til að sjá samantekt</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Snúðu höfðinu í átt að örinni</string>
     <string name="face_enrolling_turned_too_far">Snúðu höfðinu aðeins minna</string>
     <string name="fast_pair_device_not_found_dialog_title">Ekki tókst að tengjast</string>
-    <string name="fast_pair_device_not_found_other_device_description">Færðu þetta tæki nær Pixel-símanum og reyndu aftur.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Opnaðu heyrnartólahulstrið, færðu það nær Pixel-símanum og reyndu aftur.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Færðu þetta tæki nær %1$s-símanum og reyndu aftur.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Opnaðu heyrnartólahulstrið, færðu það nær %1$s-símanum og reyndu aftur.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Setja upp fingrafar</string>
     <string name="firmware_update_accessory_version_number_title">Fastbúnaður aukahlutar</string>
     <string name="firmware_update_status_category">Fastbúnaðarstaða tækis</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Leitar að uppfærslum …</string>
     <string name="software_update_banner_up_to_date">Tækið er uppfært</string>
     <string name="software_update_banner_update_available">Uppfærslur í boði</string>
-    <string name="software_update_can_be_updated_header">Gerðu Pixel-tækið enn betra</string>
+    <string name="software_update_can_be_updated_header">Gerðu %1$s-tækið enn betra</string>
     <string name="software_update_detail_indication_1_update_available">1 uppfærsla í boði</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d uppfærslur í boði</string>
     <string name="software_update_detail_indication_action_required">Aðgerðar krafist</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Haltu Pixel-tækinu uppfærðu</string>
     <string name="software_update_pending_update_summary">Bíður uppfærslu</string>
     <string name="software_update_unknown_state_summary">Kíktu aftur seinna</string>
-    <string name="software_update_up_to_date_header">Pixel-tækið þitt er uppfært</string>
+    <string name="software_update_up_to_date_header">%1$s-tækið þitt er uppfært</string>
     <string name="software_update_up_to_date_summary">Uppfært</string>
     <string name="software_update_up_to_specific_date_summary">Uppfært %1$s</string>
     <string name="software_update_update_available_summary">Uppfærsla í boði</string>

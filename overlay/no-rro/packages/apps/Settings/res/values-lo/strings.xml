@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">ຕົວຢ່າງ: Pixel ຂອງ Joe.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">ແຕະເພື່ອຕັ້ງຄ່າໜ້າ</string>
 
@@ -154,7 +151,7 @@
     <string name="battery_advance_info_menu">ຂໍ້ມູນສະຫຼຸບການໃຊ້ແບັດເຕີຣີ</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">ລະບົບຈະບໍ່ວັດແທກການໃຊ້ແບັດເຕີຣີ ແລະ ເວລາໜ້າຈໍໃນລະຫວ່າງທີ່ກຳລັງສາກໂທລະສັບ.\nລະບົບຈະຄິດໄລ່ອາຍຸແບັດເຕີຣີຕາມປົກກະຕິໂດຍອີງຕາມການເຄື່ອນໄຫວໃນໄລຍະ 14 ມື້ທີ່ຜ່ານມາຂອງທ່ານ.\nແອັບຂອງລະບົບເປັນຊອບແວສຳຄັນສຳລັບ Pixel ຂອງທ່ານ ແລະ ບໍ່ສາມາດປິດໄດ້. ເພື່ອໃຫ້ເຂົ້າໃຈງ່າຍ, ສະຫຼຸບຈຶ່ງຮວມສະເພາະແອັບທີ່ທ່ານໃຊ້ຢູ່ເທົ່ານັ້ນ.</string>
+    <string name="battery_usage_screen_advance_footer">ລະບົບຈະບໍ່ວັດແທກການໃຊ້ແບັດເຕີຣີ ແລະ ເວລາໜ້າຈໍໃນລະຫວ່າງທີ່ກຳລັງສາກໂທລະສັບ.\nລະບົບຈະຄິດໄລ່ອາຍຸແບັດເຕີຣີຕາມປົກກະຕິໂດຍອີງຕາມການເຄື່ອນໄຫວໃນໄລຍະ 14 ມື້ທີ່ຜ່ານມາຂອງທ່ານ.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">ເປີດໃຊ້ແບັດເຕີຣີແບບປັບຕົວໄດ້</string>

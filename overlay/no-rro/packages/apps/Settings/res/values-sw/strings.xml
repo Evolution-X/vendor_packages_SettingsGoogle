@@ -6,9 +6,6 @@
     <!-- Button label for generic add action [CHAR LIMIT=20] -->
     <string name="add">Weka</string>
 
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Kwa mfano, Pixel ya Juma.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Gusa ili uweke mipangilio ya uso</string>
 
@@ -157,7 +154,7 @@
     <string name="battery_advance_info_menu">Mihtasari ya matumizi ya betri</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Data ya matumizi ya betri na muda wa kutumia kifaa haipimwi wakati simu inachaji.\nMuda wa kawaida wa matumizi ya betri hukokotolewa kulingana na shughuli zako za siku 14 zilizopita.\nProgramu za mfumo ni muhimu kwenye Pixel yako na haziwezi kuzimwa. Kwa kifupi, mihtasari inajumuisha tu programu unazotumia mara kwa mara.</string>
+    <string name="battery_usage_screen_advance_footer">Data ya matumizi ya betri na muda wa kutumia kifaa haipimwi wakati simu inachaji.\nMuda wa kawaida wa matumizi ya betri hukokotolewa kulingana na shughuli zako za siku 14 zilizopita.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Washa Betri Inayojirekebisha</string>

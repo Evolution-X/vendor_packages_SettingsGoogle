@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Bijvoorbeeld Pixel van Jan.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Tik om gezicht in te stellen</string>
 
@@ -151,7 +148,7 @@
     <string name="battery_advance_info_menu">Overzichten van batterijgebruik</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Batterijgebruik en schermtijd worden niet gemeten terwijl de telefoon wordt opgeladen.\nDe normale batterijduur wordt berekend op basis van je activiteit in de afgelopen 14 dagen.\nSysteem-apps zijn essentiële software voor je Pixel en kunnen niet worden uitgezet. Kort gezegd: de overzichten bevatten alleen de apps die je actief gebruikt.</string>
+    <string name="battery_usage_screen_advance_footer">Batterijgebruik en schermtijd worden niet gemeten terwijl de telefoon wordt opgeladen.\nDe normale batterijduur wordt berekend op basis van je activiteit in de afgelopen 14 dagen.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Aangepast batterijgebruik aanzetten</string>

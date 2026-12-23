@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Танымдық</string>
     <string name="battery_advance_info_positive_feedback_type_3">Түсіну оңай</string>
     <string name="battery_advance_info_positive_feedback_type_4">Әрекеттер пайдалы</string>
-    <string name="battery_advance_info_settings_footer">Әдеттегі батарея жұмысының ұзақтығы соңғы 14 күндегі әрекетіңізге сай есептеледі.\nЖүйелік қолданбалар Pixel құрылғыңыз үшін маңызды және оларды өшіру мүмкін емес. Қысқаша мазмұндар жалпы жиі пайдаланатын қолданбаңызды ғана қамтиды.</string>
+    <string name="battery_advance_info_settings_footer">Әдеттегі батарея жұмысының ұзақтығы соңғы 14 күндегі әрекетіңізге сай есептеледі.\nЖүйелік қолданбалар %1$s құрылғыңыз үшін маңызды және оларды өшіру мүмкін емес. Қысқаша мазмұндар жалпы жиі пайдаланатын қолданбаңызды ғана қамтиды.</string>
     <string name="battery_advance_info_since_last_full_charge">Соңғы толық зарядталған уақытынан бергі қорытынды</string>
     <string name="battery_advance_info_update_action">Google Play Store қызметінде жаңарту</string>
     <string name="battery_advance_info_version_error">Қорытындыны көру үшін %1$s қолданбасын жаңартыңыз.</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Басыңызды көрсеткіге қарай бұрыңыз.</string>
     <string name="face_enrolling_turned_too_far">Басыңызды аздап бұрыңыз.</string>
     <string name="fast_pair_device_not_found_dialog_title">Жалғанбады</string>
-    <string name="fast_pair_device_not_found_other_device_description">Бұл құрылғыны Pixel телефонына жақындатып, әрекетті қайталаңыз.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Құлақаспап қабын ашып, оны Pixel телефонына жақындатып, әрекетті қайталаңыз.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Бұл құрылғыны %1$s телефонына жақындатып, әрекетті қайталаңыз.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Құлақаспап қабын ашып, оны %1$s телефонына жақындатып, әрекетті қайталаңыз.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Саусақ ізін орнату</string>
     <string name="firmware_update_accessory_version_number_title">Аксессуар микробағдарламасы</string>
     <string name="firmware_update_status_category">Құрылғы микробағдарламасының күйі</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Жаңа нұсқалар тексеріліп жатыр…</string>
     <string name="software_update_banner_up_to_date">Құрылғыңыз жаңартылды.</string>
     <string name="software_update_banner_update_available">Жаңа нұсқалары бар.</string>
-    <string name="software_update_can_be_updated_header">Pixel-ді одан сайын жақсартыңыз</string>
+    <string name="software_update_can_be_updated_header">%1$s-ді одан сайын жақсартыңыз</string>
     <string name="software_update_detail_indication_1_update_available">1 жаңа нұсқа қолжетімді</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d жаңа нұсқа қолжетімді.</string>
     <string name="software_update_detail_indication_action_required">Әрекет қажет</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Pixel-ді жаңартып отырыңыз.</string>
     <string name="software_update_pending_update_summary">Жаңарту процесі орындалып жатыр</string>
     <string name="software_update_unknown_state_summary">Кейінірек тексеріп көріңіз.</string>
-    <string name="software_update_up_to_date_header">Pixel смартфоныңыз жаңартылған</string>
+    <string name="software_update_up_to_date_header">%1$s смартфоныңыз жаңартылған</string>
     <string name="software_update_up_to_date_summary">Жаңартылған</string>
     <string name="software_update_up_to_specific_date_summary">%1$s күніне дейін жаңартылды.</string>
     <string name="software_update_update_available_summary">Жаңа нұсқа қолжетімді</string>

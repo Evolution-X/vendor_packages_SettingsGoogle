@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Bermaklumat</string>
     <string name="battery_advance_info_positive_feedback_type_3">Mudah difahami</string>
     <string name="battery_advance_info_positive_feedback_type_4">Tindakan yang berguna</string>
-    <string name="battery_advance_info_settings_footer">Hayat bateri biasa dikira berdasarkan aktiviti anda sepanjang 14 hari yang lalu.\nApl sistem merupakan perisian penting untuk Pixel anda dan tidak boleh dimatikan. Untuk memudahkan, ringkasan hanya menyertakan apl yang anda gunakan secara aktif.</string>
+    <string name="battery_advance_info_settings_footer">Hayat bateri biasa dikira berdasarkan aktiviti anda sepanjang 14 hari yang lalu.\nApl sistem merupakan perisian penting untuk %1$s anda dan tidak boleh dimatikan. Untuk memudahkan, ringkasan hanya menyertakan apl yang anda gunakan secara aktif.</string>
     <string name="battery_advance_info_since_last_full_charge">Ringkasan sejak cas penuh terakhir</string>
     <string name="battery_advance_info_update_action">Kemaskinian dalam Google Play Store</string>
     <string name="battery_advance_info_version_error">Kemas kinikan apl %1$s untuk melihat ringkasan</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Pusingkan kepala anda ke arah anak panah</string>
     <string name="face_enrolling_turned_too_far">Pusingkan kepala kurang sedikit</string>
     <string name="fast_pair_device_not_found_dialog_title">Gagal menyambung</string>
-    <string name="fast_pair_device_not_found_other_device_description">Dekatkan peranti dengan telefon Pixel anda dan cuba lagi.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Buka bekas fon telinga dan dekatkan dengan telefon Pixel anda dan cuba lagi.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Dekatkan peranti dengan telefon %1$s anda dan cuba lagi.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Buka bekas fon telinga dan dekatkan dengan telefon %1$s anda dan cuba lagi.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Sediakan cap jari</string>
     <string name="firmware_update_accessory_version_number_title">Perisian tegar aksesori</string>
     <string name="firmware_update_status_category">Status perisian tegar peranti</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Menyemak kemaskinian…</string>
     <string name="software_update_banner_up_to_date">Peranti anda telah dikemaskinikan</string>
     <string name="software_update_banner_update_available">Kemaskinian tersedia</string>
-    <string name="software_update_can_be_updated_header">Kemas kinikan Pixel anda</string>
+    <string name="software_update_can_be_updated_header">Kemas kinikan %1$s anda</string>
     <string name="software_update_detail_indication_1_update_available">1 kemaskinian tersedia</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d kemaskinian tersedia</string>
     <string name="software_update_detail_indication_action_required">Tindakan diperlukan</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Pastikan Pixel anda telah dikemaskinikan</string>
     <string name="software_update_pending_update_summary">Kemaskinian belum selesai</string>
     <string name="software_update_unknown_state_summary">Semak lagi kemudian</string>
-    <string name="software_update_up_to_date_header">Pixel anda telah dikemaskinikan</string>
+    <string name="software_update_up_to_date_header">%1$s anda telah dikemaskinikan</string>
     <string name="software_update_up_to_date_summary">Terkini</string>
     <string name="software_update_up_to_specific_date_summary">Dikemaskinikan pada %1$s</string>
     <string name="software_update_update_available_summary">Kemaskinian tersedia</string>

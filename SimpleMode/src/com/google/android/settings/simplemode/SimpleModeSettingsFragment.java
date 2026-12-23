@@ -10,7 +10,9 @@ import android.content.Context;
 import android.content.Intent;
 import android.graphics.drawable.Drawable;
 import android.net.Uri;
+import android.os.Build;
 import android.os.Bundle;
+import android.os.SystemProperties;
 import android.view.LayoutInflater;
 import android.view.View;
 import android.view.ViewGroup;
@@ -57,7 +59,10 @@ public class SimpleModeSettingsFragment extends DashboardFragment {
                 (TopIntroPreference) findPreference("simple_mode_top_description");
         if (SimpleModeUtils.isCallingFromSUWEntryPoint(getActivity())) {
             topIntroPreference.setTitle(
-                    getContext().getString(R.string.simple_mode_suw_description));
+                    getContext()
+                            .getString(
+                                    R.string.simple_mode_suw_description,
+                                    SystemProperties.get("ro.product.marketname", Build.MODEL)));
         } else {
             topIntroPreference.setHyperlinkListener(v -> openLearnMorePage());
         }

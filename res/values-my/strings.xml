@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">သိကောင်းစရာများပေးသည်</string>
     <string name="battery_advance_info_positive_feedback_type_3">နားလည်ရလွယ်သည်</string>
     <string name="battery_advance_info_positive_feedback_type_4">လုပ်ဆောင်ချက်များ အသုံးဝင်သည်</string>
-    <string name="battery_advance_info_settings_footer">ပုံမှန်ဘက်ထရီသက်တမ်းကို သင်၏ နောက်ဆုံး ၁၄ ရက်တာ လုပ်ဆောင်ချက်ပေါ် အခြေခံ၍ တွက်ချက်သည်။\nစနစ်အက်ပ်များသည် သင့် Pixel အတွက် မရှိမဖြစ်လိုအပ်သော ဆော့ဖ်ဝဲဖြစ်ပြီး ပိတ်၍မရပါ။ ရိုးရှင်းစေရန် အနှစ်ချုပ်များတွင် သင်သုံးလေ့ရှိသော အက်ပ်များသာ ပါဝင်သည်။</string>
+    <string name="battery_advance_info_settings_footer">ပုံမှန်ဘက်ထရီသက်တမ်းကို သင်၏ နောက်ဆုံး ၁၄ ရက်တာ လုပ်ဆောင်ချက်ပေါ် အခြေခံ၍ တွက်ချက်သည်။\nစနစ်အက်ပ်များသည် သင့် %1$s အတွက် မရှိမဖြစ်လိုအပ်သော ဆော့ဖ်ဝဲဖြစ်ပြီး ပိတ်၍မရပါ။ ရိုးရှင်းစေရန် အနှစ်ချုပ်များတွင် သင်သုံးလေ့ရှိသော အက်ပ်များသာ ပါဝင်သည်။</string>
     <string name="battery_advance_info_since_last_full_charge">နောက်ဆုံးအကြိမ် အားအပြည့်သွင်းပြီးနောက် အနှစ်ချုပ်</string>
     <string name="battery_advance_info_update_action">Google Play Store တွင် အပ်ဒိတ်လုပ်ရန်</string>
     <string name="battery_advance_info_version_error">အနှစ်ချုပ်ကြည့်ရန် %1$s အက်ပ်ကို အပ်ဒိတ်လုပ်ပါ</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">သင့်ခေါင်းကို မြားဘက်သို့ လှည့်ပါ</string>
     <string name="face_enrolling_turned_too_far">ခေါင်းနည်းနည်း ပြန်လှည့်ပါ</string>
     <string name="fast_pair_device_not_found_dialog_title">ချိတ်ဆက်၍မရပါ</string>
-    <string name="fast_pair_device_not_found_other_device_description">ဤစက်ကို သင့် Pixel ဖုန်းအနီးသို့ရွှေ့ပြီး ထပ်စမ်းကြည့်ပါ။</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">နားကြပ်ဘူးဖွင့်ကာ သင့် Pixel ဖုန်းအနီးသို့ရွှေ့ပြီး ထပ်စမ်းကြည့်ပါ။</string>
+    <string name="fast_pair_device_not_found_other_device_description">ဤစက်ကို သင့် %1$s ဖုန်းအနီးသို့ရွှေ့ပြီး ထပ်စမ်းကြည့်ပါ။</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">နားကြပ်ဘူးဖွင့်ကာ သင့် %1$s ဖုန်းအနီးသို့ရွှေ့ပြီး ထပ်စမ်းကြည့်ပါ။</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">လက်ဗွေ ထည့်သွင်းရန်</string>
     <string name="firmware_update_accessory_version_number_title">တွဲဖက်ပစ္စည်း ဖာမ်းဝဲ</string>
     <string name="firmware_update_status_category">စက် ဖာမ်းဝဲ အခြေအနေ</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">အပ်ဒိတ်များကို စစ်ဆေးနေသည်…</string>
     <string name="software_update_banner_up_to_date">သင့်စက် အပ်ဒိတ်ဖြစ်ပါသည်</string>
     <string name="software_update_banner_update_available">အပ်ဒိတ်များ ရနိုင်ပါပြီ</string>
-    <string name="software_update_can_be_updated_header">သင့် Pixel ပိုကောင်းအောင်လုပ်ခြင်း</string>
+    <string name="software_update_can_be_updated_header">သင့် %1$s ပိုကောင်းအောင်လုပ်ခြင်း</string>
     <string name="software_update_detail_indication_1_update_available">အပ်ဒိတ် ၁ ခု ရနိုင်သည်</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">အပ်ဒိတ် %1$d ခုရနိုင်သည်</string>
     <string name="software_update_detail_indication_action_required">လုပ်ဆောင်ချက် လိုအပ်သည်</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">သင့် Pixel ကို အပ်ဒိတ်ဖြစ်အောင်ထားပါ</string>
     <string name="software_update_pending_update_summary">အပ်ဒိတ်လုပ်နေဆဲ</string>
     <string name="software_update_unknown_state_summary">နောက်မှထပ်စစ်ကြည့်ပါ</string>
-    <string name="software_update_up_to_date_header">သင့် Pixel အပ်ဒိတ်ဖြစ်ပါသည်</string>
+    <string name="software_update_up_to_date_header">သင့် %1$s အပ်ဒိတ်ဖြစ်ပါသည်</string>
     <string name="software_update_up_to_date_summary">အပ်ဒိတ်ဖြစ်နေသည်</string>
     <string name="software_update_up_to_specific_date_summary">%1$s တွင် အပ်ဒိတ်လုပ်လိုက်သည်</string>
     <string name="software_update_update_available_summary">အပ်ဒိတ် ရနိုင်သည်</string>

@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Полезная информация</string>
     <string name="battery_advance_info_positive_feedback_type_3">Понятная информация</string>
     <string name="battery_advance_info_positive_feedback_type_4">Полезные действия</string>
-    <string name="battery_advance_info_settings_footer">Обычное время работы от батареи рассчитывается на основе данных об активности за последние 14 дней.\nСистемные приложения необходимы для работы Pixel, поэтому их нельзя отключить. В сводках можно посмотреть сведения только по тем приложениям, которые вы часто используете.</string>
+    <string name="battery_advance_info_settings_footer">Обычное время работы от батареи рассчитывается на основе данных об активности за последние 14 дней.\nСистемные приложения необходимы для работы %1$s, поэтому их нельзя отключить. В сводках можно посмотреть сведения только по тем приложениям, которые вы часто используете.</string>
     <string name="battery_advance_info_since_last_full_charge">Сводные данные с момента последней полной зарядки</string>
     <string name="battery_advance_info_update_action">Обновить в Google Play</string>
     <string name="battery_advance_info_version_error">Чтобы посмотреть сводку, обновите приложение \"%1$s\".</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Поверните голову по направлению стрелки</string>
     <string name="face_enrolling_turned_too_far">Не отворачивайтесь так сильно.</string>
     <string name="fast_pair_device_not_found_dialog_title">Не удалось подключиться</string>
-    <string name="fast_pair_device_not_found_other_device_description">Поднесите это устройство ближе к телефону Pixel и повторите попытку.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Откройте чехол для наушников, поднесите его ближе к телефону Pixel и повторите попытку.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Поднесите это устройство ближе к телефону %1$s и повторите попытку.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Откройте чехол для наушников, поднесите его ближе к телефону %1$s и повторите попытку.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Добавить отпечаток</string>
     <string name="firmware_update_accessory_version_number_title">Встроенное ПО аксессуара</string>
     <string name="firmware_update_status_category">Статус встроенного ПО устройства</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Поиск обновлений…</string>
     <string name="software_update_banner_up_to_date">На устройстве установлена последняя версия ПО</string>
     <string name="software_update_banner_update_available">Доступны обновления</string>
-    <string name="software_update_can_be_updated_header">Сделайте Pixel ещё лучше</string>
+    <string name="software_update_can_be_updated_header">Сделайте %1$s ещё лучше</string>
     <string name="software_update_detail_indication_1_update_available">Доступно 1 обновление</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Доступно обновлений: %1$d</string>
     <string name="software_update_detail_indication_action_required">Требуется действие</string>

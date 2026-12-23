@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Izklopljeno / Poenostavitev postavitve zaslona in izboljšanje berljivosti besedila</string>
     <string name="simple_mode_on_summary">Vklopljeno / Poenostavitev postavitve zaslona in izboljšanje berljivosti besedila</string>
     <string name="simple_mode_summary">Izboljšajte berljivost besedila ter poenostavite postavitev zaslona in premikanje po njem</string>
-    <string name="simple_mode_suw_description">Za preglednejši videz in preprostejši začetek uporabe lahko Pixel samodejno prenese osnovne aplikacije in pripomočke, optimizira postavitev zaslona, prilagodi pisavo in drugo.</string>
+    <string name="simple_mode_suw_description">Za preglednejši videz in preprostejši začetek uporabe lahko %1$s samodejno prenese osnovne aplikacije in pripomočke, optimizira postavitev zaslona, prilagodi pisavo in drugo.</string>
     <string name="simple_mode_suw_done_button">Končano</string>
     <string name="simple_mode_switch_title">Uporabi Preprosti pogled</string>
     <string name="simple_mode_title">Preprosti pogled</string>

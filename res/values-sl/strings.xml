@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Omogoča dober vpogled</string>
     <string name="battery_advance_info_positive_feedback_type_3">Preprosto razumljivo</string>
     <string name="battery_advance_info_positive_feedback_type_4">Uporabna dejanja</string>
-    <string name="battery_advance_info_settings_footer">Običajni čas delovanja pri baterijskem napajanju se izračuna na podlagi vaše dejavnosti v zadnjih 14 dneh.\nSistemske aplikacije so nujna programska oprema za Pixel in jih ni mogoče izklopiti. Če poenostavimo, povzetki vključujejo samo aplikacije, ki jih aktivno uporabljate.</string>
+    <string name="battery_advance_info_settings_footer">Običajni čas delovanja pri baterijskem napajanju se izračuna na podlagi vaše dejavnosti v zadnjih 14 dneh.\nSistemske aplikacije so nujna programska oprema za %1$s in jih ni mogoče izklopiti. Če poenostavimo, povzetki vključujejo samo aplikacije, ki jih aktivno uporabljate.</string>
     <string name="battery_advance_info_since_last_full_charge">Povzetek od zadnje polne napolnjenosti</string>
     <string name="battery_advance_info_update_action">Posodobi v Trgovini Google Play</string>
     <string name="battery_advance_info_version_error">Za ogled povzetka posodobite aplikacijo %1$s</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Glavo zasukajte v smeri puščice</string>
     <string name="face_enrolling_turned_too_far">Glejte malce bolj naravnost</string>
     <string name="fast_pair_device_not_found_dialog_title">Povezovanje ni uspelo</string>
-    <string name="fast_pair_device_not_found_other_device_description">To napravo približajte telefonu Pixel in poskusite znova.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Odprite škatlico za ušesne slušalke, približajte jo telefonu Pixel in poskusite znova.</string>
+    <string name="fast_pair_device_not_found_other_device_description">To napravo približajte telefonu %1$s in poskusite znova.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Odprite škatlico za ušesne slušalke, približajte jo telefonu %1$s in poskusite znova.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Nastavi prstni odtis</string>
     <string name="firmware_update_accessory_version_number_title">Vdelana programska oprema dodatne opreme</string>
     <string name="firmware_update_status_category">Stanje vdelane programske opreme naprave</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Iskanje posodobitev …</string>
     <string name="software_update_banner_up_to_date">Naprava je posodobljena</string>
     <string name="software_update_banner_update_available">Na voljo so posodobitve</string>
-    <string name="software_update_can_be_updated_header">Pixel lahko še izboljšate</string>
+    <string name="software_update_can_be_updated_header">%1$s lahko še izboljšate</string>
     <string name="software_update_detail_indication_1_update_available">Na voljo je ena posodobitev</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Na voljo je toliko posodobitev: %1$d</string>
     <string name="software_update_detail_indication_action_required">Potrebno je ukrepanje</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Poskrbite, da bo naprava Pixel posodobljena</string>
     <string name="software_update_pending_update_summary">Čakajoča posodobitev</string>
     <string name="software_update_unknown_state_summary">Preverite znova pozneje</string>
-    <string name="software_update_up_to_date_header">Naprava Pixel je posodobljena</string>
+    <string name="software_update_up_to_date_header">Naprava %1$s je posodobljena</string>
     <string name="software_update_up_to_date_summary">Posodobljeno</string>
     <string name="software_update_up_to_specific_date_summary">Posodobljeno na %1$s</string>
     <string name="software_update_update_available_summary">Na voljo je posodobitev</string>

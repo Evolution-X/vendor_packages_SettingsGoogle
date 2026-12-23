@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Κατατοπιστική</string>
     <string name="battery_advance_info_positive_feedback_type_3">Εύκολη στην κατανόηση</string>
     <string name="battery_advance_info_positive_feedback_type_4">Χρήσιμες ενέργειες</string>
-    <string name="battery_advance_info_settings_footer">Η συνήθης διάρκεια ζωής της μπαταρίας υπολογίζεται με βάση τη δραστηριότητά σας τις τελευταίες 14 ημέρες.\nΟι εφαρμογές συστήματος είναι απαραίτητο λογισμικό για το Pixel και δεν μπορούν να απενεργοποιηθούν. Για λόγους απλοποίησης, οι συνόψεις περιλαμβάνουν μόνο τις εφαρμογές που χρησιμοποιείτε ενεργά.</string>
+    <string name="battery_advance_info_settings_footer">Η συνήθης διάρκεια ζωής της μπαταρίας υπολογίζεται με βάση τη δραστηριότητά σας τις τελευταίες 14 ημέρες.\nΟι εφαρμογές συστήματος είναι απαραίτητο λογισμικό για το %1$s και δεν μπορούν να απενεργοποιηθούν. Για λόγους απλοποίησης, οι συνόψεις περιλαμβάνουν μόνο τις εφαρμογές που χρησιμοποιείτε ενεργά.</string>
     <string name="battery_advance_info_since_last_full_charge">Σύνοψη από την τελευταία πλήρη φόρτιση</string>
     <string name="battery_advance_info_update_action">Ενημέρωση στο Google Play Store</string>
     <string name="battery_advance_info_version_error">Ενημερώστε την εφαρμογή %1$s για να δείτε τη σύνοψη</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Στρέψτε το κεφάλι σας προς το βέλος</string>
     <string name="face_enrolling_turned_too_far">Γυρίστε το κεφάλι σας λιγότερο</string>
     <string name="fast_pair_device_not_found_dialog_title">Αποτυχία σύνδεσης</string>
-    <string name="fast_pair_device_not_found_other_device_description">Μεταφορά συσκευής κοντά στο τηλέφωνο Pixel και δοκιμή ξανά.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Ανοίξτε τη θήκη για ακουστικά ψείρες και τοποθετήστε την κοντά σε τηλέφωνο Pixel.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Μεταφορά συσκευής κοντά στο τηλέφωνο %1$s και δοκιμή ξανά.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Ανοίξτε τη θήκη για ακουστικά ψείρες και τοποθετήστε την κοντά σε τηλέφωνο %1$s.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Ρύθμ. δακτυλ.</string>
     <string name="firmware_update_accessory_version_number_title">Υλικολογισμικό αξεσουάρ</string>
     <string name="firmware_update_status_category">Κατάσταση υλικολογισμικού συσκευής</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Έλεγχος για ενημερώσεις…</string>
     <string name="software_update_banner_up_to_date">Η συσκευή σας είναι ενημερωμένη</string>
     <string name="software_update_banner_update_available">Διαθέσιμες ενημερώσεις</string>
-    <string name="software_update_can_be_updated_header">Κάντε το Pixel ακόμα καλύτερο</string>
+    <string name="software_update_can_be_updated_header">Κάντε το %1$s ακόμα καλύτερο</string>
     <string name="software_update_detail_indication_1_update_available">1 διαθέσιμη ενημέρωση</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d διαθέσιμες ενημερώσεις</string>
     <string name="software_update_detail_indication_action_required">Απαιτείται ενέργεια</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Διατηρήστε ενημερωμένο το Pixel</string>
     <string name="software_update_pending_update_summary">Ενημέρωση σε εκκρεμότητα</string>
     <string name="software_update_unknown_state_summary">Ελέγξτε ξανά αργότερα</string>
-    <string name="software_update_up_to_date_header">Το Pixel είναι ενημερωμένο</string>
+    <string name="software_update_up_to_date_header">Το %1$s είναι ενημερωμένο</string>
     <string name="software_update_up_to_date_summary">Ενημερωμένο</string>
     <string name="software_update_up_to_specific_date_summary">Ενημερώθηκε %1$s</string>
     <string name="software_update_update_available_summary">Διαθέσιμη ενημέρωση</string>

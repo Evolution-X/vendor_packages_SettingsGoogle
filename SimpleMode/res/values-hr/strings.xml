@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Isključeno / Pojednostavite izgled zaslona radi lakšeg čitanja teksta</string>
     <string name="simple_mode_on_summary">Uključeno / Pojednostavite izgled zaslona radi lakšeg čitanja teksta</string>
     <string name="simple_mode_summary">Poboljšajte čitljivost teksta i pojednostavite izgled zaslona i kretanje njime</string>
-    <string name="simple_mode_suw_description">Za pregledniji dizajn i jednostavnu integraciju Pixel može automatski preuzeti nužne aplikacije i widgete, optimizirati izgled zaslona, prilagoditi font i izvršiti druge radnje</string>
+    <string name="simple_mode_suw_description">Za pregledniji dizajn i jednostavnu integraciju %1$s može automatski preuzeti nužne aplikacije i widgete, optimizirati izgled zaslona, prilagoditi font i izvršiti druge radnje</string>
     <string name="simple_mode_suw_done_button">Gotovo</string>
     <string name="simple_mode_switch_title">Koristi jednostavni prikaz</string>
     <string name="simple_mode_title">Jednostavni prikaz</string>

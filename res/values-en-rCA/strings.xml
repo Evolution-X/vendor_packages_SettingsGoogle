@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Insightful</string>
     <string name="battery_advance_info_positive_feedback_type_3">Easy to understand</string>
     <string name="battery_advance_info_positive_feedback_type_4">Useful actions</string>
-    <string name="battery_advance_info_settings_footer">Usual battery life is calculated based on your last 14 days of activity.\nSystem apps are essential software for your Pixel and can’t be turned off. To simplify, summaries only include the apps you actively use.</string>
+    <string name="battery_advance_info_settings_footer">Usual battery life is calculated based on your last 14 days of activity.\nSystem apps are essential software for your %1$s and can’t be turned off. To simplify, summaries only include the apps you actively use.</string>
     <string name="battery_advance_info_since_last_full_charge">Summary since last full charge</string>
     <string name="battery_advance_info_update_action">Update in Google Play Store</string>
     <string name="battery_advance_info_version_error">Update %1$s app to see summary</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Turn your head toward the arrow</string>
     <string name="face_enrolling_turned_too_far">Turn head a little less</string>
     <string name="fast_pair_device_not_found_dialog_title">Failed to connect</string>
-    <string name="fast_pair_device_not_found_other_device_description">Move this device closer to your Pixel phone and try again.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Open the earbuds case and move it closer to your Pixel phone, then try again.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Move this device closer to your %1$s phone and try again.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Open the earbuds case and move it closer to your %1$s phone, then try again.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Set up fingerprint</string>
     <string name="firmware_update_accessory_version_number_title">Accessory firmware</string>
     <string name="firmware_update_status_category">Device firmware status</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Checking for updates…</string>
     <string name="software_update_banner_up_to_date">Your device is up to date</string>
     <string name="software_update_banner_update_available">Updates available</string>
-    <string name="software_update_can_be_updated_header">Make your Pixel even better</string>
+    <string name="software_update_can_be_updated_header">Make your %1$s even better</string>
     <string name="software_update_detail_indication_1_update_available">1 update available</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d updates available</string>
     <string name="software_update_detail_indication_action_required">Action required</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Keep your Pixel up to date</string>
     <string name="software_update_pending_update_summary">Pending update</string>
     <string name="software_update_unknown_state_summary">Check again later</string>
-    <string name="software_update_up_to_date_header">Your Pixel is up to date</string>
+    <string name="software_update_up_to_date_header">Your %1$s is up to date</string>
     <string name="software_update_up_to_date_summary">Up to date</string>
     <string name="software_update_up_to_specific_date_summary">Updated to %1$s</string>
     <string name="software_update_update_available_summary">Update available</string>

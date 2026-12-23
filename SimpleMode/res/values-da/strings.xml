@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Fra/Forenkling af skærmlayout og forbedring af læsbarhed</string>
     <string name="simple_mode_on_summary">Til/Forenkling af skærmlayout og forbedring af læsbarhed</string>
     <string name="simple_mode_summary">Forbedret tekstlæsbarhed og forenklet skærmlayout og navigation</string>
-    <string name="simple_mode_suw_description">Pixel kan automatisk downloade vigtige apps og widgets, optimere skærmlayoutet, justere skrifttypen m.m. for at opnå et mere enkelt design og nemmere onboarding.</string>
+    <string name="simple_mode_suw_description">%1$s kan automatisk downloade vigtige apps og widgets, optimere skærmlayoutet, justere skrifttypen m.m. for at opnå et mere enkelt design og nemmere onboarding.</string>
     <string name="simple_mode_suw_done_button">Udfør</string>
     <string name="simple_mode_switch_title">Brug Enkel visning</string>
     <string name="simple_mode_title">Enkel visning</string>

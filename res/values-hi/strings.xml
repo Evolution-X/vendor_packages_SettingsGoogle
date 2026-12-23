@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">अहम जानकारी थी</string>
     <string name="battery_advance_info_positive_feedback_type_3">जानकारी समझने में आसान थी</string>
     <string name="battery_advance_info_positive_feedback_type_4">काम की कार्रवाइयां थीं</string>
-    <string name="battery_advance_info_settings_footer">सामान्य बैटरी लाइफ़ का आकलन आपके पिछले 14 दिनों की गतिविधि के आधार पर किया जाता है.\nआपके Pixel के लिए सिस्टम ऐप्लिकेशन ज़रूरी हैं, इसलिए इन्हें बंद नहीं किया जा सकता. आसान शब्दों में कहें, तो खास जानकारी में सिर्फ़ वही ऐप्लिकेशन शामिल किए जाते हैं जिन्हें लगातार इस्तेमाल किया जाता है.</string>
+    <string name="battery_advance_info_settings_footer">सामान्य बैटरी लाइफ़ का आकलन आपके पिछले 14 दिनों की गतिविधि के आधार पर किया जाता है.\nआपके %1$s के लिए सिस्टम ऐप्लिकेशन ज़रूरी हैं, इसलिए इन्हें बंद नहीं किया जा सकता. आसान शब्दों में कहें, तो खास जानकारी में सिर्फ़ वही ऐप्लिकेशन शामिल किए जाते हैं जिन्हें लगातार इस्तेमाल किया जाता है.</string>
     <string name="battery_advance_info_since_last_full_charge">पिछली बार पूरी तरह चार्ज होने के बाद से अब तक की खास जानकारी</string>
     <string name="battery_advance_info_update_action">Google Play Store पर जाकर अपडेट करें</string>
     <string name="battery_advance_info_version_error">खास जानकारी देखने के लिए, %1$s ऐप्लिकेशन को अपडेट करें</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">अपने सिर को तीर के निशान की तरफ घुमाएं</string>
     <string name="face_enrolling_turned_too_far">सिर को थोड़ा कम घुमाएं</string>
     <string name="fast_pair_device_not_found_dialog_title">कनेक्ट नहीं किया जा सका</string>
-    <string name="fast_pair_device_not_found_other_device_description">इस डिवाइस को अपने Pixel फ़ोन के पास ले जाएं और फिर से कोशिश करें.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">ईयरबड केस खोलें और उसे Pixel फ़ोन के पास ले जाएं. इसके बाद, फिर से कोशिश करें.</string>
+    <string name="fast_pair_device_not_found_other_device_description">इस डिवाइस को अपने %1$s फ़ोन के पास ले जाएं और फिर से कोशिश करें.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">ईयरबड केस खोलें और उसे %1$s फ़ोन के पास ले जाएं. इसके बाद, फिर से कोशिश करें.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">फ़िंगरप्रिंट सेट अप करें</string>
     <string name="firmware_update_accessory_version_number_title">ऐक्सेसरी का फ़र्मवेयर</string>
     <string name="firmware_update_status_category">डिवाइस के फ़र्मवेयर का स्टेटस</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">अपडेट खोजे जा रहे हैं…</string>
     <string name="software_update_banner_up_to_date">आपका डिवाइस अप-टू-डेट है</string>
     <string name="software_update_banner_update_available">अपडेट उपलब्ध हैं</string>
-    <string name="software_update_can_be_updated_header">अपने Pixel को पहले से बेहतर बनाएं</string>
+    <string name="software_update_can_be_updated_header">अपने %1$s को पहले से बेहतर बनाएं</string>
     <string name="software_update_detail_indication_1_update_available">एक अपडेट उपलब्ध है</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d अपडेट उपलब्ध हैं</string>
     <string name="software_update_detail_indication_action_required">कार्रवाई ज़रूरी है</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">अपने Pixel को अप-टू-डेट रखें</string>
     <string name="software_update_pending_update_summary">अपडेट पूरा नहीं हुआ</string>
     <string name="software_update_unknown_state_summary">कुछ देर बाद कोशिश करें</string>
-    <string name="software_update_up_to_date_header">आपका Pixel अप-टू-डेट है</string>
+    <string name="software_update_up_to_date_header">आपका %1$s अप-टू-डेट है</string>
     <string name="software_update_up_to_date_summary">अप-टू-डेट</string>
     <string name="software_update_up_to_specific_date_summary">आखिरी अपडेट %1$s को किया गया था</string>
     <string name="software_update_update_available_summary">अपडेट उपलब्ध है</string>

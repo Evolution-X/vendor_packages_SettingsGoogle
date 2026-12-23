@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Insigryk</string>
     <string name="battery_advance_info_positive_feedback_type_3">Maklik om te verstaan</string>
     <string name="battery_advance_info_positive_feedback_type_4">Nuttige handelinge</string>
-    <string name="battery_advance_info_settings_footer">Gewone batterylewe word bereken op grond van jou aktiwiteit oor die afgelope 14 dae.\nStelselapps is noodsaaklike sagteware vir jou Pixel en kan nie afgeskakel word nie. Om dit te vereenvoudig, sluit opsommings net die apps in wat jy aktief gebruik.</string>
+    <string name="battery_advance_info_settings_footer">Gewone batterylewe word bereken op grond van jou aktiwiteit oor die afgelope 14 dae.\nStelselapps is noodsaaklike sagteware vir jou %1$s en kan nie afgeskakel word nie. Om dit te vereenvoudig, sluit opsommings net die apps in wat jy aktief gebruik.</string>
     <string name="battery_advance_info_since_last_full_charge">Opsomming sedert battery laas volgelaai is</string>
     <string name="battery_advance_info_update_action">Dateer in Google Play Winkel op</string>
     <string name="battery_advance_info_version_error">Dateer %1$s-app op om opsomming te sien</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Draai jou kop na die pyl</string>
     <string name="face_enrolling_turned_too_far">Draai kop \'n bietjie minder</string>
     <string name="fast_pair_device_not_found_dialog_title">Kon nie koppel nie</string>
-    <string name="fast_pair_device_not_found_other_device_description">Skuif hierdie toestel nader aan jou Pixel-foon en probeer weer.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Maak die oorfoonknoppieshouer oop en skuif dit nader aan jou Pixel-foon, en probeer dan weer.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Skuif hierdie toestel nader aan jou %1$s-foon en probeer weer.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Maak die oorfoonknoppieshouer oop en skuif dit nader aan jou %1$s-foon, en probeer dan weer.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Stel vingerafdruk op</string>
     <string name="firmware_update_accessory_version_number_title">Bykomstigheidfermware</string>
     <string name="firmware_update_status_category">Toestelfermwarestatus</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Kyk tans vir opdaterings …</string>
     <string name="software_update_banner_up_to_date">Jou toestel is op datum</string>
     <string name="software_update_banner_update_available">Opdaterings beskikbaar</string>
-    <string name="software_update_can_be_updated_header">Maak jou Pixel selfs beter</string>
+    <string name="software_update_can_be_updated_header">Maak jou %1$s selfs beter</string>
     <string name="software_update_detail_indication_1_update_available">1 opdatering is beskikbaar</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d opdaterings beskikbaar</string>
     <string name="software_update_detail_indication_action_required">Optrede vereis</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Hou jou Pixel bygewerk</string>
     <string name="software_update_pending_update_summary">Wag tans vir opdatering</string>
     <string name="software_update_unknown_state_summary">Kom kyk later weer</string>
-    <string name="software_update_up_to_date_header">Jou Pixel is bygewerk</string>
+    <string name="software_update_up_to_date_header">Jou %1$s is bygewerk</string>
     <string name="software_update_up_to_date_summary">Bygewerk</string>
     <string name="software_update_up_to_specific_date_summary">Opgedateer op %1$s</string>
     <string name="software_update_update_available_summary">Opdatering is gereed</string>

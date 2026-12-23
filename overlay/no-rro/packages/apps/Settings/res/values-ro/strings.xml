@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">De ex., telefonul Pixel al lui Andrei.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Atinge pentru a configura chipul</string>
 
@@ -157,7 +154,7 @@
     <string name="battery_advance_info_menu">Rezumate privind utilizarea bateriei</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Utilizarea bateriei și durata de folosire a dispozitivului nu se măsoară în timp ce telefonul se încarcă.\nAutonomia obișnuită se calculează pe baza activității tale din ultimele 14 zile.\nAplicațiile de sistem sunt programe software esențiale pentru dispozitivul Pixel și nu pot fi dezactivate. Pentru simplificare, rezumatele includ doar aplicațiile pe care le folosești în mod activ.</string>
+    <string name="battery_usage_screen_advance_footer">Utilizarea bateriei și durata de folosire a dispozitivului nu se măsoară în timp ce telefonul se încarcă.\nAutonomia obișnuită se calculează pe baza activității tale din ultimele 14 zile.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Activează Adaptive Battery</string>

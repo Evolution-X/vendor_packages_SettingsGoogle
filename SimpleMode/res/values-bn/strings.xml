@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">বন্ধ করুন / স্ক্রিন লেআউট সহজ করুন এবং টেক্সট সহজে যাতে পড়া যায় সেইভাবে তৈরি করুন</string>
     <string name="simple_mode_on_summary">চালু করুন / স্ক্রিন লেআউট সহজ করুন এবং টেক্সট সহজে যাতে পড়া যায় সেইভাবে তৈরি করুন</string>
     <string name="simple_mode_summary">টেক্সট আরও সুস্পষ্ট করুন এবং স্ক্রিনের লেআউট ও নেভিগেশন সহজ করুন</string>
-    <string name="simple_mode_suw_description">স্পষ্ট ডিজাইন ও সাধারণ অনবোর্ডিংয়ের জন্য, Pixel অটোমেটিক জরুরি অ্যাপ ও উইজেট ডাউনলোড করতে, স্ক্রিন লেআউট অপ্টিমাইজ করতে, ফন্ট অ্যাডজাস্ট করতে ও আরও অনেক কিছু করতে পারবে</string>
+    <string name="simple_mode_suw_description">স্পষ্ট ডিজাইন ও সাধারণ অনবোর্ডিংয়ের জন্য, %1$s অটোমেটিক জরুরি অ্যাপ ও উইজেট ডাউনলোড করতে, স্ক্রিন লেআউট অপ্টিমাইজ করতে, ফন্ট অ্যাডজাস্ট করতে ও আরও অনেক কিছু করতে পারবে</string>
     <string name="simple_mode_suw_done_button">হয়ে গেছে</string>
     <string name="simple_mode_switch_title">\'সিম্পেল ভিউ\' ব্যবহার করুন</string>
     <string name="simple_mode_title">সিম্পেল ভিউ</string>

@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">ଇନସାଇଟଫୁଲ</string>
     <string name="battery_advance_info_positive_feedback_type_3">ବୁଝିବା ପାଇଁ ସହଜ</string>
     <string name="battery_advance_info_positive_feedback_type_4">ଉପଯୋଗୀ କାର୍ଯ୍ୟ</string>
-    <string name="battery_advance_info_settings_footer">ଆପଣଙ୍କ ଗତ 14 ଦିନର କାର୍ଯ୍ୟକଳାପ ଆଧାରରେ ସାଧାରଣ ବେଟେରୀ ଲାଇଫ ଗଣନା କରାଯାଏ।\nସିଷ୍ଟମ ଆପ୍ସ ଆପଣଙ୍କ Pixel ପାଇଁ ଅତ୍ୟାବଶ୍ୟକ ଅଟେ ଏବଂ ଏଗୁଡ଼ିକୁ ବନ୍ଦ କରାଯାଇପାରିବ ନାହିଁ। ସରଳ କରିବା ପାଇଁ ସାରାଂଶରେ କେବଳ ଆପଣ ସକ୍ରିୟ ଭାବେ ବ୍ୟବହାର କରୁଥିବା ଆପ୍ସ ଅନ୍ତର୍ଭୁକ୍ତ ଅଟେ।</string>
+    <string name="battery_advance_info_settings_footer">ଆପଣଙ୍କ ଗତ 14 ଦିନର କାର୍ଯ୍ୟକଳାପ ଆଧାରରେ ସାଧାରଣ ବେଟେରୀ ଲାଇଫ ଗଣନା କରାଯାଏ।\nସିଷ୍ଟମ ଆପ୍ସ ଆପଣଙ୍କ %1$s ପାଇଁ ଅତ୍ୟାବଶ୍ୟକ ଅଟେ ଏବଂ ଏଗୁଡ଼ିକୁ ବନ୍ଦ କରାଯାଇପାରିବ ନାହିଁ। ସରଳ କରିବା ପାଇଁ ସାରାଂଶରେ କେବଳ ଆପଣ ସକ୍ରିୟ ଭାବେ ବ୍ୟବହାର କରୁଥିବା ଆପ୍ସ ଅନ୍ତର୍ଭୁକ୍ତ ଅଟେ।</string>
     <string name="battery_advance_info_since_last_full_charge">ଗତଥର ସମ୍ପୂର୍ଣ୍ଣ ଚାର୍ଜ ହେବା ପରଠାରୁ ସାରାଂଶ</string>
     <string name="battery_advance_info_update_action">Google Play Storeରେ ଅପଡେଟ କରନ୍ତୁ</string>
     <string name="battery_advance_info_version_error">ସାରାଂଶ ଦେଖିବା ପାଇଁ %1$s ଆପକୁ ଅପଡେଟ କରନ୍ତୁ</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">ଆପଣଙ୍କର ମୁଣ୍ଡକୁ ତୀରଚିହ୍ନ ଆଡ଼କୁ ବୁଲାନ୍ତୁ</string>
     <string name="face_enrolling_turned_too_far">ଟିକେ ମୁଣ୍ଡ ଘୂରାନ୍ତୁ</string>
     <string name="fast_pair_device_not_found_dialog_title">କନେକ୍ଟ କରିବାରେ ବିଫଳ ହୋଇଛି</string>
-    <string name="fast_pair_device_not_found_other_device_description">ଏହି ଡିଭାଇସକୁ ଆପଣଙ୍କ Pixel ଫୋନ ପାଖକୁ ମୁଭ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">ଇଅରବଡର କେସ ଖୋଲି ଆପଣଙ୍କ Pixel ଫୋନ ପାଖକୁ ମୁଭ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="fast_pair_device_not_found_other_device_description">ଏହି ଡିଭାଇସକୁ ଆପଣଙ୍କ %1$s ଫୋନ ପାଖକୁ ମୁଭ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">ଇଅରବଡର କେସ ଖୋଲି ଆପଣଙ୍କ %1$s ଫୋନ ପାଖକୁ ମୁଭ କରି ପୁଣି ଚେଷ୍ଟା କରନ୍ତୁ।</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">ଟିପଚିହ୍ନ ସେଟ ଅପ କରନ୍ତୁ</string>
     <string name="firmware_update_accessory_version_number_title">ଆକସେସୋରୀ ଫାର୍ମୱେର</string>
     <string name="firmware_update_status_category">ଡିଭାଇସ ଫାର୍ମୱେର ସ୍ଥିତି</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">ଅପଡେଟଗୁଡ଼ିକ ପାଇଁ ଯାଞ୍ଚ କରାଯାଉଛି…</string>
     <string name="software_update_banner_up_to_date">ଆପଣଙ୍କ ଡିଭାଇସ ଅପଟୁଡେଟ ଅଛି</string>
     <string name="software_update_banner_update_available">ଅପଡେଟଗୁଡ଼ିକ ଉପଲବ୍ଧ ଅଛି</string>
-    <string name="software_update_can_be_updated_header">ଆପଣଙ୍କ Pixelକୁ ଆହୁରି ଉନ୍ନତ କରନ୍ତୁ</string>
+    <string name="software_update_can_be_updated_header">ଆପଣଙ୍କ %1$sକୁ ଆହୁରି ଉନ୍ନତ କରନ୍ତୁ</string>
     <string name="software_update_detail_indication_1_update_available">1 ଅପଡେଟ ଉପଲବ୍ଧ ଅଛି</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d ଅପଡେଟ ଉପଲବ୍ଧ ଅଛି</string>
     <string name="software_update_detail_indication_action_required">ପଦକ୍ଷେପ ନେବା ଆବଶ୍ୟକ</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">ଆପଣଙ୍କ Pixelକୁ ଅପଟୁଡେଟ ରଖନ୍ତୁ</string>
     <string name="software_update_pending_update_summary">ବିଚାରାଧୀନ ଅପଡେଟ</string>
     <string name="software_update_unknown_state_summary">ପରେ ପୁଣି ଯାଞ୍ଚ କରନ୍ତୁ</string>
-    <string name="software_update_up_to_date_header">ଆପଣଙ୍କ Pixel ଅପଟୁଡେଟ ଅଛି</string>
+    <string name="software_update_up_to_date_header">ଆପଣଙ୍କ %1$s ଅପଟୁଡେଟ ଅଛି</string>
     <string name="software_update_up_to_date_summary">ଅପଟୁଡେଟ</string>
     <string name="software_update_up_to_specific_date_summary">%1$sରେ ଅପଡେଟ କରାଯାଇଛି</string>
     <string name="software_update_update_available_summary">ଅପଡେଟ ଉପଲବ୍ଧ ଅଛି</string>

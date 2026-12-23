@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">ປິດ / ຫຼຸດຄວາມຊັບຊ້ອນຂອງໂຄງຮ່າງໜ້າຈໍ ແລະ ເຮັດໃຫ້ຂໍ້ຄວາມອ່ານໄດ້ງ່າຍຂຶ້ນ</string>
     <string name="simple_mode_on_summary">ເປີດ / ຫຼຸດຄວາມຊັບຊ້ອນຂອງໂຄງຮ່າງໜ້າຈໍ ແລະ ເຮັດໃຫ້ຂໍ້ຄວາມອ່ານໄດ້ງ່າຍຂຶ້ນ</string>
     <string name="simple_mode_summary">ປັບປຸງຂໍ້ຄວາມໃຫ້ອ່ານງ່າຍຂຶ້ນ, ພ້ອມທັງຫຼຸດຄວາມຊັບຊ້ອນຂອງໂຄງຮ່າງໜ້າຈໍ ແລະ ການນຳທາງ</string>
-    <string name="simple_mode_suw_description">ສຳລັບການອອກແບບທີ່ເບິ່ງສະອາດຕາ ແລະ ການເລີ່ມຕົ້ນນຳໃຊ້ທີ່ຮຽບງ່າຍ, Pixel ສາມາດດາວໂຫຼດແອັບ ແລະ ວິດເຈັດສຳຄັນໂດຍອັດຕະໂນມັດ, ເພີ່ມປະສິດທິພາບໂຄງຮ່າງໜ້າຈໍ, ປັບຟອນ ແລະ ອື່ນໆ</string>
+    <string name="simple_mode_suw_description">ສຳລັບການອອກແບບທີ່ເບິ່ງສະອາດຕາ ແລະ ການເລີ່ມຕົ້ນນຳໃຊ້ທີ່ຮຽບງ່າຍ, %1$s ສາມາດດາວໂຫຼດແອັບ ແລະ ວິດເຈັດສຳຄັນໂດຍອັດຕະໂນມັດ, ເພີ່ມປະສິດທິພາບໂຄງຮ່າງໜ້າຈໍ, ປັບຟອນ ແລະ ອື່ນໆ</string>
     <string name="simple_mode_suw_done_button">ແລ້ວໆ</string>
     <string name="simple_mode_switch_title">ໃຊ້ມຸມມອງແບບງ່າຍ</string>
     <string name="simple_mode_title">ມຸມມອງແບບງ່າຍ</string>

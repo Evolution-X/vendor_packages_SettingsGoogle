@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">例: 佐藤の Pixel</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">タップして顔を設定してください</string>
 
@@ -151,7 +148,7 @@
     <string name="battery_advance_info_menu">バッテリー使用量の概要</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">スマートフォンの充電中はバッテリー使用量と利用時間が測定されません。\n通常のバッテリー駆動時間は、過去 14 日間のアクティビティに基づいて計算されます。\nシステムアプリは Google Pixel に不可欠なソフトウェアで、OFF にすることはできません。視認性を考慮して、概要には実際によく利用されたアプリのみが表示されます。</string>
+    <string name="battery_usage_screen_advance_footer">スマートフォンの充電中はバッテリー使用量と利用時間が測定されません。\n通常のバッテリー駆動時間は、過去 14 日間のアクティビティに基づいて計算されます。</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">自動調整バッテリーを ON にしてください</string>

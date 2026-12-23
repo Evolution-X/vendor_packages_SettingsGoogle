@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Informatiivinen</string>
     <string name="battery_advance_info_positive_feedback_type_3">Helposti ymmärrettävä</string>
     <string name="battery_advance_info_positive_feedback_type_4">Hyödyllisiä toimintoja</string>
-    <string name="battery_advance_info_settings_footer">Tavallinen akunkesto lasketaan 14 viime päivän toiminnan perusteella.\nJärjestelmäsovellukset ovat välttämättömiä ohjelmistoja Pixelille, eikä niitä voi laittaa pois päältä. Yhteenvedoissa näkyvät vain aktiivisesti käyttämäsi sovellukset.</string>
+    <string name="battery_advance_info_settings_footer">Tavallinen akunkesto lasketaan 14 viime päivän toiminnan perusteella.\nJärjestelmäsovellukset ovat välttämättömiä ohjelmistoja %1$sille, eikä niitä voi laittaa pois päältä. Yhteenvedoissa näkyvät vain aktiivisesti käyttämäsi sovellukset.</string>
     <string name="battery_advance_info_since_last_full_charge">Yhteenveto edellisen täyden latauksen jälkeen</string>
     <string name="battery_advance_info_update_action">Päivitä Google Play Kaupassa</string>
     <string name="battery_advance_info_version_error">Päivitä %1$s, niin näet yhteenvedon</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Käännä päätä nuolen suuntaan</string>
     <string name="face_enrolling_turned_too_far">Käännä päätä vähän vähemmän</string>
     <string name="fast_pair_device_not_found_dialog_title">Yhteyden muodostaminen epäonnistui</string>
-    <string name="fast_pair_device_not_found_other_device_description">Siirrä laite lähemmäs Pixel-puhelinta ja yritä uudelleen.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Avaa nappikuulokkeiden kotelo, siirrä se lähemmäs Pixel-puhelinta ja yritä uudelleen.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Siirrä laite lähemmäs %1$s-puhelinta ja yritä uudelleen.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Avaa nappikuulokkeiden kotelo, siirrä se lähemmäs %1$s-puhelinta ja yritä uudelleen.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Aseta sormenjälki</string>
     <string name="firmware_update_accessory_version_number_title">Lisävarusteen laiteohjelmisto</string>
     <string name="firmware_update_status_category">Laiteohjelmiston tila</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Etsitään päivityksiä…</string>
     <string name="software_update_banner_up_to_date">Laite on ajan tasalla</string>
     <string name="software_update_banner_update_available">Päivityksiä saatavilla</string>
-    <string name="software_update_can_be_updated_header">Tee Pixelistä entistä parempi</string>
+    <string name="software_update_can_be_updated_header">Tee %1$sistä entistä parempi</string>
     <string name="software_update_detail_indication_1_update_available">Yksi päivitys saatavilla</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d päivitystä saatavilla</string>
     <string name="software_update_detail_indication_action_required">Toimi nyt</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Pidä Pixel ajan tasalla</string>
     <string name="software_update_pending_update_summary">Päivitys odottaa</string>
     <string name="software_update_unknown_state_summary">Tarkista myöhemmin uudelleen</string>
-    <string name="software_update_up_to_date_header">Pixelisi on ajan tasalla</string>
+    <string name="software_update_up_to_date_header">%1$sisi on ajan tasalla</string>
     <string name="software_update_up_to_date_summary">Ajan tasalla</string>
     <string name="software_update_up_to_specific_date_summary">Päivitetty %1$s</string>
     <string name="software_update_update_available_summary">Päivitys saatavilla</string>

@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">A información é detallada</string>
     <string name="battery_advance_info_positive_feedback_type_3">A información é fácil de entender</string>
     <string name="battery_advance_info_positive_feedback_type_4">As accións son útiles</string>
-    <string name="battery_advance_info_settings_footer">A duración habitual da batería calcúlase en función da túa actividade dos últimos 14 días.\nAs aplicacións do sistema son software esencial para o teu Pixel e non se poden desactivar. Para facelo máis sinxelo, os resumos só inclúen as aplicacións que usas de forma activa.</string>
+    <string name="battery_advance_info_settings_footer">A duración habitual da batería calcúlase en función da túa actividade dos últimos 14 días.\nAs aplicacións do sistema son software esencial para o teu %1$s e non se poden desactivar. Para facelo máis sinxelo, os resumos só inclúen as aplicacións que usas de forma activa.</string>
     <string name="battery_advance_info_since_last_full_charge">Resumo desde a última carga completa</string>
     <string name="battery_advance_info_update_action">Actualizar en Google Play Store</string>
     <string name="battery_advance_info_version_error">Actualiza a aplicación %1$s para ver o resumo</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Xira a cabeza cara á frecha</string>
     <string name="face_enrolling_turned_too_far">Non xires tanto a cabeza</string>
     <string name="fast_pair_device_not_found_dialog_title">Produciuse un erro ao establecer a conexión</string>
-    <string name="fast_pair_device_not_found_other_device_description">Achega máis o dispositivo ao teléfono Pixel e téntao de novo.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Abre o estoxo dos auriculares, achégao ao teléfono Pixel e téntao de novo.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Achega máis o dispositivo ao teléfono %1$s e téntao de novo.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Abre o estoxo dos auriculares, achégao ao teléfono %1$s e téntao de novo.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Impresión dixital</string>
     <string name="firmware_update_accessory_version_number_title">Firmware do accesorio</string>
     <string name="firmware_update_status_category">Estado do firmware do dispositivo</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Buscando actualizacións…</string>
     <string name="software_update_banner_up_to_date">O dispositivo está actualizado</string>
     <string name="software_update_banner_update_available">Actualizacións dispoñibles</string>
-    <string name="software_update_can_be_updated_header">Mellora o teu Pixel aínda máis</string>
+    <string name="software_update_can_be_updated_header">Mellora o teu %1$s aínda máis</string>
     <string name="software_update_detail_indication_1_update_available">Hai dispoñible 1 actualización</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Hai dispoñibles %1$d actualizacións</string>
     <string name="software_update_detail_indication_action_required">Acción necesaria</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Mantén actualizado o teu Pixel</string>
     <string name="software_update_pending_update_summary">Actualización pendente</string>
     <string name="software_update_unknown_state_summary">Volve botar un ollo máis tarde</string>
-    <string name="software_update_up_to_date_header">O teu Pixel está actualizado</string>
+    <string name="software_update_up_to_date_header">O teu %1$s está actualizado</string>
     <string name="software_update_up_to_date_summary">Actualizado</string>
     <string name="software_update_up_to_specific_date_summary">Actualizouse o %1$s</string>
     <string name="software_update_update_available_summary">Hai dispoñible unha actualización</string>

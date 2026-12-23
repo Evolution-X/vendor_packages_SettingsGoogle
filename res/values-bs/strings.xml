@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Pronicljivo</string>
     <string name="battery_advance_info_positive_feedback_type_3">Lako je razumjeti</string>
     <string name="battery_advance_info_positive_feedback_type_4">Korisne radnje</string>
-    <string name="battery_advance_info_settings_footer">Uobičajeni vijek trajanja baterije se izračunava na osnovu vaše aktivnosti u posljednjih 14 dana.\nSistemske aplikacije su neophodni softveri za Pixel i ne mogu se isključiti. Da pojednostavimo, sažeci uključuju samo aplikacije koje aktivno koristite.</string>
+    <string name="battery_advance_info_settings_footer">Uobičajeni vijek trajanja baterije se izračunava na osnovu vaše aktivnosti u posljednjih 14 dana.\nSistemske aplikacije su neophodni softveri za %1$s i ne mogu se isključiti. Da pojednostavimo, sažeci uključuju samo aplikacije koje aktivno koristite.</string>
     <string name="battery_advance_info_since_last_full_charge">Sažetak od posljednjeg potpunog punjenja</string>
     <string name="battery_advance_info_update_action">Ažurirajte u Google Play trgovini</string>
     <string name="battery_advance_info_version_error">Ažurirajte aplikaciju %1$s da vidite sažetak</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Zakrenite glavu u smjeru strelice</string>
     <string name="face_enrolling_turned_too_far">Malo manje zakrenite glavu</string>
     <string name="fast_pair_device_not_found_dialog_title">Povezivanje nije uspjelo</string>
-    <string name="fast_pair_device_not_found_other_device_description">Približite uređaj Pixel telefonu i pokušajte ponovo.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Otvorite kutijicu za slušalice, približite je Pixel telefonu i pokušajte ponovo.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Približite uređaj %1$s telefonu i pokušajte ponovo.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Otvorite kutijicu za slušalice, približite je %1$s telefonu i pokušajte ponovo.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Postavite otisak</string>
     <string name="firmware_update_accessory_version_number_title">Firmver dodatka</string>
     <string name="firmware_update_status_category">Status firmvera uređaja</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Provjera ažuriranja…</string>
     <string name="software_update_banner_up_to_date">Uređaj je ažuriran</string>
     <string name="software_update_banner_update_available">Dostupna su ažuriranja</string>
-    <string name="software_update_can_be_updated_header">Još više poboljšajte Pixel</string>
+    <string name="software_update_can_be_updated_header">Još više poboljšajte %1$s</string>
     <string name="software_update_detail_indication_1_update_available">Dostupno je 1 ažuriranje</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Dostupna ažuriranja: %1$d</string>
     <string name="software_update_detail_indication_action_required">Potrebna je radnja</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Održavajte Pixel ažurnim</string>
     <string name="software_update_pending_update_summary">Ažuriranje na čekanju</string>
     <string name="software_update_unknown_state_summary">Provjerite ponovo kasnije</string>
-    <string name="software_update_up_to_date_header">Pixel je ažuriran</string>
+    <string name="software_update_up_to_date_header">%1$s je ažuriran</string>
     <string name="software_update_up_to_date_summary">Ažurno</string>
     <string name="software_update_up_to_specific_date_summary">Ažurirano je na dan %1$s</string>
     <string name="software_update_update_available_summary">Dostupno je ažuriranje</string>

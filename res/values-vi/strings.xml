@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Sâu sắc</string>
     <string name="battery_advance_info_positive_feedback_type_3">Dễ hiểu</string>
     <string name="battery_advance_info_positive_feedback_type_4">Hành động hữu ích</string>
-    <string name="battery_advance_info_settings_footer">Thời lượng pin thông thường được tính dựa trên hoạt động của bạn trong 14 ngày qua.\nCác ứng dụng hệ thống là phần mềm thiết yếu dành cho Pixel và không thể tắt. Để đơn giản hoá, bản tóm tắt chỉ bao gồm những ứng dụng bạn hay dùng.</string>
+    <string name="battery_advance_info_settings_footer">Thời lượng pin thông thường được tính dựa trên hoạt động của bạn trong 14 ngày qua.\nCác ứng dụng hệ thống là phần mềm thiết yếu dành cho %1$s và không thể tắt. Để đơn giản hoá, bản tóm tắt chỉ bao gồm những ứng dụng bạn hay dùng.</string>
     <string name="battery_advance_info_since_last_full_charge">Bản tóm tắt kể từ lần sạc đầy gần đây nhất</string>
     <string name="battery_advance_info_update_action">Cập nhật trong Cửa hàng Google Play</string>
     <string name="battery_advance_info_version_error">Cập nhật ứng dụng %1$s để xem thông tin tóm tắt</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Hãy quay đầu về phía mũi tên</string>
     <string name="face_enrolling_turned_too_far">Xoay đầu gần hơn</string>
     <string name="fast_pair_device_not_found_dialog_title">Không kết nối được</string>
-    <string name="fast_pair_device_not_found_other_device_description">Đưa thiết bị này đến gần điện thoại Pixel của bạn hơn rồi thử lại.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Mở hộp đựng tai nghe, đưa đến gần điện thoại Pixel của bạn hơn rồi thử lại.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Đưa thiết bị này đến gần điện thoại %1$s của bạn hơn rồi thử lại.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Mở hộp đựng tai nghe, đưa đến gần điện thoại %1$s của bạn hơn rồi thử lại.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Thiết lập vân tay</string>
     <string name="firmware_update_accessory_version_number_title">Chương trình cơ sở của phụ kiện</string>
     <string name="firmware_update_status_category">Trạng thái chương trình cơ sở của thiết bị</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Đang kiểm tra để tìm bản cập nhật…</string>
     <string name="software_update_banner_up_to_date">Thiết bị của bạn đã cập nhật xong</string>
     <string name="software_update_banner_update_available">Đã có các bản cập nhật</string>
-    <string name="software_update_can_be_updated_header">Nâng cao hiệu suất của Pixel bằng các bản cập nhật</string>
+    <string name="software_update_can_be_updated_header">Nâng cao hiệu suất của %1$s bằng các bản cập nhật</string>
     <string name="software_update_detail_indication_1_update_available">Có 1 bản cập nhật</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Có %1$d bản cập nhật</string>
     <string name="software_update_detail_indication_action_required">Việc cần làm</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Cập nhật Pixel của bạn lên phiên bản mới nhất</string>
     <string name="software_update_pending_update_summary">Bản cập nhật đang chờ xử lý</string>
     <string name="software_update_unknown_state_summary">Hãy kiểm tra lại sau</string>
-    <string name="software_update_up_to_date_header">Chiếc Pixel của bạn đang chạy phiên bản mới nhất</string>
+    <string name="software_update_up_to_date_header">Chiếc %1$s của bạn đang chạy phiên bản mới nhất</string>
     <string name="software_update_up_to_date_summary">Đã cập nhật</string>
     <string name="software_update_up_to_specific_date_summary">Đã cập nhật ngày %1$s</string>
     <string name="software_update_update_available_summary">Có bản cập nhật</string>

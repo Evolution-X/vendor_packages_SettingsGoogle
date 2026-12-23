@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Інфарматыўныя звесткі</string>
     <string name="battery_advance_info_positive_feedback_type_3">Даныя лёгка зразумець</string>
     <string name="battery_advance_info_positive_feedback_type_4">Карысныя дзеянні</string>
-    <string name="battery_advance_info_settings_footer">Звычайны час працы ад акумулятара разлічваецца на падставе вашых дзеянняў за апошнія 14 дзён.\nСістэмныя праграмы з’яўляюцца абавязковымі для прылады Pixel, таму іх немагчыма выключыць. Для сцісласці ў зводках паказваюцца толькі тыя праграмы, якімі вы актыўна карыстаецеся.</string>
+    <string name="battery_advance_info_settings_footer">Звычайны час працы ад акумулятара разлічваецца на падставе вашых дзеянняў за апошнія 14 дзён.\nСістэмныя праграмы з’яўляюцца абавязковымі для прылады %1$s, таму іх немагчыма выключыць. Для сцісласці ў зводках паказваюцца толькі тыя праграмы, якімі вы актыўна карыстаецеся.</string>
     <string name="battery_advance_info_since_last_full_charge">Зводка з моманту апошняй поўнай зарадкі</string>
     <string name="battery_advance_info_update_action">Абнавіць у Краме Google Play</string>
     <string name="battery_advance_info_version_error">Каб праглядзець зводку, абнавіце праграму \"%1$s\"</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Павярніце галаву ў бок стрэлкі</string>
     <string name="face_enrolling_turned_too_far">Не паварочвайце галаву так моцна</string>
     <string name="fast_pair_device_not_found_dialog_title">Не ўдалося падключыць</string>
-    <string name="fast_pair_device_not_found_other_device_description">Паднясіце прыладу да тэлефона Pixel і паўтарыце спробу.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Адкрыйце чахол для навушнікаў, паднясіце яго бліжэй да тэлефона Pixel і паўтарыце спробу.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Паднясіце прыладу да тэлефона %1$s і паўтарыце спробу.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Адкрыйце чахол для навушнікаў, паднясіце яго бліжэй да тэлефона %1$s і паўтарыце спробу.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Наладзіць</string>
     <string name="firmware_update_accessory_version_number_title">Убудаванае праграмнае забеспячэнне аксесуара</string>
     <string name="firmware_update_status_category">Стан убудаванага ПЗ прылады</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Правяраецца наяўнасць абнаўленняў…</string>
     <string name="software_update_banner_up_to_date">Ваша прылада абноўлена</string>
     <string name="software_update_banner_update_available">З’явіліся абнаўленні</string>
-    <string name="software_update_can_be_updated_header">Зрабіце прыладу Pixel яшчэ лепшай</string>
+    <string name="software_update_can_be_updated_header">Зрабіце прыладу %1$s яшчэ лепшай</string>
     <string name="software_update_detail_indication_1_update_available">Ёсць 1 абнаўленне</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Ёсць некалькі (%1$d) абнаўленняў</string>
     <string name="software_update_detail_indication_action_required">Патрабуецца дзеянне</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Падтрымлівайце Pixel у актуальным стане</string>
     <string name="software_update_pending_update_summary">Чакаецца абнаўленне</string>
     <string name="software_update_unknown_state_summary">Паспрабуйце пазней</string>
-    <string name="software_update_up_to_date_header">На вашым тэлефоне Pixel усталявана актуальная версія ПЗ</string>
+    <string name="software_update_up_to_date_header">На вашым тэлефоне %1$s усталявана актуальная версія ПЗ</string>
     <string name="software_update_up_to_date_summary">Усталявана актуальная версія ПЗ</string>
     <string name="software_update_up_to_specific_date_summary">Абноўлена да стану на %1$s</string>
     <string name="software_update_update_available_summary">Ёсць абнаўленне</string>

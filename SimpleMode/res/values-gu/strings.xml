@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">બંધ છે / સ્ક્રીન લેઆઉટને અને ટેક્સ્ટ વાંચવાનું વધુ સરળ બનાવો</string>
     <string name="simple_mode_on_summary">ચાલુ / સ્ક્રીન લેઆઉટને સિમ્પ્લિફાય કરો અને ટેક્સ્ટ વાંચવાનું વધુ સરળ બનાવો</string>
     <string name="simple_mode_summary">ટેક્સ્ટની સુવાચ્યતા બહેતર બનાવો તેમજ સ્ક્રીન લેઆઉટ અને નૅવિગેશનને સરળ બનાવો</string>
-    <string name="simple_mode_suw_description">કોઈ વધુ સ્વચ્છ ડિઝાઇન અને સરળ ઑનબોર્ડિંગ માટે, Pixel આવશ્યક ઍપ અને વિજેટ ઑટોમૅટિક રીતે ડાઉનલોડ કરી શકે છે, સ્ક્રીન લેઆઉટ ઑપ્ટિમાઇઝ કરી શકે છે, ફૉન્ટ ગોઠવી શકે છે તેમજ બીજું ઘણું કરી શકે છે</string>
+    <string name="simple_mode_suw_description">કોઈ વધુ સ્વચ્છ ડિઝાઇન અને સરળ ઑનબોર્ડિંગ માટે, %1$s આવશ્યક ઍપ અને વિજેટ ઑટોમૅટિક રીતે ડાઉનલોડ કરી શકે છે, સ્ક્રીન લેઆઉટ ઑપ્ટિમાઇઝ કરી શકે છે, ફૉન્ટ ગોઠવી શકે છે તેમજ બીજું ઘણું કરી શકે છે</string>
     <string name="simple_mode_suw_done_button">થઈ ગયું</string>
     <string name="simple_mode_switch_title">સિમ્પલ વ્યૂનો ઉપયોગ કરો</string>
     <string name="simple_mode_title">સિમ્પલ વ્યૂ</string>

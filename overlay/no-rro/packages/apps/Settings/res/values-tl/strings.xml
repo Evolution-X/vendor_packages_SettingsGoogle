@@ -6,9 +6,6 @@
     <!-- Button label for generic add action [CHAR LIMIT=20] -->
     <string name="add">Idagdag</string>
 
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Hal., Pixel ni Joe.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">I-tap para i-set up ang mukha</string>
 
@@ -154,7 +151,7 @@
     <string name="battery_advance_info_menu">Mga buod ng paggamit ng baterya</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Hindi sinusukat ang paggamit ng baterya at tagal ng paggamit habang nagcha-charge ang telepono.\nKinakalkula ang karaniwang tagal ng baterya batay sa iyong aktibidad sa nakalipas na 14 na araw.\nMahalagang software ang mga app ng system para sa iyong Pixel at hindi puwedeng i-off ang mga ito. Para pasimplehin, kasama lang sa mga buod ang mga app na aktibo mong ginagamit.</string>
+    <string name="battery_usage_screen_advance_footer">Hindi sinusukat ang paggamit ng baterya at tagal ng paggamit habang nagcha-charge ang telepono.\nKinakalkula ang karaniwang tagal ng baterya batay sa iyong aktibidad sa nakalipas na 14 na araw.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">I-on ang Adaptive Battery</string>

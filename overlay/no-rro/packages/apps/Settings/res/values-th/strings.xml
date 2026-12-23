@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">เช่น Pixel ของสมชาย</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">แตะเพื่อตั้งค่าใบหน้า</string>
 
@@ -151,7 +148,7 @@
     <string name="battery_advance_info_menu">ข้อมูลสรุปการใช้งานแบตเตอรี่</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">ระบบจะไม่วัดการใช้งานแบตเตอรี่และเวลาอยู่หน้าจอขณะที่กำลังชาร์จโทรศัพท์\nระยะเวลาการใช้งานแบตเตอรี่ปกติจะคำนวณโดยอิงตามกิจกรรมในช่วง 14 วันที่ผ่านมา\nแอปของระบบเป็นซอฟต์แวร์สำคัญสำหรับ Pixel และปิดไม่ได้ เพื่อให้เข้าใจง่าย สรุปจึงรวมเฉพาะแอปที่คุณใช้งานอยู่</string>
+    <string name="battery_usage_screen_advance_footer">ระบบจะไม่วัดการใช้งานแบตเตอรี่และเวลาอยู่หน้าจอขณะที่กำลังชาร์จโทรศัพท์\nระยะเวลาการใช้งานแบตเตอรี่ปกติจะคำนวณโดยอิงตามกิจกรรมในช่วง 14 วันที่ผ่านมา</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">เปิดแบตเตอรี่แบบปรับอัตโนมัติ</string>

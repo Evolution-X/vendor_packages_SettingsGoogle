@@ -6,9 +6,6 @@
     <!-- Button label for remove action [CHAR LIMIT=20] -->
     <string name="remove">Удалить</string>
 
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Например, Pixel Саши</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Нажмите, чтобы настроить фейсконтроль</string>
 
@@ -157,7 +154,7 @@
     <string name="battery_advance_info_menu">Сводки о расходе заряда батареи</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Расход заряда батареи и экранное время не измеряются, пока телефон заряжается.\nОбычное время работы от батареи рассчитывается на основе данных об активности за последние 14 дней.\nСистемные приложения необходимы для работы Pixel, поэтому их нельзя отключить. В сводках можно посмотреть сведения только по тем приложениям, которые вы часто используете.</string>
+    <string name="battery_usage_screen_advance_footer">Расход заряда батареи и экранное время не измеряются, пока телефон заряжается.\nОбычное время работы от батареи рассчитывается на основе данных об активности за последние 14 дней.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Включите адаптивное энергопотребление</string>

@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Por exemplo, Pixel do João.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Toque para configurar o Desbloqueio facial</string>
 
@@ -151,7 +148,7 @@
     <string name="battery_advance_info_menu">Resumos do uso da bateria</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">O uso da bateria e o tempo de tela não são medidos enquanto o smartphone está carregando.\nA duração normal da bateria é calculada com base nos últimos 14 dias de atividade.\nOs apps do sistema são essenciais para o Pixel e não podem ser desativados. Para simplificar, os resumos incluem apenas os apps que você usa com frequência.</string>
+    <string name="battery_usage_screen_advance_footer">O uso da bateria e o tempo de tela não são medidos enquanto o smartphone está carregando.\nA duração normal da bateria é calculada com base nos últimos 14 dias de atividade.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Ative a bateria adaptável</string>

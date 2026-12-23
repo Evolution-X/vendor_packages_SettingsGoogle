@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">बंद / स्क्रीन लेआउट साधा करा आणि मजकूर वाचण्यास सोपा करा</string>
     <string name="simple_mode_on_summary">सुरू / स्क्रीन लेआउट साधा करा आणि मजकूर वाचण्यास सोपा करा</string>
     <string name="simple_mode_summary">मजकुराच्या सुवाच्यतेमध्ये सुधारणा करा आणि स्क्रीन लेआउट व नेव्हिगेशन सोपे करा</string>
-    <string name="simple_mode_suw_description">सुटसुटीत डिझाइन आणि सहजसोप्या ऑनबोर्डिंगसाठी, Pixel हे आवश्यक ॲप्स व विजेट आपोआप डाउनलोड करू शकते, स्क्रीन लेआउट ऑप्टिमाइझ करू शकते, फॉंट अ‍ॅडजस्ट करू शकते आणि आणखी बरेच काही करू शकते</string>
+    <string name="simple_mode_suw_description">सुटसुटीत डिझाइन आणि सहजसोप्या ऑनबोर्डिंगसाठी, %1$s हे आवश्यक ॲप्स व विजेट आपोआप डाउनलोड करू शकते, स्क्रीन लेआउट ऑप्टिमाइझ करू शकते, फॉंट अ‍ॅडजस्ट करू शकते आणि आणखी बरेच काही करू शकते</string>
     <string name="simple_mode_suw_done_button">पूर्ण झाले</string>
     <string name="simple_mode_switch_title">सुलभ दृश्य वापरा</string>
     <string name="simple_mode_title">सुलभ दृश्य</string>

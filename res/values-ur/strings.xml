@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">بصیرت انگیز</string>
     <string name="battery_advance_info_positive_feedback_type_3">سمجھنے میں آسان</string>
     <string name="battery_advance_info_positive_feedback_type_4">مفید کارروائیاں</string>
-    <string name="battery_advance_info_settings_footer">‏حسب معمول بیٹری لائف کا حساب آپ کی پچھلی 14 دنوں کی سرگرمی کی بنیاد پر کیا جاتا ہے۔\nسسٹم ایپس آپ کے Pixel کے لیے ضروری سافٹ ویئر ہیں اور انہیں آف نہیں کیا جا سکتا۔ آسان بنانے کے لیے، خلاصوں میں صرف وہ ایپس شامل ہیں جنہیں آپ فعال طور پر استعمال کرتے ہیں۔</string>
+    <string name="battery_advance_info_settings_footer">‏حسب معمول بیٹری لائف کا حساب آپ کی پچھلی 14 دنوں کی سرگرمی کی بنیاد پر کیا جاتا ہے۔\nسسٹم ایپس آپ کے %1$s کے لیے ضروری سافٹ ویئر ہیں اور انہیں آف نہیں کیا جا سکتا۔ آسان بنانے کے لیے، خلاصوں میں صرف وہ ایپس شامل ہیں جنہیں آپ فعال طور پر استعمال کرتے ہیں۔</string>
     <string name="battery_advance_info_since_last_full_charge">پچھلے مکمل چارج کے بعد سے خلاصہ</string>
     <string name="battery_advance_info_update_action">‏‫Google Play اسٹور میں اپ ڈیٹ کریں</string>
     <string name="battery_advance_info_version_error">خلاصہ دیکھنے کے لیے %1$s ایپ کو اپ ڈیٹ کریں</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">اپنے سر کا رخ تیر کی طرف کريں</string>
     <string name="face_enrolling_turned_too_far">سر کو تھوڑا کم گھمائیں</string>
     <string name="fast_pair_device_not_found_dialog_title">منسلک ہونے میں ناکام</string>
-    <string name="fast_pair_device_not_found_other_device_description">‏اس آلہ کو اپنے Pixel فون کے قریب لے جائیں اور دوبارہ کوشش کریں۔</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">‏ایئربڈز کیس کھولیں اور اسے اپنے Pixel فون کے قریب لے جائیں، پھر دوبارہ کوشش کریں۔</string>
+    <string name="fast_pair_device_not_found_other_device_description">‏اس آلہ کو اپنے %1$s فون کے قریب لے جائیں اور دوبارہ کوشش کریں۔</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">‏ایئربڈز کیس کھولیں اور اسے اپنے %1$s فون کے قریب لے جائیں، پھر دوبارہ کوشش کریں۔</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">فنگر پرنٹ سیٹ اپ کریں</string>
     <string name="firmware_update_accessory_version_number_title">ایکسیسری فرم ویئر</string>
     <string name="firmware_update_status_category">آلہ فرم ویئر کی صورتحال</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">اپ ڈیٹس چیک کی جا رہی ہیں…</string>
     <string name="software_update_banner_up_to_date">آپ کا آلہ اپ ٹو ڈیٹ ہے</string>
     <string name="software_update_banner_update_available">اپ ڈیٹس دستیاب ہیں</string>
-    <string name="software_update_can_be_updated_header">‏اپنے Pixel کو مزید بہتر بنائیں</string>
+    <string name="software_update_can_be_updated_header">‏اپنے %1$s کو مزید بہتر بنائیں</string>
     <string name="software_update_detail_indication_1_update_available">1 اپ ڈیٹ دستیاب ہے</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d اپ ڈیٹس دستیاب ہیں</string>
     <string name="software_update_detail_indication_action_required">کارروائی درکار ہے</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">‏اپنے Pixel کو اپ ٹو ڈیٹ رکھیں</string>
     <string name="software_update_pending_update_summary">زیر التوا اپ ڈیٹ</string>
     <string name="software_update_unknown_state_summary">بعد میں دوبارہ چیک کریں</string>
-    <string name="software_update_up_to_date_header">‏آپ کا Pixel اپ ٹو ڈیٹ ہے</string>
+    <string name="software_update_up_to_date_header">‏آپ کا %1$s اپ ٹو ڈیٹ ہے</string>
     <string name="software_update_up_to_date_summary">اپ ٹو ڈیٹ</string>
     <string name="software_update_up_to_specific_date_summary">%1$s کو اپ ڈیٹ کر دیا گیا</string>
     <string name="software_update_update_available_summary">اپ ڈیٹ دستیاب ہے</string>

@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Məs, Joe\'nin Pixel\'i.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Üz ayarlamaq üçün toxunun</string>
 
@@ -151,7 +148,7 @@
     <string name="battery_advance_info_menu">Batareya istifadəsi üzrə xülasələr</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Telefon şarj edilərkən batareya istifadəsi və ekran vaxtı ölçülmür.\nAdi batareya ömrü son 14 günlük fəaliyyətiniz əsasında hesablanır.\nSistem tətbiqləri Pixel üçün vacib proqram təminatıdır və deaktiv edilə bilməz. Sadə dillə desək, xülasələrə yalnız aktiv istifadə etdiyiniz tətbiqlər daxildir.</string>
+    <string name="battery_usage_screen_advance_footer">Telefon şarj edilərkən batareya istifadəsi və ekran vaxtı ölçülmür.\nAdi batareya ömrü son 14 günlük fəaliyyətiniz əsasında hesablanır.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Adaptiv Batareyanı aktiv edin</string>

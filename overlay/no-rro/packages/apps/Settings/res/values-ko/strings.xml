@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">예: 수지의 Pixel</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">얼굴 인식을 설정하려면 탭하세요.</string>
 
@@ -154,7 +151,7 @@
     <string name="battery_advance_info_menu">배터리 사용량 요약</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">휴대전화가 충전 중일 때는 배터리 사용량과 기기 사용 시간이 측정되지 않습니다.\n일반적인 배터리 수명은 지난 14일간의 활동을 기준으로 계산됩니다.\n시스템 앱은 Pixel에 필수적인 소프트웨어이므로 사용 중지할 수 없습니다. 요약에는 사용자가 직접 사용하는 앱만 포함됩니다.</string>
+    <string name="battery_usage_screen_advance_footer">휴대전화가 충전 중일 때는 배터리 사용량과 기기 사용 시간이 측정되지 않습니다.\n일반적인 배터리 수명은 지난 14일간의 활동을 기준으로 계산됩니다.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">배터리 자동 조절을 사용 설정하세요</string>

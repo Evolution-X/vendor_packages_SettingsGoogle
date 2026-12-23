@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">مفيدة</string>
     <string name="battery_advance_info_positive_feedback_type_3">يسهل فهمها</string>
     <string name="battery_advance_info_positive_feedback_type_4">إجراءات مفيدة</string>
-    <string name="battery_advance_info_settings_footer">‏يتم احتساب عمر البطارية المعتاد استنادًا إلى نشاطك خلال آخر 14 يومًا.\nتُعدّ تطبيقات النظام برامج أساسية لجهاز Pixel ولا يمكن إيقافها. ولتسهيل التجربة، لا تتضمّن الملخّصات سوى التطبيقات المستخدَمة بشكل نشط.</string>
+    <string name="battery_advance_info_settings_footer">‏يتم احتساب عمر البطارية المعتاد استنادًا إلى نشاطك خلال آخر 14 يومًا.\nتُعدّ تطبيقات النظام برامج أساسية لجهاز %1$s ولا يمكن إيقافها. ولتسهيل التجربة، لا تتضمّن الملخّصات سوى التطبيقات المستخدَمة بشكل نشط.</string>
     <string name="battery_advance_info_since_last_full_charge">ملخّص عن استخدام البطارية منذ آخر شحن كامل</string>
     <string name="battery_advance_info_update_action">‏التحديث في \"متجر Google Play\"</string>
     <string name="battery_advance_info_version_error">يجب تحديث تطبيق \"%1$s\" للاطّلاع على الملخّص</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">حرّك رأسك باتجاه السهم.</string>
     <string name="face_enrolling_turned_too_far">إدارة الرأس أقل من ذلك بقليل</string>
     <string name="fast_pair_device_not_found_dialog_title">تعذَّر الاتصال بالجهاز</string>
-    <string name="fast_pair_device_not_found_other_device_description">‏يُرجى تقريب هذا الجهاز من هاتف Pixel والمحاولة مجددًا.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">‏يُرجى فتح حافظة سمّاعات الأذن وتقريبها إلى هاتف Pixel والمحاولة مجددًا.</string>
+    <string name="fast_pair_device_not_found_other_device_description">‏يُرجى تقريب هذا الجهاز من هاتف %1$s والمحاولة مجددًا.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">‏يُرجى فتح حافظة سمّاعات الأذن وتقريبها إلى هاتف %1$s والمحاولة مجددًا.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">إعداد بصمة إصبع</string>
     <string name="firmware_update_accessory_version_number_title">البرامج الثابتة للجهاز الملحق</string>
     <string name="firmware_update_status_category">حالة البرامج الثابتة على الجهاز</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">جارٍ البحث عن تحديثات…</string>
     <string name="software_update_banner_up_to_date">جهازك مُحدَّث</string>
     <string name="software_update_banner_update_available">تتوفّر تحديثات</string>
-    <string name="software_update_can_be_updated_header">‏تحسين أداء جهاز Pixel</string>
+    <string name="software_update_can_be_updated_header">‏تحسين أداء جهاز %1$s</string>
     <string name="software_update_detail_indication_1_update_available">يتوفّر تحديث واحد</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">عدد التحديثات المتوفرة: %1$d</string>
     <string name="software_update_detail_indication_action_required">مطلوب اتخاذ إجراء</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">‏تأكّد من إبقاء جهاز Pixel محدّثًا دائمًا.</string>
     <string name="software_update_pending_update_summary">في انتظار التحديث</string>
     <string name="software_update_unknown_state_summary">يُرجى إعادة التحقّق لاحقًا.</string>
-    <string name="software_update_up_to_date_header">‏هاتف Pixel مُحدّث</string>
+    <string name="software_update_up_to_date_header">‏هاتف %1$s مُحدّث</string>
     <string name="software_update_up_to_date_summary">محدّث</string>
     <string name="software_update_up_to_specific_date_summary">‏تم تحديثه في ‎%1$s</string>
     <string name="software_update_update_available_summary">يتوفّر تحديث</string>

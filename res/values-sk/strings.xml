@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Informatívne</string>
     <string name="battery_advance_info_positive_feedback_type_3">Ľahko pochopiteľné</string>
     <string name="battery_advance_info_positive_feedback_type_4">Užitočné akcie</string>
-    <string name="battery_advance_info_settings_footer">Obvyklá výdrž batérie sa počíta na základe aktivity za posledných 14 dní.\nSystémové aplikácie sú základný softvér pre Pixel a nedajú sa vypnúť. Pre zjednodušenie zahŕňajú súhrny iba aplikácie, ktoré aktívne používate.</string>
+    <string name="battery_advance_info_settings_footer">Obvyklá výdrž batérie sa počíta na základe aktivity za posledných 14 dní.\nSystémové aplikácie sú základný softvér pre %1$s a nedajú sa vypnúť. Pre zjednodušenie zahŕňajú súhrny iba aplikácie, ktoré aktívne používate.</string>
     <string name="battery_advance_info_since_last_full_charge">Súhrn od posledného úplného nabitia</string>
     <string name="battery_advance_info_update_action">Aktualizovať v Obchode Google Play</string>
     <string name="battery_advance_info_version_error">Ak chcete zobraziť súhrn, aktualizujte aplikáciu %1$s</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Otočte hlavu smerom k šípke</string>
     <string name="face_enrolling_turned_too_far">Natočte hlavu o niečo menej</string>
     <string name="fast_pair_device_not_found_dialog_title">Nepodarilo sa pripojiť</string>
-    <string name="fast_pair_device_not_found_other_device_description">Priblížte toto zariadenie k telefónu Pixel a skúste to znova.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Otvorte puzdro na slúchadlá do uší, priblížte ho k telefónu Pixel a skúste to znova.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Priblížte toto zariadenie k telefónu %1$s a skúste to znova.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Otvorte puzdro na slúchadlá do uší, priblížte ho k telefónu %1$s a skúste to znova.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Nastaviť odtlačok prsta</string>
     <string name="firmware_update_accessory_version_number_title">Firmvér príslušenstva</string>
     <string name="firmware_update_status_category">Stav firmvéru zariadenia</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Kontroluje sa dostupnosť aktualizácií…</string>
     <string name="software_update_banner_up_to_date">Zariadenie je aktuálne</string>
     <string name="software_update_banner_update_available">K dispozícii sú aktualizácie</string>
-    <string name="software_update_can_be_updated_header">Zlepšite si Pixel</string>
+    <string name="software_update_can_be_updated_header">Zlepšite si %1$s</string>
     <string name="software_update_detail_indication_1_update_available">K dispozícii je jedna aktualizácia</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">K dispozícii sú aktualizácie (%1$d)</string>
     <string name="software_update_detail_indication_action_required">Vyžaduje sa akcia</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Udržujte si Pixel aktuálny</string>
     <string name="software_update_pending_update_summary">Čakajúca aktualizácia</string>
     <string name="software_update_unknown_state_summary">Vráťte sa sem neskôr</string>
-    <string name="software_update_up_to_date_header">Pixel je aktuálny</string>
+    <string name="software_update_up_to_date_header">%1$s je aktuálny</string>
     <string name="software_update_up_to_date_summary">Softvér je aktuálny</string>
     <string name="software_update_up_to_specific_date_summary">Aktualizácia %1$s</string>
     <string name="software_update_update_available_summary">K dispozícii je aktualizácia</string>

@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Argigarria da</string>
     <string name="battery_advance_info_positive_feedback_type_3">Ulerterraza da</string>
     <string name="battery_advance_info_positive_feedback_type_4">Ekintza lagungarriak ditu</string>
-    <string name="battery_advance_info_settings_footer">Azken 14 egunetako jardueretan oinarrituta kalkulatzen da bateriaren ohiko iraupena.\nSistemaren aplikazioak ezinbesteko softwarea dira Pixel-erako eta ezin dira desaktibatu. Hitz gutxitan, aktiboki erabiltzen dituzun aplikazioak soilik sartzen dira laburpenetan.</string>
+    <string name="battery_advance_info_settings_footer">Azken 14 egunetako jardueretan oinarrituta kalkulatzen da bateriaren ohiko iraupena.\nSistemaren aplikazioak ezinbesteko softwarea dira %1$s-erako eta ezin dira desaktibatu. Hitz gutxitan, aktiboki erabiltzen dituzun aplikazioak soilik sartzen dira laburpenetan.</string>
     <string name="battery_advance_info_since_last_full_charge">Laburpena, bateria guztiz kargatu zenetik</string>
     <string name="battery_advance_info_update_action">Eguneratu Google Play Store-n</string>
     <string name="battery_advance_info_version_error">Laburpena ikusteko, eguneratu %1$s aplikazioa</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Biratu burua gezirantz</string>
     <string name="face_enrolling_turned_too_far">Biratu burua apur bat gutxiago</string>
     <string name="fast_pair_device_not_found_dialog_title">Ezin izan da konektatu</string>
-    <string name="fast_pair_device_not_found_other_device_description">Hurbildu gailua Pixel telefonora eta saiatu berriro.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Ireki aurikularretarako kutxa eta hurbil ezazu Pixel telefonora. Gero, saiatu berriro.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Hurbildu gailua %1$s telefonora eta saiatu berriro.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Ireki aurikularretarako kutxa eta hurbil ezazu %1$s telefonora. Gero, saiatu berriro.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Konfiguratu hatz-marka</string>
     <string name="firmware_update_accessory_version_number_title">Firmware osagarria</string>
     <string name="firmware_update_status_category">Gailuaren firmwarearen egoera</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Eguneratzeak bilatzen…</string>
     <string name="software_update_banner_up_to_date">Gailua eguneratuta dago</string>
     <string name="software_update_banner_update_available">Eguneratzeak daude</string>
-    <string name="software_update_can_be_updated_header">Hobetu Pixel-a</string>
+    <string name="software_update_can_be_updated_header">Hobetu %1$s-a</string>
     <string name="software_update_detail_indication_1_update_available">Eguneratze bat dago</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d eguneratze daude</string>
     <string name="software_update_detail_indication_action_required">Zerbait egin behar duzu</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Mantendu Pixel-a eguneratuta</string>
     <string name="software_update_pending_update_summary">Eguneratzearen zain</string>
     <string name="software_update_unknown_state_summary">Itzuli geroago</string>
-    <string name="software_update_up_to_date_header">Pixel-a eguneratuta dago</string>
+    <string name="software_update_up_to_date_header">%1$s-a eguneratuta dago</string>
     <string name="software_update_up_to_date_summary">Eguneratuta</string>
     <string name="software_update_up_to_specific_date_summary">Eguneratze-data: %1$s</string>
     <string name="software_update_update_available_summary">Eguneratu egin daiteke</string>

@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">অন্তৰ্দৃষ্টিপূৰ্ণ</string>
     <string name="battery_advance_info_positive_feedback_type_3">বুজিবলৈ সহজ</string>
     <string name="battery_advance_info_positive_feedback_type_4">উপযোগী কাৰ্য</string>
-    <string name="battery_advance_info_settings_footer">যোৱা ১৪ দিনত আপুনি কৰা কাৰ্যকলাপৰ ভিত্তিত সচৰাচৰ বেটাৰীৰ অৱস্থা গণনা কৰা হয়।\nআপোনাৰ Pixelৰ বাবে ছিষ্টেম এপ্‌সমূহ আৱশ্যকীয় ছফ্টৱেৰ আৰু সেইসমূহ অফ কৰিব নোৱাৰি। সহজ কৰিবলৈ, কেৱল আপুনি সক্ৰিয়ভাৱে ব্যৱহাৰ কৰা এপ্‌সমূহ সাৰাংশত অন্তৰ্ভুক্ত কৰা হয়।</string>
+    <string name="battery_advance_info_settings_footer">যোৱা ১৪ দিনত আপুনি কৰা কাৰ্যকলাপৰ ভিত্তিত সচৰাচৰ বেটাৰীৰ অৱস্থা গণনা কৰা হয়।\nআপোনাৰ %1$sৰ বাবে ছিষ্টেম এপ্‌সমূহ আৱশ্যকীয় ছফ্টৱেৰ আৰু সেইসমূহ অফ কৰিব নোৱাৰি। সহজ কৰিবলৈ, কেৱল আপুনি সক্ৰিয়ভাৱে ব্যৱহাৰ কৰা এপ্‌সমূহ সাৰাংশত অন্তৰ্ভুক্ত কৰা হয়।</string>
     <string name="battery_advance_info_since_last_full_charge">অন্তিমবাৰ সম্পূৰ্ণৰূপে চাৰ্জ হোৱাৰ পাছৰ সাৰাংশ</string>
     <string name="battery_advance_info_update_action">Google Play Storeত আপডে’ট কৰক</string>
     <string name="battery_advance_info_version_error">সাৰাংশ চাবলৈ %1$s এপ্‌টো আপডে’ট কৰক</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">আপোনাৰ মূৰটো কাঁড়ডালৰ ফালে ঘূৰাওক</string>
     <string name="face_enrolling_turned_too_far">মূৰটো অলপ কমকৈ ঘূৰাওক</string>
     <string name="fast_pair_device_not_found_dialog_title">সংযোগ কৰিব পৰা নগ’ল</string>
-    <string name="fast_pair_device_not_found_other_device_description">এই ডিভাইচটো আপোনাৰ Pixel ফ’নটোৰ ওচৰলৈ নিয়ক আৰু পুনৰ চেষ্টা কৰক।</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">ইয়েৰবাডৰ কে’ছটো খোলক আৰু সেইটো আপোনাৰ Pixel ফ’নটোৰ ওচৰলৈ নিয়ক, তাৰ পাছত পুনৰ চেষ্টা কৰক।</string>
+    <string name="fast_pair_device_not_found_other_device_description">এই ডিভাইচটো আপোনাৰ %1$s ফ’নটোৰ ওচৰলৈ নিয়ক আৰু পুনৰ চেষ্টা কৰক।</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">ইয়েৰবাডৰ কে’ছটো খোলক আৰু সেইটো আপোনাৰ %1$s ফ’নটোৰ ওচৰলৈ নিয়ক, তাৰ পাছত পুনৰ চেষ্টা কৰক।</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">ফিংগাৰপ্ৰিণ্ট ছেট আপ কৰক</string>
     <string name="firmware_update_accessory_version_number_title">আনুষংগিক ফাৰ্মৱেৰ</string>
     <string name="firmware_update_status_category">ডিভাইচৰ ফাৰ্মৱেৰৰ স্থিতি</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">আপডে’ট আছে নেকি পৰীক্ষা কৰি থকা হৈছে…</string>
     <string name="software_update_banner_up_to_date">আপোনাৰ ডিভাইচটো আপ-টু-ডে’ট হৈ আছে</string>
     <string name="software_update_banner_update_available">আপডে’ট উপলব্ধ</string>
-    <string name="software_update_can_be_updated_header">আপোনাৰ Pixel আৰু উন্নত কৰক</string>
+    <string name="software_update_can_be_updated_header">আপোনাৰ %1$s আৰু উন্নত কৰক</string>
     <string name="software_update_detail_indication_1_update_available">১ টা আপডে’ট উপলব্ধ</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d টা আপডে’ট উপলব্ধ</string>
     <string name="software_update_detail_indication_action_required">কাৰ্যব্যৱস্থা লোৱাৰ প্ৰয়োজন</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">আপোনাৰ Pixel আপ টু ডে’ট কৰি ৰাখক</string>
     <string name="software_update_pending_update_summary">বাকী থকা আপডে’ট</string>
     <string name="software_update_unknown_state_summary">পাছত পুনৰ চাওক</string>
-    <string name="software_update_up_to_date_header">আপোনাৰ Pixel আপ টু ডে’ট আছে</string>
+    <string name="software_update_up_to_date_header">আপোনাৰ %1$s আপ টু ডে’ট আছে</string>
     <string name="software_update_up_to_date_summary">আপ টু ডে’ট</string>
     <string name="software_update_up_to_specific_date_summary">%1$sত আপডে’ট কৰা হৈছে</string>
     <string name="software_update_update_available_summary">আপডে’ট উপলব্ধ</string>

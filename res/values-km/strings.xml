@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">ស៊ីជម្រៅ</string>
     <string name="battery_advance_info_positive_feedback_type_3">ងាយស្រួលយល់</string>
     <string name="battery_advance_info_positive_feedback_type_4">សកម្មភាពមានប្រយោជន៍</string>
-    <string name="battery_advance_info_settings_footer">រយៈពេលប្រើប្រាស់កម្រិតថាមពលថ្មត្រូវបានគណនាដោយផ្អែកលើសកម្មភាព 14 ថ្ងៃចុងក្រោយរបស់អ្នក។\nកម្មវិធីប្រព័ន្ធ គឺជាកម្មវិធីដែលសំខាន់សម្រាប់ Pixel របស់អ្នក និងមិនអាចបិទបានទេ។ ដើម្បីឱ្យកាន់តែសាមញ្ញ សេចក្ដីសង្ខេបរួមបញ្ចូលតែកម្មវិធីដែលអ្នកប្រើប្រាស់យ៉ាងសកម្មប៉ុណ្ណោះ។</string>
+    <string name="battery_advance_info_settings_footer">រយៈពេលប្រើប្រាស់កម្រិតថាមពលថ្មត្រូវបានគណនាដោយផ្អែកលើសកម្មភាព 14 ថ្ងៃចុងក្រោយរបស់អ្នក។\nកម្មវិធីប្រព័ន្ធ គឺជាកម្មវិធីដែលសំខាន់សម្រាប់ %1$s របស់អ្នក និងមិនអាចបិទបានទេ។ ដើម្បីឱ្យកាន់តែសាមញ្ញ សេចក្ដីសង្ខេបរួមបញ្ចូលតែកម្មវិធីដែលអ្នកប្រើប្រាស់យ៉ាងសកម្មប៉ុណ្ណោះ។</string>
     <string name="battery_advance_info_since_last_full_charge">សេចក្ដីសង្ខេបចាប់តាំងពីសាកថ្មពេញលើកចុងក្រោយ</string>
     <string name="battery_advance_info_update_action">ដំឡើងកំណែនៅក្នុង Google Play Store</string>
     <string name="battery_advance_info_version_error">ដំឡើងកំណែកម្មវិធី %1$s ដើម្បីមើលសេចក្ដីសង្ខេប</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">ងាកក្បាល​របស់អ្នក​តាម​សញ្ញាព្រួញ</string>
     <string name="face_enrolling_turned_too_far">បែរក្បាល​តិចជាងមុនបន្តិច</string>
     <string name="fast_pair_device_not_found_dialog_title">មិន​អាច​ភ្ជាប់​បានទេ</string>
-    <string name="fast_pair_device_not_found_other_device_description">ផ្លាស់ទីឧបករណ៍នេះទៅជិតទូរសព្ទ Pixel របស់អ្នក រួចព្យាយាមម្ដងទៀត។</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">បើកប្រអប់កាស រួចដាក់វាទៅជិតទូរសព្ទ Pixel របស់អ្នក ហើយព្យាយាមម្ដងទៀត។</string>
+    <string name="fast_pair_device_not_found_other_device_description">ផ្លាស់ទីឧបករណ៍នេះទៅជិតទូរសព្ទ %1$s របស់អ្នក រួចព្យាយាមម្ដងទៀត។</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">បើកប្រអប់កាស រួចដាក់វាទៅជិតទូរសព្ទ %1$s របស់អ្នក ហើយព្យាយាមម្ដងទៀត។</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">រៀបចំស្នាមម្រាមដៃ</string>
     <string name="firmware_update_accessory_version_number_title">កម្មវិធី​បង្កប់គ្រឿងគួបផ្សំ</string>
     <string name="firmware_update_status_category">ស្ថានភាព​កម្មវិធីបង្កប់​របស់ឧបករណ៍</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">កំពុង​រកមើល​កំណែថ្មី…</string>
     <string name="software_update_banner_up_to_date">ឧបករណ៍​របស់អ្នក​បានដំឡើងកំណែថ្មី​ហើយ</string>
     <string name="software_update_banner_update_available">មានកំណែថ្មី</string>
-    <string name="software_update_can_be_updated_header">ធ្វើឱ្យ Pixel របស់អ្នកកាន់តែប្រសើរ</string>
+    <string name="software_update_can_be_updated_header">ធ្វើឱ្យ %1$s របស់អ្នកកាន់តែប្រសើរ</string>
     <string name="software_update_detail_indication_1_update_available">មាន​កំណែថ្មី 1</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">មាន​កំណែថ្មី %1$d</string>
     <string name="software_update_detail_indication_action_required">តម្រូវឱ្យធ្វើសកម្មភាព</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">រក្សាឱ្យ Pixel របស់អ្នកមានកំណែថ្មីបំផុត</string>
     <string name="software_update_pending_update_summary">កំណែថ្មី​កំពុងរង់ចាំ</string>
     <string name="software_update_unknown_state_summary">សូមពិនិត្យមើលម្តងទៀតនៅពេលក្រោយ</string>
-    <string name="software_update_up_to_date_header">Pixel របស់អ្នក​មានកំណែ​ថ្មីបំផុតហើយ</string>
+    <string name="software_update_up_to_date_header">%1$s របស់អ្នក​មានកំណែ​ថ្មីបំផុតហើយ</string>
     <string name="software_update_up_to_date_summary">មានកំណែថ្មីបំផុតហើយ</string>
     <string name="software_update_up_to_specific_date_summary">បានដំឡើងកំណែនៅថ្ងៃទី %1$s</string>
     <string name="software_update_update_available_summary">មាន​កំណែថ្មី</string>

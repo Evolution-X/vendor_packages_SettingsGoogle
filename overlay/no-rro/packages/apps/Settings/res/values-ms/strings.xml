@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Mis., Pixel Johari.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Ketik untuk menyediakan wajah</string>
 
@@ -148,7 +145,7 @@
     <string name="battery_advance_info_menu">Ringkasan penggunaan bateri</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Penggunaan bateri dan masa skrin tidak diukur semasa telefon sedang dicas.\nHayat bateri biasa dikira berdasarkan aktiviti anda sepanjang 14 hari yang lalu.\nApl sistem merupakan perisian penting untuk Pixel anda dan tidak boleh dimatikan. Untuk memudahkan, ringkasan hanya menyertakan apl yang anda gunakan secara aktif.</string>
+    <string name="battery_usage_screen_advance_footer">Penggunaan bateri dan masa skrin tidak diukur semasa telefon sedang dicas.\nHayat bateri biasa dikira berdasarkan aktiviti anda sepanjang 14 hari yang lalu.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Hidupkan Bateri Boleh Suai</string>

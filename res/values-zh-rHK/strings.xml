@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">見解獨到</string>
     <string name="battery_advance_info_positive_feedback_type_3">容易理解</string>
     <string name="battery_advance_info_positive_feedback_type_4">操作實用</string>
-    <string name="battery_advance_info_settings_footer">一般電池壽命是根據你過去 14 天的活動計算。\n系統應用程式是 Pixel 的重要軟件，不可關閉。為簡化起見，摘要只包括你常用的應用程式。</string>
+    <string name="battery_advance_info_settings_footer">一般電池壽命是根據你過去 14 天的活動計算。\n系統應用程式是 %1$s 的重要軟件，不可關閉。為簡化起見，摘要只包括你常用的應用程式。</string>
     <string name="battery_advance_info_since_last_full_charge">上次充滿電後的摘要</string>
     <string name="battery_advance_info_update_action">前往「Google Play 商店」更新</string>
     <string name="battery_advance_info_version_error">更新「%1$s」應用程式以查看摘要</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">將頭部轉至箭頭的方向</string>
     <string name="face_enrolling_turned_too_far">請減少頭部轉動幅度</string>
     <string name="fast_pair_device_not_found_dialog_title">無法連線</string>
-    <string name="fast_pair_device_not_found_other_device_description">請將此裝置放近 Pixel 手機，然後重試。</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">請開啟耳塞充電盒並放近 Pixel 手機，然後重試。</string>
+    <string name="fast_pair_device_not_found_other_device_description">請將此裝置放近 %1$s 手機，然後重試。</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">請開啟耳塞充電盒並放近 %1$s 手機，然後重試。</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">設定指紋</string>
     <string name="firmware_update_accessory_version_number_title">配件韌體</string>
     <string name="firmware_update_status_category">裝置韌體狀態</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">正在檢查更新…</string>
     <string name="software_update_banner_up_to_date">你的裝置已是最新版本</string>
     <string name="software_update_banner_update_available">有可用的更新</string>
-    <string name="software_update_can_be_updated_header">讓 Pixel 更臻完善</string>
+    <string name="software_update_can_be_updated_header">讓 %1$s 更臻完善</string>
     <string name="software_update_detail_indication_1_update_available">1 項更新</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d 項可用的更新</string>
     <string name="software_update_detail_indication_action_required">請即行動</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">讓 Pixel 保持最新狀態</string>
     <string name="software_update_pending_update_summary">待更新</string>
     <string name="software_update_unknown_state_summary">請稍後再來看看</string>
-    <string name="software_update_up_to_date_header">Pixel 目前是最新版本</string>
+    <string name="software_update_up_to_date_header">%1$s 目前是最新版本</string>
     <string name="software_update_up_to_date_summary">最新版本</string>
     <string name="software_update_up_to_specific_date_summary">更新日期：%1$s</string>
     <string name="software_update_update_available_summary">有更新</string>

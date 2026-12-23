@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Мисалы, Асандын Pixel түзмөгү.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Коюу үчүн басып коюңуз</string>
 
@@ -148,7 +145,7 @@
     <string name="battery_advance_info_menu">Батареянын колдонулушу жөнүндө кыскача маалымат</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Телефон кубатталып жатканда, батареянын колдонулушу жана түзмөктү колдонуу убакыты өлчөнбөйт.\nБатареянын кадимки иштөө мөөнөтү акыркы 14 күндөгү аракеттериңиздин негизинде эсептелет.\nСистеманын колдонмолору Pixel үчүн маанилүү программалар жана аларды өчүрүүгө болбойт. Жыйынтыктарды жөнөкөйлөтүү үчүн сиз жигердүү колдонгон колдонмолор гана камтылат.</string>
+    <string name="battery_usage_screen_advance_footer">Телефон кубатталып жатканда, батареянын колдонулушу жана түзмөктү колдонуу убакыты өлчөнбөйт.\nБатареянын кадимки иштөө мөөнөтү акыркы 14 күндөгү аракеттериңиздин негизинде эсептелет.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Adaptive Battery функциясын иштетесиз</string>

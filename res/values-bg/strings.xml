@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Информативно</string>
     <string name="battery_advance_info_positive_feedback_type_3">Лесноразбираемо</string>
     <string name="battery_advance_info_positive_feedback_type_4">Полезни действия</string>
-    <string name="battery_advance_info_settings_footer">Обичайният живот на батерията се изчислява въз основа на активността ви през последните 14 дни.\nСистемните приложения са софтуер от съществено значение за устройството ви Pixel и не могат да бъдат изключени. За по-лесно разбиране обобщенията включват само приложенията, които използвате активно.</string>
+    <string name="battery_advance_info_settings_footer">Обичайният живот на батерията се изчислява въз основа на активността ви през последните 14 дни.\nСистемните приложения са софтуер от съществено значение за устройството ви %1$s и не могат да бъдат изключени. За по-лесно разбиране обобщенията включват само приложенията, които използвате активно.</string>
     <string name="battery_advance_info_since_last_full_charge">Обобщена информация след последното пълно зареждане</string>
     <string name="battery_advance_info_update_action">Актуализиране в Google Play Магазин</string>
     <string name="battery_advance_info_version_error">Актуализирайте приложението %1$s, за да видите обобщението</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Завъртете главата си към стрелката</string>
     <string name="face_enrolling_turned_too_far">Не завъртайте главата си толкова много</string>
     <string name="fast_pair_device_not_found_dialog_title">Свързването не бе успешно</string>
-    <string name="fast_pair_device_not_found_other_device_description">Приближете това устройство до телефона си Pixel и опитайте отново.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Отворете кутийката за слушалки, приближете я до Pixel и опитайте отново.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Приближете това устройство до телефона си %1$s и опитайте отново.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Отворете кутийката за слушалки, приближете я до %1$s и опитайте отново.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Настройване</string>
     <string name="firmware_update_accessory_version_number_title">Фърмуер за аксесоари</string>
     <string name="firmware_update_status_category">Състояние на фърмуера на устройството</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Проверява се за актуализации…</string>
     <string name="software_update_banner_up_to_date">Устройството ви е актуално</string>
     <string name="software_update_banner_update_available">Налице са актуализации</string>
-    <string name="software_update_can_be_updated_header">Направете своя Pixel още по-добър</string>
+    <string name="software_update_can_be_updated_header">Направете своя %1$s още по-добър</string>
     <string name="software_update_detail_indication_1_update_available">Налице е 1 актуализация</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Налице са %1$d актуализации</string>
     <string name="software_update_detail_indication_action_required">Изисква се действие</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Поддържайте своя Pixel актуален</string>
     <string name="software_update_pending_update_summary">Изчакваща актуализация</string>
     <string name="software_update_unknown_state_summary">Проверете отново по-късно</string>
-    <string name="software_update_up_to_date_header">Вашият Pixel е актуален</string>
+    <string name="software_update_up_to_date_header">Вашият %1$s е актуален</string>
     <string name="software_update_up_to_date_summary">Актуално</string>
     <string name="software_update_up_to_specific_date_summary">Актуализирано на %1$s</string>
     <string name="software_update_update_available_summary">Налице е актуализация</string>

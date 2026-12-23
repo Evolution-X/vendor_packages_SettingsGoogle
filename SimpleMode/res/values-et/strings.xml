@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Väljas / Lihtsustage ekraanipaigutust ja muutke tekst loetavamaks</string>
     <string name="simple_mode_on_summary">Sees / Lihtsustage ekraanipaigutust ja muutke tekst loetavamaks</string>
     <string name="simple_mode_summary">Täiustage teksti loetavust ning hõlbustage ekraanipaigutust ja navigeerimist</string>
-    <string name="simple_mode_suw_description">Pixel saab puhtama disaini ja lihtsama kasutuselevõtu jaoks olulised rakendused ja vidinad automaatselt alla laadida, optimeerida ekraanipaigutust, kohandada fonti ja muud.</string>
+    <string name="simple_mode_suw_description">%1$s saab puhtama disaini ja lihtsama kasutuselevõtu jaoks olulised rakendused ja vidinad automaatselt alla laadida, optimeerida ekraanipaigutust, kohandada fonti ja muud.</string>
     <string name="simple_mode_suw_done_button">Valmis</string>
     <string name="simple_mode_switch_title">Kasuta lihtsat vaadet</string>
     <string name="simple_mode_title">Lihtne vaade</string>

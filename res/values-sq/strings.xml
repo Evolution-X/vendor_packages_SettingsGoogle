@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Informuese</string>
     <string name="battery_advance_info_positive_feedback_type_3">Të lehta për t\'u kuptuar</string>
     <string name="battery_advance_info_positive_feedback_type_4">Veprime të dobishme</string>
-    <string name="battery_advance_info_settings_footer">Kohëzgjatja e zakonshme e baterisë llogaritet bazuar në 14 ditët e fundit të aktivitetit tënd.\nAplikacionet e sistemit janë softuerë thelbësorë për pajisjen tënde Pixel dhe nuk mund të çaktivizohen. Për ta thjeshtuar, përmbledhjet përfshijnë vetëm aplikacionet që përdor në mënyrë aktive.</string>
+    <string name="battery_advance_info_settings_footer">Kohëzgjatja e zakonshme e baterisë llogaritet bazuar në 14 ditët e fundit të aktivitetit tënd.\nAplikacionet e sistemit janë softuerë thelbësorë për pajisjen tënde %1$s dhe nuk mund të çaktivizohen. Për ta thjeshtuar, përmbledhjet përfshijnë vetëm aplikacionet që përdor në mënyrë aktive.</string>
     <string name="battery_advance_info_since_last_full_charge">Përmbledhja që nga karikimi i fundit i plotë</string>
     <string name="battery_advance_info_update_action">Përditëso në \"Dyqanin e Google Play\"</string>
     <string name="battery_advance_info_version_error">Përditëso aplikacionin %1$s për të parë përmbledhjen</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Ktheje kokën drejt shigjetës</string>
     <string name="face_enrolling_turned_too_far">Ktheje më pak kokën</string>
     <string name="fast_pair_device_not_found_dialog_title">Lidhja dështoi</string>
-    <string name="fast_pair_device_not_found_other_device_description">Afroje këtë pajisje me telefonin Pixel dhe provo sërish.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Hap kasën e kufjeve të vogla, afroje me telefonin Pixel dhe më pas provo sërish.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Afroje këtë pajisje me telefonin %1$s dhe provo sërish.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Hap kasën e kufjeve të vogla, afroje me telefonin %1$s dhe më pas provo sërish.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Konfiguro gjurmën e gishtit</string>
     <string name="firmware_update_accessory_version_number_title">Firmueri i aksesorit</string>
     <string name="firmware_update_status_category">Statusi i firmuerit të pajisjes</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Po kontrollon për përditësime…</string>
     <string name="software_update_banner_up_to_date">Pajisja jote është e përditësuar</string>
     <string name="software_update_banner_update_available">Ofrohen përditësime</string>
-    <string name="software_update_can_be_updated_header">Bëje pajisjen tënde Pixel akoma më të mirë</string>
+    <string name="software_update_can_be_updated_header">Bëje pajisjen tënde %1$s akoma më të mirë</string>
     <string name="software_update_detail_indication_1_update_available">Ofrohet 1 përditësim</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Ofrohen %1$d përditësime</string>
     <string name="software_update_detail_indication_action_required">Kërkohet veprim</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Mbaje pajisjen tënde Pixel të përditësuar</string>
     <string name="software_update_pending_update_summary">Në pritje të përditësimit</string>
     <string name="software_update_unknown_state_summary">Kontrollo sërish më vonë</string>
-    <string name="software_update_up_to_date_header">Pajisja jote Pixel është e përditësuar</string>
+    <string name="software_update_up_to_date_header">Pajisja jote %1$s është e përditësuar</string>
     <string name="software_update_up_to_date_summary">I përditësuar</string>
     <string name="software_update_up_to_specific_date_summary">Përditësuar më %1$s</string>
     <string name="software_update_update_available_summary">Ofrohet një përditësim</string>

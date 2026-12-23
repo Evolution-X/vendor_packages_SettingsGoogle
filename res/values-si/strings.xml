@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">තීක්ෂ්ණ බුද්ධියෙන් යුක්තයි</string>
     <string name="battery_advance_info_positive_feedback_type_3">පහසුවෙන් තේරුම් ගත හැක</string>
     <string name="battery_advance_info_positive_feedback_type_4">ප්‍රයෝජනවත් ක්‍රියා</string>
-    <string name="battery_advance_info_settings_footer">සාමාන්‍ය බැටරි ආයු කාලය ඔබේ අවසන් දින 14 තුළ ක්‍රියාකාරකම් මත පදනම්ව ගණනය කරනු ලැබේ.\nපද්ධති යෙදුම් ඔබේ Pixel සඳහා අත්‍යවශ්‍ය මෘදුකාංග වන අතර ක්‍රියාවිරහිත කළ නොහැකි ය. පහසු කිරීමට, සාරාංශවල ඔබ සක්‍රියව භාවිතා කරන යෙදුම් පමණක් ඇතුළත් වේ.</string>
+    <string name="battery_advance_info_settings_footer">සාමාන්‍ය බැටරි ආයු කාලය ඔබේ අවසන් දින 14 තුළ ක්‍රියාකාරකම් මත පදනම්ව ගණනය කරනු ලැබේ.\nපද්ධති යෙදුම් ඔබේ %1$s සඳහා අත්‍යවශ්‍ය මෘදුකාංග වන අතර ක්‍රියාවිරහිත කළ නොහැකි ය. පහසු කිරීමට, සාරාංශවල ඔබ සක්‍රියව භාවිතා කරන යෙදුම් පමණක් ඇතුළත් වේ.</string>
     <string name="battery_advance_info_since_last_full_charge">අවසන් පූර්ණ ආරෝපණයේ සිට සාරාංශය</string>
     <string name="battery_advance_info_update_action">Google Play Store තුළ යාවත්කාලීන කරන්න</string>
     <string name="battery_advance_info_version_error">සාරාංශය බැලීමට %1$s යෙදුම යාවත්කාලීන කරන්න</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">ඊතලය දෙසට ඔබේ හිස හරවන්න</string>
     <string name="face_enrolling_turned_too_far">හිස තරමක් අඩුවෙන් හරවන්න</string>
     <string name="fast_pair_device_not_found_dialog_title">සම්බන්ධ වීමට අසමත් විය</string>
-    <string name="fast_pair_device_not_found_other_device_description">මෙම උපාංගය ඔබේ Pixel දුරකථනයට සමීප කර නැවත උත්සාහ කරන්න.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">ඉයර්බඩ් කොපුව විවෘත කර එය ඔබේ Pixel දුරකථනයට සමීප කර, පසුව නැවත උත්සාහ කරන්න.</string>
+    <string name="fast_pair_device_not_found_other_device_description">මෙම උපාංගය ඔබේ %1$s දුරකථනයට සමීප කර නැවත උත්සාහ කරන්න.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">ඉයර්බඩ් කොපුව විවෘත කර එය ඔබේ %1$s දුරකථනයට සමීප කර, පසුව නැවත උත්සාහ කරන්න.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">ඇඟිලි සලකුණ සකසන්න</string>
     <string name="firmware_update_accessory_version_number_title">ආයිත්තමේ නිත්‍ය මෘදුකාංග</string>
     <string name="firmware_update_status_category">උපාංග නිත්‍ය මෘදුකාංග තත්ත්වය</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">යාවත්කාලීන සඳහා පරීක්ෂා කරමින්…</string>
     <string name="software_update_banner_up_to_date">ඔබේ උපාංගය යාවත්කාලීනයි</string>
     <string name="software_update_banner_update_available">යාවත්කාලීන තිබේ</string>
-    <string name="software_update_can_be_updated_header">ඔබේ Pixel වඩාත් හොඳ කරන්න</string>
+    <string name="software_update_can_be_updated_header">ඔබේ %1$s වඩාත් හොඳ කරන්න</string>
     <string name="software_update_detail_indication_1_update_available">1 යාවත්කාලීනයක් ලබා ගත හැක</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">යාවත්කාලීන %1$dක් ලබා ගත හැක</string>
     <string name="software_update_detail_indication_action_required">ක්‍රියාමාර්ගය අවශ්‍යයි</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">ඔබේ Pixel යාවත්කාලීනව තබා ගන්න</string>
     <string name="software_update_pending_update_summary">යාවත්කාලීන කිරීම පොරොත්තු වේ</string>
     <string name="software_update_unknown_state_summary">පසුව නැවත උත්සාහ කරන්න</string>
-    <string name="software_update_up_to_date_header">ඔබේ Pixel යාවත්කාලීනයි</string>
+    <string name="software_update_up_to_date_header">ඔබේ %1$s යාවත්කාලීනයි</string>
     <string name="software_update_up_to_date_summary">යාවත්කාලිනයි</string>
     <string name="software_update_up_to_specific_date_summary">%1$s වෙත යාවත්කාලීන කර ඇත</string>
     <string name="software_update_update_available_summary">යාවත්කාලීනය ලබා ගත හැක</string>

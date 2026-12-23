@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Slökkt / Einfaldað skjáútlit og auðlæsilegri texti</string>
     <string name="simple_mode_on_summary">Kveikt / Einfaldað skjáútlit og auðlæsilegri texti</string>
     <string name="simple_mode_summary">Bættu læsileika texta og einfaldaðu skjáútlit og flettur</string>
-    <string name="simple_mode_suw_description">Pixel getur sótt nauðsynleg forrit og græjur sjálfkrafa, fínstillt útlit skjásins, breytt letri og fleira til að gera hönnunina stílhreinni og nýskráningu einfaldari.</string>
+    <string name="simple_mode_suw_description">%1$s getur sótt nauðsynleg forrit og græjur sjálfkrafa, fínstillt útlit skjásins, breytt letri og fleira til að gera hönnunina stílhreinni og nýskráningu einfaldari.</string>
     <string name="simple_mode_suw_done_button">Lokið</string>
     <string name="simple_mode_switch_title">Nota Einfalda sýn</string>
     <string name="simple_mode_title">Einföld sýn</string>

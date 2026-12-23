@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Utili</string>
     <string name="battery_advance_info_positive_feedback_type_3">Facili da capire</string>
     <string name="battery_advance_info_positive_feedback_type_4">Azioni utili</string>
-    <string name="battery_advance_info_settings_footer">La durata della batteria \"normale\" viene calcolata in base agli ultimi 14 giorni di attività.\nLe app di sistema sono software essenziale per il tuo Pixel e non possono essere disattivate. Per semplicità, i riepiloghi includono solo le app che utilizzi attivamente.</string>
+    <string name="battery_advance_info_settings_footer">La durata della batteria \"normale\" viene calcolata in base agli ultimi 14 giorni di attività.\nLe app di sistema sono software essenziale per il tuo %1$s e non possono essere disattivate. Per semplicità, i riepiloghi includono solo le app che utilizzi attivamente.</string>
     <string name="battery_advance_info_since_last_full_charge">Riepilogo dall\'ultima ricarica completa</string>
     <string name="battery_advance_info_update_action">Aggiorna nel Google Play Store</string>
     <string name="battery_advance_info_version_error">Aggiorna l\'app %1$s per vedere il riepilogo</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Gira la testa verso la freccia</string>
     <string name="face_enrolling_turned_too_far">Ruota un po\' meno la testa</string>
     <string name="fast_pair_device_not_found_dialog_title">Errore di connessione</string>
-    <string name="fast_pair_device_not_found_other_device_description">Avvicina questo dispositivo allo smartphone Pixel e riprova.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Apri la custodia per auricolari, avvicinala allo smartphone Pixel e riprova.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Avvicina questo dispositivo allo smartphone %1$s e riprova.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Apri la custodia per auricolari, avvicinala allo smartphone %1$s e riprova.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Configura impronta</string>
     <string name="firmware_update_accessory_version_number_title">Firmware accessorio</string>
     <string name="firmware_update_status_category">Stato firmware dispositivo</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Verifica disponibilità aggiornamenti in corso…</string>
     <string name="software_update_banner_up_to_date">Il dispositivo è aggiornato</string>
     <string name="software_update_banner_update_available">Aggiornamenti disponibili</string>
-    <string name="software_update_can_be_updated_header">Migliora ancora di più il tuo Pixel</string>
+    <string name="software_update_can_be_updated_header">Migliora ancora di più il tuo %1$s</string>
     <string name="software_update_detail_indication_1_update_available">1 aggiornamento disponibile</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d aggiornamenti disponibili</string>
     <string name="software_update_detail_indication_action_required">Azione richiesta</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Tieni aggiornato il tuo Pixel</string>
     <string name="software_update_pending_update_summary">Aggiornamento in attesa</string>
     <string name="software_update_unknown_state_summary">Ricontrolla più tardi</string>
-    <string name="software_update_up_to_date_header">Il tuo Pixel è aggiornato</string>
+    <string name="software_update_up_to_date_header">Il tuo %1$s è aggiornato</string>
     <string name="software_update_up_to_date_summary">Software aggiornato</string>
     <string name="software_update_up_to_specific_date_summary">Ultimo aggiornamento: %1$s</string>
     <string name="software_update_update_available_summary">Aggiornamento disponibile</string>

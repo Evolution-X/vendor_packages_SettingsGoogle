@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Byvoorbeeld, Jan se Pixel.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Tik om gesig op te stel</string>
 
@@ -151,7 +148,7 @@
     <string name="battery_advance_info_menu">Opsommings van batterygebruik</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Batterygebruik en skermtyd word nie gemeet terwyl die foon laai nie.\nGewone batterylewe word bereken op grond van jou aktiwiteit oor die afgelope 14 dae.\nStelselapps is noodsaaklike sagteware vir jou Pixel en kan nie afgeskakel word nie. Om dit te vereenvoudig, sluit opsommings net die apps in wat jy aktief gebruik.</string>
+    <string name="battery_usage_screen_advance_footer">Batterygebruik en skermtyd word nie gemeet terwyl die foon laai nie.\nGewone batterylewe word bereken op grond van jou aktiwiteit oor die afgelope 14 dae.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Skakel Aanpasbare Battery aan</string>

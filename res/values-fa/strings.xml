@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">بینش‌بخش</string>
     <string name="battery_advance_info_positive_feedback_type_3">درک آسان</string>
     <string name="battery_advance_info_positive_feedback_type_4">کنش‌های مفید</string>
-    <string name="battery_advance_info_settings_footer">‏عمر معمول باتری براساس فعالیت ۱۴ روز گذشته شما محاسبه می‌شود.\nبرنامه‌های سیستم برای گوشی Pixel شما نرم‌افزار ضروری هستند و نمی‌توان آن‌ها را خاموش کرد. برای ساده‌سازی، خلاصه‌ها فقط شامل برنامه‌هایی هستند که به‌طور فعال استفاده می‌کنید.</string>
+    <string name="battery_advance_info_settings_footer">‏عمر معمول باتری براساس فعالیت ۱۴ روز گذشته شما محاسبه می‌شود.\nبرنامه‌های سیستم برای گوشی %1$s شما نرم‌افزار ضروری هستند و نمی‌توان آن‌ها را خاموش کرد. برای ساده‌سازی، خلاصه‌ها فقط شامل برنامه‌هایی هستند که به‌طور فعال استفاده می‌کنید.</string>
     <string name="battery_advance_info_since_last_full_charge">خلاصه از زمان آخرین شارژ کامل</string>
     <string name="battery_advance_info_update_action">‏به‌روزرسانی در «فروشگاه Google Play»</string>
     <string name="battery_advance_info_version_error">برای دیدن خلاصه، برنامه «%1$s» را به‌روز کنید</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">سرتان را بهطرف پیکان بچرخانید</string>
     <string name="face_enrolling_turned_too_far">سرتان را کمی کمتر بچرخانید</string>
     <string name="fast_pair_device_not_found_dialog_title">متصل نشد</string>
-    <string name="fast_pair_device_not_found_other_device_description">‏دستگاه را به تلفن Pixel نزدیک‌تر کنید و دوباره امتحان کنید.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">‏قاب هدفون را باز و به Pixel نزدیک‌تر کنید و دوباره امتحان کنید.</string>
+    <string name="fast_pair_device_not_found_other_device_description">‏دستگاه را به تلفن %1$s نزدیک‌تر کنید و دوباره امتحان کنید.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">‏قاب هدفون را باز و به %1$s نزدیک‌تر کنید و دوباره امتحان کنید.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">ثبت اثرانگشت</string>
     <string name="firmware_update_accessory_version_number_title">سفت‌افزار لوازم جانبی</string>
     <string name="firmware_update_status_category">وضعیت سفت‌افزار دستگاه</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">درحال بررسی وجود به‌روزرسانی…</string>
     <string name="software_update_banner_up_to_date">دستگاهتان به‌روز است</string>
     <string name="software_update_banner_update_available">به‌روزرسانی موجود است</string>
-    <string name="software_update_can_be_updated_header">‏‫Pixel خود را از آنچه هست بهتر کنید</string>
+    <string name="software_update_can_be_updated_header">‏‫%1$s خود را از آنچه هست بهتر کنید</string>
     <string name="software_update_detail_indication_1_update_available">۱ به‌روزرسانی دردسترس است</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">‫%1$d به‌روزرسانی دردسترس است</string>
     <string name="software_update_detail_indication_action_required">اقدام لازم است</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">‏‫Pixel خود را به‌روز نگه دارید</string>
     <string name="software_update_pending_update_summary">به‌روزرسانی درانتظار</string>
     <string name="software_update_unknown_state_summary">بعداً سر بزنید</string>
-    <string name="software_update_up_to_date_header">‏‫Pixel شما به‌روز است</string>
+    <string name="software_update_up_to_date_header">‏‫%1$s شما به‌روز است</string>
     <string name="software_update_up_to_date_summary">به‌روز</string>
     <string name="software_update_up_to_specific_date_summary">‫%1$s به‌روز شد</string>
     <string name="software_update_update_available_summary">به‌روزرسانی دردسترس است</string>

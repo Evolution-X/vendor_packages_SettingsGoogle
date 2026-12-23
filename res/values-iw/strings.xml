@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">קיבלתי תובנות</string>
     <string name="battery_advance_info_positive_feedback_type_3">היה לי קל להבין</string>
     <string name="battery_advance_info_positive_feedback_type_4">פעולות שימושיות</string>
-    <string name="battery_advance_info_settings_footer">‏חיי הסוללה הרגילים מחושבים על סמך הפעילות שלך ב-14 הימים האחרונים.\nאפליקציות המערכת חיוניות ל-Pixel שלך ואי אפשר להשבית אותן. כדי לפשט את המידע, הסיכומים כוללים רק את האפליקציות שבהן השתמשת באופן פעיל.</string>
+    <string name="battery_advance_info_settings_footer">‏חיי הסוללה הרגילים מחושבים על סמך הפעילות שלך ב-14 הימים האחרונים.\nאפליקציות המערכת חיוניות ל-%1$s שלך ואי אפשר להשבית אותן. כדי לפשט את המידע, הסיכומים כוללים רק את האפליקציות שבהן השתמשת באופן פעיל.</string>
     <string name="battery_advance_info_since_last_full_charge">סיכום מאז הטעינה המלאה האחרונה</string>
     <string name="battery_advance_info_update_action">‏עדכון בחנות Google Play</string>
     <string name="battery_advance_info_version_error">כדי לראות את הסיכום, צריך לעדכן את אפליקציית %1$s</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">יש להפנות את הראש לכיוון החץ</string>
     <string name="face_enrolling_turned_too_far">עליך לסובב את הראש קצת פחות</string>
     <string name="fast_pair_device_not_found_dialog_title">לא ניתן להתחבר</string>
-    <string name="fast_pair_device_not_found_other_device_description">‏צריך לקרב את המכשיר הזה לטלפון Pixel ולנסות שוב.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">‏צריך לפתוח את נרתיק האוזניות, לקרב אותו לטלפון Pixel ולנסות שוב.</string>
+    <string name="fast_pair_device_not_found_other_device_description">‏צריך לקרב את המכשיר הזה לטלפון %1$s ולנסות שוב.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">‏צריך לפתוח את נרתיק האוזניות, לקרב אותו לטלפון %1$s ולנסות שוב.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">הגדרה של טביעת אצבע</string>
     <string name="firmware_update_accessory_version_number_title">הקושחה של האביזר</string>
     <string name="firmware_update_status_category">סטטוס הקושחה של המכשיר</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">בתהליך חיפוש עדכונים…</string>
     <string name="software_update_banner_up_to_date">המכשיר שלך מעודכן</string>
     <string name="software_update_banner_update_available">יש עדכונים</string>
-    <string name="software_update_can_be_updated_header">‏רוצה לשפר את Pixel אפילו יותר?</string>
+    <string name="software_update_can_be_updated_header">‏רוצה לשפר את %1$s אפילו יותר?</string>
     <string name="software_update_detail_indication_1_update_available">יש עדכון זמין</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d עדכונים זמינים</string>
     <string name="software_update_detail_indication_action_required">נדרשת פעולה</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">‏שמירה על Pixel מעודכן</string>
     <string name="software_update_pending_update_summary">עדכון בהמתנה</string>
     <string name="software_update_unknown_state_summary">כדאי לבדוק שוב מאוחר יותר</string>
-    <string name="software_update_up_to_date_header">‏מכשיר ה-Pixel שלך מעודכן</string>
+    <string name="software_update_up_to_date_header">‏מכשיר ה-%1$s שלך מעודכן</string>
     <string name="software_update_up_to_date_summary">מעודכנת</string>
     <string name="software_update_up_to_specific_date_summary">עודכן לתאריך %1$s</string>
     <string name="software_update_update_available_summary">יש עדכון זמין</string>

@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Пайдалуу маалымат берет</string>
     <string name="battery_advance_info_positive_feedback_type_3">Түшүнүүгө оңой</string>
     <string name="battery_advance_info_positive_feedback_type_4">Пайдалуу аракеттер</string>
-    <string name="battery_advance_info_settings_footer">Батареянын кадимки иштөө мөөнөтү акыркы 14 күндөгү аракеттериңиздин негизинде эсептелет.\nСистеманын колдонмолору Pixel үчүн маанилүү программалар жана аларды өчүрүүгө болбойт. Жыйынтыктарда сиз жигердүү колдонгон колдонмолор гана камтылат.</string>
+    <string name="battery_advance_info_settings_footer">Батареянын кадимки иштөө мөөнөтү акыркы 14 күндөгү аракеттериңиздин негизинде эсептелет.\nСистеманын колдонмолору %1$s үчүн маанилүү программалар жана аларды өчүрүүгө болбойт. Жыйынтыктарда сиз жигердүү колдонгон колдонмолор гана камтылат.</string>
     <string name="battery_advance_info_since_last_full_charge">Акыркы жолу толук кубатталгандан бери колдонулушу тууралуу кыскача маалымат</string>
     <string name="battery_advance_info_update_action">Google Play Store\'дон жаңыртуу</string>
     <string name="battery_advance_info_version_error">Кыскача маалыматты көрүү үчүн %1$s колдонмосун жаңыртыңыз</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Башыңызды жебе көрсөткөндөй буруңуз</string>
     <string name="face_enrolling_turned_too_far">Башыңызды бир аз гана буруңуз</string>
     <string name="fast_pair_device_not_found_dialog_title">Туташпай калды</string>
-    <string name="fast_pair_device_not_found_other_device_description">Түзмөктү Pixel телефонуңуздун жанына коюп, кайталап көрүңүз.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Гарнитуранын кутучасын ачып, Pixel телефонуңуздун жанына коюп, кайталаңыз.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Түзмөктү %1$s телефонуңуздун жанына коюп, кайталап көрүңүз.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Гарнитуранын кутучасын ачып, %1$s телефонуңуздун жанына коюп, кайталаңыз.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Манжа изин кошуу</string>
     <string name="firmware_update_accessory_version_number_title">Аксессуарга орнотулган программа</string>
     <string name="firmware_update_status_category">Түзмөктө орнотулган программанын абалы</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Жаңыртуулар изделүүдө…</string>
     <string name="software_update_banner_up_to_date">Түзмөгүңүз жаңырды</string>
     <string name="software_update_banner_update_available">Жаңыртуулар бар</string>
-    <string name="software_update_can_be_updated_header">Pixel түзмөгүңүздү жакшыртыңыз</string>
+    <string name="software_update_can_be_updated_header">%1$s түзмөгүңүздү жакшыртыңыз</string>
     <string name="software_update_detail_indication_1_update_available">1 жаңыртуу бар</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d жаңыртуу жеткиликтүү</string>
     <string name="software_update_detail_indication_action_required">Аракет талап кылынат</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Pixel түзмөгүңүздү жаңыртыңыз</string>
     <string name="software_update_pending_update_summary">Жаңыртуу күтүлүүдө</string>
     <string name="software_update_unknown_state_summary">Кийинчерээк текшериңиз</string>
-    <string name="software_update_up_to_date_header">Pixel түзмөгүңүз жаңырды</string>
+    <string name="software_update_up_to_date_header">%1$s түзмөгүңүз жаңырды</string>
     <string name="software_update_up_to_date_summary">Жаңы</string>
     <string name="software_update_up_to_specific_date_summary">%1$s жаңырды</string>
     <string name="software_update_update_available_summary">Жаңыртуу бар</string>

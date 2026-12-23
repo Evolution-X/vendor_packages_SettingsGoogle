@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Deaktiv/Ekran düzənini sadələşdirin və mətnin oxunmasını asanlaşdırın</string>
     <string name="simple_mode_on_summary">Aktiv/Ekran düzənini sadələşdirin və mətnin oxunmasını asanlaşdırın</string>
     <string name="simple_mode_summary">Mətn oxunuşunu təkmilləşdirin, ekran düzəni və naviqasiyanı sadələşdirin</string>
-    <string name="simple_mode_suw_description">Təmiz dizayn və sadə quraşdırma üçün Pixel əsas tətbiq və vidcetləri avtomatik endirə, ekran düzənini optimallaşdıra, şrifti tənzimləyə və s. edə bilər</string>
+    <string name="simple_mode_suw_description">Təmiz dizayn və sadə quraşdırma üçün %1$s əsas tətbiq və vidcetləri avtomatik endirə, ekran düzənini optimallaşdıra, şrifti tənzimləyə və s. edə bilər</string>
     <string name="simple_mode_suw_done_button">Hazırdır</string>
     <string name="simple_mode_switch_title">Sadə Baxışdan istifadə edin</string>
     <string name="simple_mode_title">Sadə Baxış</string>

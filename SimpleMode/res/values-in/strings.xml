@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Nonaktif / Sederhanakan tata letak layar dan buat teks lebih mudah dibaca</string>
     <string name="simple_mode_on_summary">Aktifkan / Sederhanakan tata letak layar dan buat teks lebih mudah dibaca</string>
     <string name="simple_mode_summary">Tingkatkan keterbacaan teks serta sederhanakan navigasi dan tata letak layar</string>
-    <string name="simple_mode_suw_description">Untuk memberikan desain dan proses orientasi yang lebih sederhana, Pixel dapat otomatis mendownload widget dan aplikasi penting, mengoptimalkan tata letak tampilan, menyesuaikan font, dan lain-lain</string>
+    <string name="simple_mode_suw_description">Untuk memberikan desain dan proses orientasi yang lebih sederhana, %1$s dapat otomatis mendownload widget dan aplikasi penting, mengoptimalkan tata letak tampilan, menyesuaikan font, dan lain-lain</string>
     <string name="simple_mode_suw_done_button">Selesai</string>
     <string name="simple_mode_switch_title">Gunakan Tampilan Sederhana</string>
     <string name="simple_mode_title">Tampilan Sederhana</string>

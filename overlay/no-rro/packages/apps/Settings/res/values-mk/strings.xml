@@ -6,9 +6,6 @@
     <!-- Button label for generic add action [CHAR LIMIT=20] -->
     <string name="add">Додај</string>
 
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">На пр. Pixel-от на Миле.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Допрете за да поставите лик</string>
 
@@ -160,7 +157,7 @@
     <string name="battery_advance_info_menu">Резимеа на користењето на батеријата</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Користењето на батеријата и времето поминато на уредот не се мерат додека се полни телефонот.\nВообичаеното траење на батеријата се пресметува според вашата активност во минатите 14 дена.\nСистемските апликации се неопходен софтвер за вашиот Pixel и не може да се исклучат. Поедноставно кажано, резимеата ги опфаќаат само апликациите што активно ги користите.</string>
+    <string name="battery_usage_screen_advance_footer">Користењето на батеријата и времето поминато на уредот не се мерат додека се полни телефонот.\nВообичаеното траење на батеријата се пресметува според вашата активност во минатите 14 дена.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Вклучете „Адаптивна батерија“</string>

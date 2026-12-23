@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Informativo</string>
     <string name="battery_advance_info_positive_feedback_type_3">Fácil de compreender</string>
     <string name="battery_advance_info_positive_feedback_type_4">Ações úteis</string>
-    <string name="battery_advance_info_settings_footer">A autonomia da bateria habitual é calculada com base na sua atividade dos últimos 14 dias.\nAs apps do sistema são software essencial para o seu Pixel e não podem ser desativadas. Para simplificar, os resumos incluem apenas as apps que usa ativamente.</string>
+    <string name="battery_advance_info_settings_footer">A autonomia da bateria habitual é calculada com base na sua atividade dos últimos 14 dias.\nAs apps do sistema são software essencial para o seu %1$s e não podem ser desativadas. Para simplificar, os resumos incluem apenas as apps que usa ativamente.</string>
     <string name="battery_advance_info_since_last_full_charge">Resumo desde o último carregamento completo</string>
     <string name="battery_advance_info_update_action">Atualizar na Google Play Store</string>
     <string name="battery_advance_info_version_error">Atualize a app %1$s para ver o resumo</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Rode a cabeça na direção da seta.</string>
     <string name="face_enrolling_turned_too_far">Rode a cabeça um pouco menos.</string>
     <string name="fast_pair_device_not_found_dialog_title">Falha ao associar</string>
-    <string name="fast_pair_device_not_found_other_device_description">Aproxime o dispositivo do telemóvel Pixel e tente novamente.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Abra a caixa dos auriculares e aproxime-a do telemóvel Pixel. Depois, tente novamente.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Aproxime o dispositivo do telemóvel %1$s e tente novamente.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Abra a caixa dos auriculares e aproxime-a do telemóvel %1$s. Depois, tente novamente.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Configurar impressão digital</string>
     <string name="firmware_update_accessory_version_number_title">Firmware do acessório</string>
     <string name="firmware_update_status_category">Estado do firmware do dispositivo</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">A procurar atualizações…</string>
     <string name="software_update_banner_up_to_date">O dispositivo está atualizado</string>
     <string name="software_update_banner_update_available">Atualizações disponíveis</string>
-    <string name="software_update_can_be_updated_header">Melhore ainda mais o seu Pixel</string>
+    <string name="software_update_can_be_updated_header">Melhore ainda mais o seu %1$s</string>
     <string name="software_update_detail_indication_1_update_available">1 atualização disponível</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d atualizações disponíveis</string>
     <string name="software_update_detail_indication_action_required">Ação necessária</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Mantenha o seu Pixel atualizado</string>
     <string name="software_update_pending_update_summary">Atualização pendente</string>
     <string name="software_update_unknown_state_summary">Verifique novamente mais tarde</string>
-    <string name="software_update_up_to_date_header">O seu Pixel está atualizado</string>
+    <string name="software_update_up_to_date_header">O seu %1$s está atualizado</string>
     <string name="software_update_up_to_date_summary">Atualizado</string>
     <string name="software_update_up_to_specific_date_summary">Atualizado a %1$s</string>
     <string name="software_update_update_available_summary">Atualização disponível</string>

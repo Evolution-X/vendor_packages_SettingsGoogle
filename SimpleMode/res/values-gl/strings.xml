@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Opción desactivada / Simplifica o deseño da pantalla e facilita a lectura do texto</string>
     <string name="simple_mode_on_summary">Opción activada / Simplifica o deseño da pantalla e facilita a lectura do texto</string>
     <string name="simple_mode_summary">Mellora a lexibilidade do texto e simplifica o deseño da pantalla e a navegación</string>
-    <string name="simple_mode_suw_description">Pixel pode descargar automaticamente widgets e aplicacións esenciais, optimizar o deseño da pantalla e axustar o tipo de letra, entre outras cousas, para conseguir un aspecto máis limpo e un proceso de incorporación sinxelo</string>
+    <string name="simple_mode_suw_description">%1$s pode descargar automaticamente widgets e aplicacións esenciais, optimizar o deseño da pantalla e axustar o tipo de letra, entre outras cousas, para conseguir un aspecto máis limpo e un proceso de incorporación sinxelo</string>
     <string name="simple_mode_suw_done_button">Feito</string>
     <string name="simple_mode_switch_title">Usar Vista sinxela</string>
     <string name="simple_mode_title">Vista sinxela</string>

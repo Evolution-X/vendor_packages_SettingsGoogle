@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">ಒಳನೋಟವುಳ್ಳ</string>
     <string name="battery_advance_info_positive_feedback_type_3">ಅರ್ಥಮಾಡಿಕೊಳ್ಳಲು ಸುಲಭವಾಗಿದೆ</string>
     <string name="battery_advance_info_positive_feedback_type_4">ಉಪಯುಕ್ತ ಆ್ಯಕ್ಷನ್‌ಗಳು</string>
-    <string name="battery_advance_info_settings_footer">ಸಾಮಾನ್ಯ ಬ್ಯಾಟರಿ ಬಾಳಿಕೆಯನ್ನು ನಿಮ್ಮ ಕಳೆದ 14 ದಿನಗಳ ಚಟುವಟಿಕೆಯನ್ನು ಆಧರಿಸಿ ಲೆಕ್ಕಹಾಕಲಾಗುತ್ತದೆ.\nಸಿಸ್ಟಂ ಆ್ಯಪ್‌ಗಳು ನಿಮ್ಮ Pixel ಗೆ ಅತ್ಯಗತ್ಯ ಸಾಫ್ಟ್‌ವೇರ್ ಆಗಿದ್ದು, ಅವುಗಳನ್ನು ಆಫ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ. ಸರಳಗೊಳಿಸಲು, ಸಾರಾಂಶಗಳು ನೀವು ಸಕ್ರಿಯವಾಗಿ ಬಳಸುವ ಆ್ಯಪ್‌ಗಳನ್ನು ಮಾತ್ರ ಒಳಗೊಂಡಿರುತ್ತವೆ.</string>
+    <string name="battery_advance_info_settings_footer">ಸಾಮಾನ್ಯ ಬ್ಯಾಟರಿ ಬಾಳಿಕೆಯನ್ನು ನಿಮ್ಮ ಕಳೆದ 14 ದಿನಗಳ ಚಟುವಟಿಕೆಯನ್ನು ಆಧರಿಸಿ ಲೆಕ್ಕಹಾಕಲಾಗುತ್ತದೆ.\nಸಿಸ್ಟಂ ಆ್ಯಪ್‌ಗಳು ನಿಮ್ಮ %1$s ಗೆ ಅತ್ಯಗತ್ಯ ಸಾಫ್ಟ್‌ವೇರ್ ಆಗಿದ್ದು, ಅವುಗಳನ್ನು ಆಫ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ. ಸರಳಗೊಳಿಸಲು, ಸಾರಾಂಶಗಳು ನೀವು ಸಕ್ರಿಯವಾಗಿ ಬಳಸುವ ಆ್ಯಪ್‌ಗಳನ್ನು ಮಾತ್ರ ಒಳಗೊಂಡಿರುತ್ತವೆ.</string>
     <string name="battery_advance_info_since_last_full_charge">ಕೊನೆಯ ಪೂರ್ಣ ಚಾರ್ಜ್‌ನಿಂದ ಸಾರಾಂಶ</string>
     <string name="battery_advance_info_update_action">Google Play Store ನಲ್ಲಿ ಅಪ್‌ಡೇಟ್ ಮಾಡಿ</string>
     <string name="battery_advance_info_version_error">ಸಾರಾಂಶವನ್ನು ನೋಡಲು %1$s ಆ್ಯಪ್ ಅನ್ನು ಅಪ್‌ಡೇಟ್ ಮಾಡಿ</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">ಬಾಣದ ಕಡೆಗೆ ನಿಮ್ಮ ಮುಖವನ್ನು ತಿರುಗಿಸಿ</string>
     <string name="face_enrolling_turned_too_far">ತಲೆಯನ್ನು ಸ್ವಲ್ಪ ಕಡಿಮೆ ತಿರುಗಿಸಿ</string>
     <string name="fast_pair_device_not_found_dialog_title">ಕನೆಕ್ಟ್ ಮಾಡಲು ವಿಫಲವಾಗಿದೆ</string>
-    <string name="fast_pair_device_not_found_other_device_description">ಈ ಸಾಧನವನ್ನು ನಿಮ್ಮ Pixel ಫೋನ್ ಹತ್ತಿರಕ್ಕೆ ಸರಿಸಿ ಮತ್ತು ಪುನಃ ಪ್ರಯತ್ನಿಸಿ.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">ಇಯರ್‌ಬಡ್ಸ್ ಕೇಸ್ ಅನ್ನು ತೆರೆಯಿರಿ ಹಾಗೂ ಅದನ್ನು ನಿಮ್ಮ Pixel ಫೋನ್ ಹತ್ತಿರಕ್ಕೆ ಸರಿಸಿ, ನಂತರ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="fast_pair_device_not_found_other_device_description">ಈ ಸಾಧನವನ್ನು ನಿಮ್ಮ %1$s ಫೋನ್ ಹತ್ತಿರಕ್ಕೆ ಸರಿಸಿ ಮತ್ತು ಪುನಃ ಪ್ರಯತ್ನಿಸಿ.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">ಇಯರ್‌ಬಡ್ಸ್ ಕೇಸ್ ಅನ್ನು ತೆರೆಯಿರಿ ಹಾಗೂ ಅದನ್ನು ನಿಮ್ಮ %1$s ಫೋನ್ ಹತ್ತಿರಕ್ಕೆ ಸರಿಸಿ, ನಂತರ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">ಫಿಂಗರ್‌ಪ್ರಿಂಟ್ ಸೆಟಪ್ ಮಾಡಿ</string>
     <string name="firmware_update_accessory_version_number_title">ಆ್ಯಕ್ಸೆಸರಿ ಫರ್ಮ್‌ವೇರ್</string>
     <string name="firmware_update_status_category">ಸಾಧನದ ಫರ್ಮ್‌ವೇರ್ ಸ್ಥಿತಿ</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">ಅಪ್‌ಡೇಟ್‌ಗಳನ್ನು ಪರಿಶೀಲಿಸಲಾಗುತ್ತಿದೆ…</string>
     <string name="software_update_banner_up_to_date">ನಿಮ್ಮ ಸಾಧನವು ಅಪ್‌ ಟು ಡೇಟ್‌ ಆಗಿದೆ</string>
     <string name="software_update_banner_update_available">ಅಪ್‌ಡೇಟ್‌ಗಳು ಲಭ್ಯವಿವೆ</string>
-    <string name="software_update_can_be_updated_header">ನಿಮ್ಮ Pixel ಅನ್ನು ಇನ್ನಷ್ಟು ಉತ್ತಮಗೊಳಿಸಿ</string>
+    <string name="software_update_can_be_updated_header">ನಿಮ್ಮ %1$s ಅನ್ನು ಇನ್ನಷ್ಟು ಉತ್ತಮಗೊಳಿಸಿ</string>
     <string name="software_update_detail_indication_1_update_available">1 ಅಪ್‌ಡೇಟ್ ಲಭ್ಯವಿದೆ</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d ಅಪ್‌ಡೇಟ್‌ಗಳು ಲಭ್ಯವಿವೆ</string>
     <string name="software_update_detail_indication_action_required">ಕ್ರಮ ಕೈಗೊಳ್ಳುವ ಅಗತ್ಯವಿದೆ</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">ನಿಮ್ಮ Pixel ಅನ್ನು ಅಪ್‌ ಟು ಡೇಟ್‌‌ ಆಗಿರಿಸಿ</string>
     <string name="software_update_pending_update_summary">ಅಪ್‌ಡೇಟ್ ಪೆಂಡಿಂಗ್ ಇದೆ</string>
     <string name="software_update_unknown_state_summary">ನಂತರ ಪುನಃ ಪ್ರಯತ್ನಿಸಿ</string>
-    <string name="software_update_up_to_date_header">ನಿಮ್ಮ Pixel ಅಪ್ ಟು ಡೇಟ್ ಆಗಿದೆ</string>
+    <string name="software_update_up_to_date_header">ನಿಮ್ಮ %1$s ಅಪ್ ಟು ಡೇಟ್ ಆಗಿದೆ</string>
     <string name="software_update_up_to_date_summary">ಅಪ್ ಟು ಡೇಟ್ ಆಗಿದೆ</string>
     <string name="software_update_up_to_specific_date_summary">%1$s ಕ್ಕೆ ಅಪ್‌ಡೇಟ್‌ ಮಾಡಲಾಗಿದೆ</string>
     <string name="software_update_update_available_summary">ಅಪ್‌ಡೇಟ್ ಲಭ್ಯವಿದೆ</string>

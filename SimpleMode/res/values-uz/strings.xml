@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Ekran maketini faolsizlantiing/soddalashtiring va matn oʻqilishini osonlashtiring</string>
     <string name="simple_mode_on_summary">Ekran maketini yoqing/soddalashtiring va matn oʻqilishini osonlashtiring</string>
     <string name="simple_mode_summary">Matn tushunilishini yaxshilang, ekran dizayni va navigatsiyani soddalashtiring</string>
-    <string name="simple_mode_suw_description">Pixel bilan tanishuvingizni osonlashtirish va interfeysni qulaylashtirish uchun qurilma muhim ilovalar va vidjetlarni avtomatik ravishda yuklab olishi, shuningdek, shriftni, elementlarning ekranda joylashuvi va boshqa parametrlarni sozlashi mumkin.</string>
+    <string name="simple_mode_suw_description">%1$s bilan tanishuvingizni osonlashtirish va interfeysni qulaylashtirish uchun qurilma muhim ilovalar va vidjetlarni avtomatik ravishda yuklab olishi, shuningdek, shriftni, elementlarning ekranda joylashuvi va boshqa parametrlarni sozlashi mumkin.</string>
     <string name="simple_mode_suw_done_button">Tayyor</string>
     <string name="simple_mode_switch_title">Oddiy rejim ishlatish</string>
     <string name="simple_mode_title">Oddiy rejim</string>

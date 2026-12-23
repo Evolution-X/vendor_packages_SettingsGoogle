@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Выключана – спрасціць макет экрана і зрабіць тэкст больш зручным для чытання</string>
     <string name="simple_mode_on_summary">Уключана – спрасціць макет экрана і зрабіць тэкст больш зручным для чытання</string>
     <string name="simple_mode_summary">Павышаная разборлівасць тэксту, спрошчаная кампаноўка экрана і навігацыя</string>
-    <string name="simple_mode_suw_description">Для больш зручнага дызайну і простай інтэграцыі Pixel можа аўтаматычна спампоўваць важныя праграмы і віджэты, аптымізаваць макет экрана, рэгуляваць шрыфт і многае іншае</string>
+    <string name="simple_mode_suw_description">Для больш зручнага дызайну і простай інтэграцыі %1$s можа аўтаматычна спампоўваць важныя праграмы і віджэты, аптымізаваць макет экрана, рэгуляваць шрыфт і многае іншае</string>
     <string name="simple_mode_suw_done_button">Гатова</string>
     <string name="simple_mode_switch_title">Выкарыстоўваць просты рэжым</string>
     <string name="simple_mode_title">Просты рэжым</string>

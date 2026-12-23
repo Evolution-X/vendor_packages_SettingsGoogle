@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">उदा. जो चा Pixel</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">चेहरा सेट करण्यासाठी टॅप करा</string>
 
@@ -157,7 +154,7 @@
     <string name="battery_advance_info_menu">बॅटरी वापराचे सारांश</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">फोन चार्ज होत असताना बॅटरी वापर आणि स्क्रीन वेळ मोजला जात नाही.\nतुमच्या मागील १४ दिवसांतील अ‍ॅक्टिव्हिटीनुसार बॅटरी लाइफ मोजले जाते.\nतुमच्या Pixel साठी सिस्टीम ॲप्स आवश्यक सॉफ्टवेअर असतात आणि ती बंद करता येत नाहीत. सोप्या भाषेत सांगायचे, तर सारांशामध्ये फक्त तुम्ही सक्रियपणे वापरत असलेल्या ॲप्सचाच समावेश असतो.</string>
+    <string name="battery_usage_screen_advance_footer">फोन चार्ज होत असताना बॅटरी वापर आणि स्क्रीन वेळ मोजला जात नाही.\nतुमच्या मागील १४ दिवसांतील अ‍ॅक्टिव्हिटीनुसार बॅटरी लाइफ मोजले जाते.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">ॲडॅप्टिव्ह बॅटरी सुरू करा</string>

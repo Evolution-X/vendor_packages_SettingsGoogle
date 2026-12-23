@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Napr. Petrov Pixel</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Klepnite a nastavte tvár</string>
 
@@ -151,7 +148,7 @@
     <string name="battery_advance_info_menu">Súhrny spotreby batérie</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Počas nabíjania telefónu sa nemeria spotreba batérie ani čas používania.\nObvyklá výdrž batérie sa počíta na základe aktivity za posledných 14 dní.\nSystémové aplikácie sú základný softvér pre Pixel a nedajú sa vypnúť. Pre zjednodušenie zahŕňajú súhrny iba aplikácie, ktoré aktívne používate.</string>
+    <string name="battery_usage_screen_advance_footer">Počas nabíjania telefónu sa nemeria spotreba batérie ani čas používania.\nObvyklá výdrž batérie sa počíta na základe aktivity za posledných 14 dní.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Zapnite adaptáciu batérie</string>

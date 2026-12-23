@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Zum Beispiel „Peters Pixel“.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Zum Einrichten der Entsperrung per Gesichtserkennung tippen</string>
 
@@ -157,7 +154,7 @@
     <string name="battery_advance_info_menu">Zusammenfassungen der Akkunutzung</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Akkunutzung und Bildschirmzeit werden nicht gemessen, während das Smartphone geladen wird.\nDie übliche Akkulaufzeit wird anhand deiner Aktivitäten der letzten 14 Tage berechnet.\nSystem-Apps sind essenzielle Software für dein Google Pixel und können nicht deaktiviert werden. Zur Vereinfachung enthalten die Zusammenfassungen nur die Apps, die du aktiv verwendest.</string>
+    <string name="battery_usage_screen_advance_footer">Akkunutzung und Bildschirmzeit werden nicht gemessen, während das Smartphone geladen wird.\nDie übliche Akkulaufzeit wird anhand deiner Aktivitäten der letzten 14 Tage berechnet.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Funktion „Intelligenter Akku“ aktivieren</string>

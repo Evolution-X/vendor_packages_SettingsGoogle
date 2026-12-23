@@ -6,9 +6,6 @@
     <!-- Button label for generic add action [CHAR LIMIT=20] -->
     <string name="add">हाल्नुहोस्</string>
 
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">जस्तै, Joe को Pixel।</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">फेस अनलक सेटअप गर्न ट्याप गर्नुहोस्</string>
 
@@ -157,7 +154,7 @@
     <string name="battery_advance_info_menu">ब्याट्रीको खपतसम्बन्धी सारांश</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">फोन चार्ज भइरहेका बेलाको ब्याट्रीको खपत र स्क्रिन टाइम मापन गरिँदैन।\nब्याट्री टिक्ने सामान्य अवधि तपाईंले पछिल्ला १४ दिनमा गर्नुभएका गतिविधिहरूका आधारमा गणना गरिन्छ।\nसिस्टम एपहरू तपाईंको Pixel का लागि अपरिहार्य हुने भएकाले तिनलाई बन्द गर्न मिल्दैन। बुझ्न सजिलो होस् भनेर सारांशमा तपाईंले सक्रिय रूपमा प्रयोग गर्ने एपहरू मात्र समावेश गरिन्छन्।</string>
+    <string name="battery_usage_screen_advance_footer">फोन चार्ज भइरहेका बेलाको ब्याट्रीको खपत र स्क्रिन टाइम मापन गरिँदैन।\nब्याट्री टिक्ने सामान्य अवधि तपाईंले पछिल्ला १४ दिनमा गर्नुभएका गतिविधिहरूका आधारमा गणना गरिन्छ।</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">एड्याप्टिभ ब्याट्री अन गर्नुहोस्</string>

@@ -6,9 +6,6 @@
     <!-- Button label for remove action [CHAR LIMIT=20] -->
     <string name="remove">លុប</string>
 
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">ឧ. ទូរសព្ទ Pixel របស់សុភាព។</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">ចុច​ដើម្បី​រៀបចំ​មុខ</string>
 
@@ -154,7 +151,7 @@
     <string name="battery_advance_info_menu">ការសង្ខេបអំពីការប្រើប្រាស់ថ្ម</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">ការប្រើប្រាស់ថ្ម និងរយៈពេលប្រើប្រាស់មិនត្រូវបានវាស់ស្ទង់ទេ ពេលទូរសព្ទកំពុងសាកថ្ម។\nរយៈពេលប្រើប្រាស់កម្រិតថាមពលថ្មត្រូវបានគណនាដោយផ្អែកលើសកម្មភាព 14 ថ្ងៃចុងក្រោយរបស់អ្នក។\nកម្មវិធីប្រព័ន្ធ គឺជាកម្មវិធីដែលសំខាន់សម្រាប់ Pixel របស់អ្នក និងមិនអាចបិទបានទេ។ ដើម្បីឱ្យកាន់តែសាមញ្ញ សេចក្ដីសង្ខេបរួមបញ្ចូលតែកម្មវិធីដែលអ្នកប្រើប្រាស់យ៉ាងសកម្មប៉ុណ្ណោះ។</string>
+    <string name="battery_usage_screen_advance_footer">ការប្រើប្រាស់ថ្ម និងរយៈពេលប្រើប្រាស់មិនត្រូវបានវាស់ស្ទង់ទេ ពេលទូរសព្ទកំពុងសាកថ្ម។\nរយៈពេលប្រើប្រាស់កម្រិតថាមពលថ្មត្រូវបានគណនាដោយផ្អែកលើសកម្មភាព 14 ថ្ងៃចុងក្រោយរបស់អ្នក។</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">បើក​កម្មវិធី​ថ្ម​មានភាពបត់បែន</string>

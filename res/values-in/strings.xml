@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Informatif</string>
     <string name="battery_advance_info_positive_feedback_type_3">Mudah dipahami</string>
     <string name="battery_advance_info_positive_feedback_type_4">Tindakan bermanfaat</string>
-    <string name="battery_advance_info_settings_footer">Daya tahan baterai biasa dihitung berdasarkan aktivitas Anda selama 14 hari terakhir.\nAplikasi sistem adalah software penting untuk Pixel Anda dan tidak dapat dinonaktifkan. Agar sederhana, ringkasan hanya menyertakan aplikasi yang aktif Anda gunakan.</string>
+    <string name="battery_advance_info_settings_footer">Daya tahan baterai biasa dihitung berdasarkan aktivitas Anda selama 14 hari terakhir.\nAplikasi sistem adalah software penting untuk %1$s Anda dan tidak dapat dinonaktifkan. Agar sederhana, ringkasan hanya menyertakan aplikasi yang aktif Anda gunakan.</string>
     <string name="battery_advance_info_since_last_full_charge">Ringkasan sejak terakhir kali daya baterai terisi penuh</string>
     <string name="battery_advance_info_update_action">Update di Google Play Store</string>
     <string name="battery_advance_info_version_error">Update aplikasi %1$s untuk melihat ringkasan</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Tolehkan kepala Anda ke arah panah</string>
     <string name="face_enrolling_turned_too_far">Tolehkan kepala lebih sedikit</string>
     <string name="fast_pair_device_not_found_dialog_title">Gagal terhubung</string>
-    <string name="fast_pair_device_not_found_other_device_description">Dekatkan perangkat ini ke ponsel Pixel dan coba lagi.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Buka casing earbud dan dekatkan ke ponsel Pixel, lalu coba lagi.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Dekatkan perangkat ini ke ponsel %1$s dan coba lagi.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Buka casing earbud dan dekatkan ke ponsel %1$s, lalu coba lagi.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Siapkan sidik jari</string>
     <string name="firmware_update_accessory_version_number_title">Firmware aksesori</string>
     <string name="firmware_update_status_category">Status firmware perangkat</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Memeriksa update…</string>
     <string name="software_update_banner_up_to_date">Perangkat sudah menjalankan versi terbaru</string>
     <string name="software_update_banner_update_available">Update tersedia</string>
-    <string name="software_update_can_be_updated_header">Buat Pixel jadi lebih baik</string>
+    <string name="software_update_can_be_updated_header">Buat %1$s jadi lebih baik</string>
     <string name="software_update_detail_indication_1_update_available">1 update tersedia</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d update tersedia</string>
     <string name="software_update_detail_indication_action_required">Tindakan diperlukan</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Pastikan versi Pixel Anda selalu yang terbaru</string>
     <string name="software_update_pending_update_summary">Update tertunda</string>
     <string name="software_update_unknown_state_summary">Periksa lagi nanti</string>
-    <string name="software_update_up_to_date_header">Software Pixel Anda sudah yang terbaru</string>
+    <string name="software_update_up_to_date_header">Software %1$s Anda sudah yang terbaru</string>
     <string name="software_update_up_to_date_summary">Terbaru</string>
     <string name="software_update_up_to_specific_date_summary">Diupdate %1$s</string>
     <string name="software_update_update_available_summary">Update tersedia</string>

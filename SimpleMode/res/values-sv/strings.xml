@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Av/Förenkla skärmlayouten och gör texten lättare att läsa</string>
     <string name="simple_mode_on_summary">På/Förenkla skärmlayouten och gör texten lättare att läsa</string>
     <string name="simple_mode_summary">Förbättra läsbarheten för text och förenkla skärmlayouten och navigeringen</string>
-    <string name="simple_mode_suw_description">Pixel kan automatiskt ladda ned viktiga appar och widgetar, optimera skärmlayout, justera font med mera för en stilrenare design och smidig konfigurering</string>
+    <string name="simple_mode_suw_description">%1$s kan automatiskt ladda ned viktiga appar och widgetar, optimera skärmlayout, justera font med mera för en stilrenare design och smidig konfigurering</string>
     <string name="simple_mode_suw_done_button">Klar</string>
     <string name="simple_mode_switch_title">Använd enkel vy</string>
     <string name="simple_mode_title">Enkel vy</string>

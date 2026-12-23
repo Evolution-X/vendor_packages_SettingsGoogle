@@ -6,9 +6,6 @@
     <!-- Button label for remove action [CHAR LIMIT=20] -->
     <string name="remove">Supprimer</string>
 
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Par exemple \"Pixel de Jean\".</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Appuyer pour configurer la reconnaissance faciale</string>
 
@@ -151,7 +148,7 @@
     <string name="battery_advance_info_menu">Résumés de l\'utilisation de la batterie</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">L\'utilisation de la batterie et le temps d\'écran ne sont pas mesurés lorsque le téléphone est en charge.\nL\'autonomie habituelle de la batterie est calculée en fonction de votre activité sur les 14 derniers jours.\nLes applis système sont des composants logiciels essentiels pour votre Pixel et ne peuvent pas être désactivées. Pour simplifier les résumés, ils n\'incluent que les applis que vous utilisez activement.</string>
+    <string name="battery_usage_screen_advance_footer">L\'utilisation de la batterie et le temps d\'écran ne sont pas mesurés lorsque le téléphone est en charge.\nL\'autonomie habituelle de la batterie est calculée en fonction de votre activité sur les 14 derniers jours.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Activer la batterie adaptative</string>

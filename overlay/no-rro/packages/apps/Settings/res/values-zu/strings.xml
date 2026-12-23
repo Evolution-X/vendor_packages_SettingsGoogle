@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Isb., i-Pixel ka-Sipho.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Thepha ukuze usethe ubuso</string>
 
@@ -145,7 +142,7 @@
     <string name="battery_advance_info_menu">Izifinyezo zokusetshenziswa kwebhethri</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Ukusetshenziswa kwebhethri nesikhathi sesikrini akulinganiswa ngenkathi ifoni ishaja.\nImpilo yebhethri evamile ibalwa ngokusekelwe ezinsukwini zakho eziyi-14 zokugcina zomsebenzi.\nAma-app esistimu ayisofthiwe ebalulekile kuPixel yakho futhi awakwazi ukuvalwa. Ukuze kube lula, izifinyezo zifaka kuphela ama-app owasebenzisa ngenkuthalo.</string>
+    <string name="battery_usage_screen_advance_footer">Ukusetshenziswa kwebhethri nesikhathi sesikrini akulinganiswa ngenkathi ifoni ishaja.\nImpilo yebhethri evamile ibalwa ngokusekelwe ezinsukwini zakho eziyi-14 zokugcina zomsebenzi.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Vula ibhethri le-Adaptive</string>

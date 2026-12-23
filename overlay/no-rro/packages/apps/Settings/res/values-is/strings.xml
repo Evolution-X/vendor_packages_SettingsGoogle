@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Til dæmis „Pixel-sími Jóa“.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Ýttu til að setja upp andlit</string>
 
@@ -151,7 +148,7 @@
     <string name="battery_advance_info_menu">Samantektir á rafhlöðunotkun</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Rafhlöðunotkun og skjátími eru ekki mæld á meðan síminn er í hleðslu.\nVenjuleg rafhlöðuending er reiknuð út frá virkni þinni síðustu 14 daga.\nKerfisforrit eru nauðsynlegur hugbúnaður fyrir Pixel-tækið þitt og ekki er hægt að slökkva á þeim. Til einföldunar innihalda samantektir aðeins forrit sem þú notar í raun og veru.</string>
+    <string name="battery_usage_screen_advance_footer">Rafhlöðunotkun og skjátími eru ekki mæld á meðan síminn er í hleðslu.\nVenjuleg rafhlöðuending er reiknuð út frá virkni þinni síðustu 14 daga.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Kveikja á breytilegri rafhlöðustjórnun</string>

@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">ବନ୍ଦ ଅଛି / ସ୍କ୍ରିନ ଲେଆଉଟକୁ ସରଳ କରନ୍ତୁ ଏବଂ ଟେକ୍ସଟ ପଢ଼ିବାକୁ ସହଜ କରନ୍ତୁ</string>
     <string name="simple_mode_on_summary">ଚାଲୁ ଅଛି / ସ୍କ୍ରିନ ଲେଆଉଟକୁ ସରଳ କରନ୍ତୁ ଏବଂ ଟେକ୍ସଟ ପଢ଼ିବାକୁ ସହଜ କରନ୍ତୁ</string>
     <string name="simple_mode_summary">ଟେକ୍ସଟ ସ୍ପଷ୍ଟତା ଉନ୍ନତ କରନ୍ତୁ ଏବଂ ସ୍କ୍ରିନ ଲେଆଉଟ ଓ ନାଭିଗେସନକୁ ସରଳ କରନ୍ତୁ</string>
-    <string name="simple_mode_suw_description">ଏକ ସରଳ ଡିଜାଇନ ଏବଂ ସହଜ ଅନବୋର୍ଡିଂ ପାଇଁ Pixel ସ୍ୱତଃ ଅତ୍ୟାବଶ୍ୟକ ଆପ୍ସ ଓ ୱିଜେଟକୁ ଡାଉନଲୋଡ କରିପାରିବ, ସ୍କ୍ରିନ ଲେଆଉଟକୁ ଅପ୍ଟିମାଇଜ କରିପାରିବ, ଫଣ୍ଟ ଆଡଜଷ୍ଟ କରିପାରିବ ଏବଂ ଆହୁରି ଅନେକ କିଛି କରିପାରିବ</string>
+    <string name="simple_mode_suw_description">ଏକ ସରଳ ଡିଜାଇନ ଏବଂ ସହଜ ଅନବୋର୍ଡିଂ ପାଇଁ %1$s ସ୍ୱତଃ ଅତ୍ୟାବଶ୍ୟକ ଆପ୍ସ ଓ ୱିଜେଟକୁ ଡାଉନଲୋଡ କରିପାରିବ, ସ୍କ୍ରିନ ଲେଆଉଟକୁ ଅପ୍ଟିମାଇଜ କରିପାରିବ, ଫଣ୍ଟ ଆଡଜଷ୍ଟ କରିପାରିବ ଏବଂ ଆହୁରି ଅନେକ କିଛି କରିପାରିବ</string>
     <string name="simple_mode_suw_done_button">ହୋଇଗଲା</string>
     <string name="simple_mode_switch_title">ସିମ୍ପଲ ଭ୍ୟୁ ବ୍ୟବହାର କରନ୍ତୁ</string>
     <string name="simple_mode_title">ସିମ୍ପଲ ଭ୍ୟୁ</string>

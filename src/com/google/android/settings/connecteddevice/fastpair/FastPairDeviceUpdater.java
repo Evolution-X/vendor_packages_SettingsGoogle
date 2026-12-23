@@ -30,6 +30,7 @@ import com.android.settingslib.utils.ThreadUtils;
 import com.android.settingslib.widget.AdaptiveOutlineDrawable;
 
 import com.google.android.settings.R;
+import com.google.android.settings.update.DeviceName;
 import com.google.common.util.concurrent.FutureCallback;
 import com.google.common.util.concurrent.Futures;
 
@@ -315,9 +316,13 @@ public class FastPairDeviceUpdater
                                     R.string.fast_pair_device_not_found_dialog_title))
                     .setNegativeButton(com.android.settingslib.R.string.done, null)
                     .setMessage(
-                            deviceType == DEVICE_TYPE_TRUE_WIRELESS_HEADPHONES
-                                    ? R.string.fast_pair_device_not_found_tws_headphone_description
-                                    : R.string.fast_pair_device_not_found_other_device_description)
+                            mPreferenceContext.getString(
+                                    deviceType == DEVICE_TYPE_TRUE_WIRELESS_HEADPHONES
+                                            ? R.string
+                                                    .fast_pair_device_not_found_tws_headphone_description
+                                            : R.string
+                                                    .fast_pair_device_not_found_other_device_description,
+                                    DeviceName.getDeviceName()))
                     .create()
                     .show();
         });

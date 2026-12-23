@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">통찰력 있음</string>
     <string name="battery_advance_info_positive_feedback_type_3">이해하기 쉬움</string>
     <string name="battery_advance_info_positive_feedback_type_4">유용한 작업</string>
-    <string name="battery_advance_info_settings_footer">일반적인 배터리 수명은 지난 14일간의 활동을 기준으로 계산됩니다.\n시스템 앱은 Pixel에 필수적인 소프트웨어이므로 사용 중지할 수 없습니다. 요약에는 사용자가 직접 사용하는 앱만 포함됩니다.</string>
+    <string name="battery_advance_info_settings_footer">일반적인 배터리 수명은 지난 14일간의 활동을 기준으로 계산됩니다.\n시스템 앱은 %1$s에 필수적인 소프트웨어이므로 사용 중지할 수 없습니다. 요약에는 사용자가 직접 사용하는 앱만 포함됩니다.</string>
     <string name="battery_advance_info_since_last_full_charge">마지막 충전 완료 후 요약</string>
     <string name="battery_advance_info_update_action">Google Play 스토어에서 업데이트</string>
     <string name="battery_advance_info_version_error">요약을 보려면 %1$s 앱을 업데이트하세요</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">화살표 방향으로 머리를 돌려 주세요.</string>
     <string name="face_enrolling_turned_too_far">고개를 조금만 덜 돌려 보세요.</string>
     <string name="fast_pair_device_not_found_dialog_title">연결 실패</string>
-    <string name="fast_pair_device_not_found_other_device_description">이 기기를 Pixel 휴대전화에 더 가까이 가져간 후 다시 시도해 보세요.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">이어폰 케이스를 열고 Pixel 휴대전화에 더 가까이 가져간 후 다시 시도해 보세요.</string>
+    <string name="fast_pair_device_not_found_other_device_description">이 기기를 %1$s 휴대전화에 더 가까이 가져간 후 다시 시도해 보세요.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">이어폰 케이스를 열고 %1$s 휴대전화에 더 가까이 가져간 후 다시 시도해 보세요.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">지문 설정</string>
     <string name="firmware_update_accessory_version_number_title">액세서리 펌웨어</string>
     <string name="firmware_update_status_category">기기 펌웨어 상태</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">업데이트 확인 중…</string>
     <string name="software_update_banner_up_to_date">기기가 최신 상태입니다</string>
     <string name="software_update_banner_update_available">업데이트가 있습니다.</string>
-    <string name="software_update_can_be_updated_header">Pixel 더 효과적으로 사용하기</string>
+    <string name="software_update_can_be_updated_header">%1$s 더 효과적으로 사용하기</string>
     <string name="software_update_detail_indication_1_update_available">업데이트 1개 가능</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">업데이트 %1$d개 가능</string>
     <string name="software_update_detail_indication_action_required">필요한 조치</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Pixel을 최신 상태로 유지하세요</string>
     <string name="software_update_pending_update_summary">업데이트 대기 중</string>
     <string name="software_update_unknown_state_summary">나중에 다시 확인하세요</string>
-    <string name="software_update_up_to_date_header">Pixel이 최신 상태임</string>
+    <string name="software_update_up_to_date_header">%1$s이 최신 상태임</string>
     <string name="software_update_up_to_date_summary">최신 상태</string>
     <string name="software_update_up_to_specific_date_summary">%1$s 업데이트되었습니다</string>
     <string name="software_update_update_available_summary">업데이트 가능</string>

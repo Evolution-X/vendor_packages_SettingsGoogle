@@ -97,7 +97,7 @@ fun getUpdateHeader(status: Int): String {
         } else {
             R.string.software_update_can_be_updated_header
         }
-    return stringResource(resId)
+    return stringResource(resId, deviceName)
 }
 
 @Composable

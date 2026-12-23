@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Informativ</string>
     <string name="battery_advance_info_positive_feedback_type_3">Lett å forstå</string>
     <string name="battery_advance_info_positive_feedback_type_4">Nyttige handlinger</string>
-    <string name="battery_advance_info_settings_footer">Vanlig batterilevetid beregnes basert på aktiviteten din de siste 14 dagene.\nSystemapper er viktig programvare for Pixel-enheten og kan ikke slås av. For å gjøre det enklere inkluderer sammendragene bare appene du bruker aktivt.</string>
+    <string name="battery_advance_info_settings_footer">Vanlig batterilevetid beregnes basert på aktiviteten din de siste 14 dagene.\nSystemapper er viktig programvare for %1$s-enheten og kan ikke slås av. For å gjøre det enklere inkluderer sammendragene bare appene du bruker aktivt.</string>
     <string name="battery_advance_info_since_last_full_charge">Sammendrag siden forrige fullading</string>
     <string name="battery_advance_info_update_action">Oppdater i Google Play-butikken</string>
     <string name="battery_advance_info_version_error">Oppdater %1$s-appen for å se sammendraget</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Vri hodet ditt mot pilen</string>
     <string name="face_enrolling_turned_too_far">Vri hodet litt mindre</string>
     <string name="fast_pair_device_not_found_dialog_title">Kunne ikke koble til</string>
-    <string name="fast_pair_device_not_found_other_device_description">Flytt denne enheten nærmere Pixel-telefonen, og prøv igjen.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Åpne etuiet for ørepluggene, flytt det nærmere Pixel-telefonen, og prøv igjen.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Flytt denne enheten nærmere %1$s-telefonen, og prøv igjen.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Åpne etuiet for ørepluggene, flytt det nærmere %1$s-telefonen, og prøv igjen.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Angi fingeravtrykk</string>
     <string name="firmware_update_accessory_version_number_title">Fastvare for tilbehøret</string>
     <string name="firmware_update_status_category">Status for fastvare på enheten</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Ser etter oppdateringer …</string>
     <string name="software_update_banner_up_to_date">Enheten er oppdatert</string>
     <string name="software_update_banner_update_available">Tilgjengelige oppdateringer</string>
-    <string name="software_update_can_be_updated_header">Få enda mer ut av Pixel-telefonen</string>
+    <string name="software_update_can_be_updated_header">Få enda mer ut av %1$s-telefonen</string>
     <string name="software_update_detail_indication_1_update_available">1 oppdatering er tilgjengelig</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d oppdateringer er tilgjengelige</string>
     <string name="software_update_detail_indication_action_required">Handling påkrevd</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Hold Pixel-telefonen din oppdatert</string>
     <string name="software_update_pending_update_summary">Ventende oppdatering</string>
     <string name="software_update_unknown_state_summary">Sjekk igjen senere</string>
-    <string name="software_update_up_to_date_header">Pixel-telefonen er oppdatert</string>
+    <string name="software_update_up_to_date_header">%1$s-telefonen er oppdatert</string>
     <string name="software_update_up_to_date_summary">Oppdatert</string>
     <string name="software_update_up_to_specific_date_summary">Oppdatert %1$s</string>
     <string name="software_update_update_available_summary">En oppdatering er tilgjengelig</string>

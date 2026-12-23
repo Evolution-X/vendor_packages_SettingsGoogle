@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Suteikia įžvalgų</string>
     <string name="battery_advance_info_positive_feedback_type_3">Lengva suprasti</string>
     <string name="battery_advance_info_positive_feedback_type_4">Naudingi veiksmai</string>
-    <string name="battery_advance_info_settings_footer">Įprastas akumuliatoriaus veikimo laikas apskaičiuojamas pagal pastarųjų keturiolikos dienų veiklą.\nSistemos programos yra „Pixel“ įrenginiui būtina programinė įranga ir jų negalima išjungti. Siekiant supaprastinti, suvestinėse pateikiamos tik aktyviai naudojamos programos.</string>
+    <string name="battery_advance_info_settings_footer">Įprastas akumuliatoriaus veikimo laikas apskaičiuojamas pagal pastarųjų keturiolikos dienų veiklą.\nSistemos programos yra „%1$s“ įrenginiui būtina programinė įranga ir jų negalima išjungti. Siekiant supaprastinti, suvestinėse pateikiamos tik aktyviai naudojamos programos.</string>
     <string name="battery_advance_info_since_last_full_charge">Suvestinė nuo paskutinio visiško įkrovimo</string>
     <string name="battery_advance_info_update_action">Atnaujinti „Google Play“ parduotuvėje</string>
     <string name="battery_advance_info_version_error">Atnaujinkite programą „%1$s“, kad peržiūrėtumėte suvestinę</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Pasukite galvą rodyklės kryptimi</string>
     <string name="face_enrolling_turned_too_far">Nesukite tiek galvos</string>
     <string name="fast_pair_device_not_found_dialog_title">Nepavyko susieti</string>
-    <string name="fast_pair_device_not_found_other_device_description">Perkelkite šį įrenginį arčiau „Pixel“ telefono ir bandykite dar kartą.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Atidarykite ausinių dėklą ir perkelkite arčiau „Pixel“ telefono, tada bandykite dar kartą.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Perkelkite šį įrenginį arčiau „%1$s“ telefono ir bandykite dar kartą.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Atidarykite ausinių dėklą ir perkelkite arčiau „%1$s“ telefono, tada bandykite dar kartą.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Piršto atspaudas</string>
     <string name="firmware_update_accessory_version_number_title">Priedo programinė aparatinė įranga</string>
     <string name="firmware_update_status_category">Įrenginio programinės aparatinės įrangos būsena</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Ieškoma naujinių…</string>
     <string name="software_update_banner_up_to_date">Įrenginys atnaujintas</string>
     <string name="software_update_banner_update_available">Pasiekiami naujiniai</string>
-    <string name="software_update_can_be_updated_header">Padarykite, kad jūsų „Pixel“ būtų dar geresnis</string>
+    <string name="software_update_can_be_updated_header">Padarykite, kad jūsų „%1$s“ būtų dar geresnis</string>
     <string name="software_update_detail_indication_1_update_available">Pasiekiamas vienas naujinys</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Pasiekiama naujinių: %1$d</string>
     <string name="software_update_detail_indication_action_required">Būtina imtis veiksmų</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Atnaujinkite „Pixel“</string>
     <string name="software_update_pending_update_summary">Laukiamas naujinys</string>
     <string name="software_update_unknown_state_summary">Vėliau patikrinkite dar kartą</string>
-    <string name="software_update_up_to_date_header">„Pixel“ atnaujintas</string>
+    <string name="software_update_up_to_date_header">„%1$s“ atnaujintas</string>
     <string name="software_update_up_to_date_summary">Atnaujinta</string>
     <string name="software_update_up_to_specific_date_summary">Atnaujinta %1$s</string>
     <string name="software_update_update_available_summary">Pasiekiamas naujinys</string>

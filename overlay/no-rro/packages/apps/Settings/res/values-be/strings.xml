@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Напрыклад, Pixel Джо.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Націсніце, каб наладзіць распазнаванне твару</string>
 
@@ -157,7 +154,7 @@
     <string name="battery_advance_info_menu">Зводкі па выкарыстанні зараду</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Падчас зарадкі тэлефона даныя пра выкарыстанне зараду і час карыстання прыладай не збіраюцца.\nЗвычайны час працы ад акумулятара разлічваецца на падставе вашых дзеянняў за апошнія 14 дзён.\nСістэмныя праграмы з’яўляюцца абавязковымі для прылады Pixel, таму іх немагчыма выключыць. Для сцісласці ў зводках паказваюцца толькі тыя праграмы, якімі вы актыўна карыстаецеся.</string>
+    <string name="battery_usage_screen_advance_footer">Падчас зарадкі тэлефона даныя пра выкарыстанне зараду і час карыстання прыладай не збіраюцца.\nЗвычайны час працы ад акумулятара разлічваецца на падставе вашых дзеянняў за апошнія 14 дзён.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Уключыць адаптацыю акумулятара</string>

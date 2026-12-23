@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Išjungta / supaprastinti ekrano išdėstymą ir padaryti tekstą lengviau skaitomą</string>
     <string name="simple_mode_on_summary">Įjungta / supaprastinti ekrano išdėstymą ir padaryti tekstą lengviau skaitomą</string>
     <string name="simple_mode_summary">Pagerinkite teksto skaitomumą ir supaprastinkite ekrano išdėstymą bei naršymą</string>
-    <string name="simple_mode_suw_description">Siekiant švaresnio dizaino ir paprasto naudojimo „Pixel“ gali automatiškai atsisiųsti būtinąsias programas ir valdiklius, optimizuoti ekrano išdėstymą, reguliuoti šriftą ir kt.</string>
+    <string name="simple_mode_suw_description">Siekiant švaresnio dizaino ir paprasto naudojimo „%1$s“ gali automatiškai atsisiųsti būtinąsias programas ir valdiklius, optimizuoti ekrano išdėstymą, reguliuoti šriftą ir kt.</string>
     <string name="simple_mode_suw_done_button">Atlikta</string>
     <string name="simple_mode_switch_title">Naudoti paprastą rodinį</string>
     <string name="simple_mode_title">Paprastas rodinys</string>

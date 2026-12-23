@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Օգտակար տեղեկություններ</string>
     <string name="battery_advance_info_positive_feedback_type_3">Հասկանալի տեղեկություններ</string>
     <string name="battery_advance_info_positive_feedback_type_4">Օգտակար գործողություններ</string>
-    <string name="battery_advance_info_settings_footer">Մարտկոցի սովորական աշխատաժամանակը հաշվարկվում է վերջին 14 օրվա ձեր ակտիվության հիման վրա։\nՀամակարգային հավելվածները կարևոր ծրագրեր են Pixel-ի աշխատանքի համար և չեն կարող անջատվել։ Ամփոփագրերում ներառված են միայն այն հավելվածները, որոնք դուք ակտիվորեն օգտագործում եք։</string>
+    <string name="battery_advance_info_settings_footer">Մարտկոցի սովորական աշխատաժամանակը հաշվարկվում է վերջին 14 օրվա ձեր ակտիվության հիման վրա։\nՀամակարգային հավելվածները կարևոր ծրագրեր են %1$s-ի աշխատանքի համար և չեն կարող անջատվել։ Ամփոփագրերում ներառված են միայն այն հավելվածները, որոնք դուք ակտիվորեն օգտագործում եք։</string>
     <string name="battery_advance_info_since_last_full_charge">Ամփոփ տվյալներ վերջին լրիվ լիցքավորումից հետո</string>
     <string name="battery_advance_info_update_action">Թարմացնել Google Play Խանութում</string>
     <string name="battery_advance_info_version_error">Թարմացրեք %1$s հավելվածը՝ ամփոփագիրը տեսնելու համար</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Գլուխը շրջեք դեպի սլաքը</string>
     <string name="face_enrolling_turned_too_far">Փոքր-ինչ հետ պտտեք գլուխը</string>
     <string name="fast_pair_device_not_found_dialog_title">Չհաջողվեց միացնել</string>
-    <string name="fast_pair_device_not_found_other_device_description">Մոտեցրեք այս սարքը ձեր Pixel հեռախոսին և նորից փորձեք։</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Բացեք ականջակալի պատյանը, այն մոտեցրեք Pixel հեռախոսին և նորից փորձեք։</string>
+    <string name="fast_pair_device_not_found_other_device_description">Մոտեցրեք այս սարքը ձեր %1$s հեռախոսին և նորից փորձեք։</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Բացեք ականջակալի պատյանը, այն մոտեցրեք %1$s հեռախոսին և նորից փորձեք։</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Կարգավորել մատնահետքը</string>
     <string name="firmware_update_accessory_version_number_title">Լրասարքի ներկառուցված ծրագիր</string>
     <string name="firmware_update_status_category">Ներկառուցված ծրագրի կարգավիճակը</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Ստուգվում է թարմացումների առկայությունը…</string>
     <string name="software_update_banner_up_to_date">Ձեր սարքը թարմացված է</string>
     <string name="software_update_banner_update_available">Առկա են թարմացումներ</string>
-    <string name="software_update_can_be_updated_header">Ավելի լավը դարձրեք ձեր Pixel-ը</string>
+    <string name="software_update_can_be_updated_header">Ավելի լավը դարձրեք ձեր %1$s-ը</string>
     <string name="software_update_detail_indication_1_update_available">Հասանելի է 1 թարմացում</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Հասանելի է %1$d թարմացում</string>
     <string name="software_update_detail_indication_action_required">Պահանջվում է գործողություն</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Թարմացրեք ձեր Pixel-ը</string>
     <string name="software_update_pending_update_summary">Սպասում է թարմացման</string>
     <string name="software_update_unknown_state_summary">Ստուգեք ավելի ուշ</string>
-    <string name="software_update_up_to_date_header">Ձեր Pixel-ը թարմացված է</string>
+    <string name="software_update_up_to_date_header">Ձեր %1$s-ը թարմացված է</string>
     <string name="software_update_up_to_date_summary">Թարմացումներ չկան</string>
     <string name="software_update_up_to_specific_date_summary">Վերջին թարմացումը՝ %1$s</string>
     <string name="software_update_update_available_summary">Հասանելի է նոր տարբերակը</string>

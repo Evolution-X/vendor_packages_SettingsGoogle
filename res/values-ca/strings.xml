@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Aclaridor</string>
     <string name="battery_advance_info_positive_feedback_type_3">Fàcil d\'entendre</string>
     <string name="battery_advance_info_positive_feedback_type_4">Accions útils</string>
-    <string name="battery_advance_info_settings_footer">La durada habitual de la bateria es calcula en funció de l\'activitat dels 14 darrers dies.\nLes aplicacions del sistema són programari essencial per al Pixel i no es poden desactivar. Per simplificar els resums, només s\'hi inclouen les aplicacions que utilitzes activament.</string>
+    <string name="battery_advance_info_settings_footer">La durada habitual de la bateria es calcula en funció de l\'activitat dels 14 darrers dies.\nLes aplicacions del sistema són programari essencial per al %1$s i no es poden desactivar. Per simplificar els resums, només s\'hi inclouen les aplicacions que utilitzes activament.</string>
     <string name="battery_advance_info_since_last_full_charge">Resum des de la darrera càrrega completa</string>
     <string name="battery_advance_info_update_action">Actualitza a Google Play Store</string>
     <string name="battery_advance_info_version_error">Actualitza l\'aplicació %1$s per veure un resum</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Gira el cap seguint la fletxa</string>
     <string name="face_enrolling_turned_too_far">No giris tant el cap</string>
     <string name="fast_pair_device_not_found_dialog_title">Ha fallat la connexió</string>
-    <string name="fast_pair_device_not_found_other_device_description">Apropa el dispositiu al telèfon Pixel i torna-ho a provar.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Obre l\'estoig d\'auriculars, apropa\'l al telèfon Pixel i torna-ho a provar.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Apropa el dispositiu al telèfon %1$s i torna-ho a provar.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Obre l\'estoig d\'auriculars, apropa\'l al telèfon %1$s i torna-ho a provar.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Config. emp. digital</string>
     <string name="firmware_update_accessory_version_number_title">Microprogramari de l\'accessori</string>
     <string name="firmware_update_status_category">Estat del microprogramari del dispositiu</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">S\'estan cercant actualitzacions…</string>
     <string name="software_update_banner_up_to_date">El dispositiu està actualitzat</string>
     <string name="software_update_banner_update_available">Actualitzacions disponibles</string>
-    <string name="software_update_can_be_updated_header">Millora encara més el Pixel</string>
+    <string name="software_update_can_be_updated_header">Millora encara més el %1$s</string>
     <string name="software_update_detail_indication_1_update_available">1 actualització disponible</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d actualitzacions disponibles</string>
     <string name="software_update_detail_indication_action_required">Acció necessària</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Mantén el Pixel actualitzat</string>
     <string name="software_update_pending_update_summary">Actualització pendent</string>
     <string name="software_update_unknown_state_summary">Torna-ho a comprovar més tard</string>
-    <string name="software_update_up_to_date_header">El Pixel està actualitzat</string>
+    <string name="software_update_up_to_date_header">El %1$s està actualitzat</string>
     <string name="software_update_up_to_date_summary">Actualitzat</string>
     <string name="software_update_up_to_specific_date_summary">Actualitzat el dia %1$s</string>
     <string name="software_update_update_available_summary">Actualització disponible</string>

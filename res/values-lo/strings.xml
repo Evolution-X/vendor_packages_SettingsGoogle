@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">ໃຫ້ຂໍ້ມູນແບບເຈາະເລິກ</string>
     <string name="battery_advance_info_positive_feedback_type_3">ເຂົ້າໃຈງ່າຍ</string>
     <string name="battery_advance_info_positive_feedback_type_4">ຄຳສັ່ງທີ່ມີປະໂຫຍດ</string>
-    <string name="battery_advance_info_settings_footer">ລະບົບຈະຄິດໄລ່ອາຍຸແບັດເຕີຣີຕາມປົກກະຕິໂດຍອີງຕາມການເຄື່ອນໄຫວໃນໄລຍະ 14 ມື້ທີ່ຜ່ານມາຂອງທ່ານ.\nແອັບຂອງລະບົບເປັນຊອບແວສຳຄັນສຳລັບ Pixel ຂອງທ່ານ ແລະ ບໍ່ສາມາດປິດໄດ້. ເພື່ອໃຫ້ເຂົ້າໃຈງ່າຍ, ສະຫຼຸບຈຶ່ງຮວມສະເພາະແອັບທີ່ທ່ານໃຊ້ຢູ່ເທົ່ານັ້ນ.</string>
+    <string name="battery_advance_info_settings_footer">ລະບົບຈະຄິດໄລ່ອາຍຸແບັດເຕີຣີຕາມປົກກະຕິໂດຍອີງຕາມການເຄື່ອນໄຫວໃນໄລຍະ 14 ມື້ທີ່ຜ່ານມາຂອງທ່ານ.\nແອັບຂອງລະບົບເປັນຊອບແວສຳຄັນສຳລັບ %1$s ຂອງທ່ານ ແລະ ບໍ່ສາມາດປິດໄດ້. ເພື່ອໃຫ້ເຂົ້າໃຈງ່າຍ, ສະຫຼຸບຈຶ່ງຮວມສະເພາະແອັບທີ່ທ່ານໃຊ້ຢູ່ເທົ່ານັ້ນ.</string>
     <string name="battery_advance_info_since_last_full_charge">ສະຫຼຸບຕັ້ງແຕ່ສາກເຕັມເທື່ອຫຼ້າສຸດ</string>
     <string name="battery_advance_info_update_action">ອັບເດດໃນ Google Play Store</string>
     <string name="battery_advance_info_version_error">ອັບເດດແອັບ %1$s ເພື່ອເບິ່ງຂໍ້ມູນສະຫຼຸບ</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">ປິ່ນຫົວຂອງທ່ານໄປທາງລູກສອນ</string>
     <string name="face_enrolling_turned_too_far">ໝຸນຫົວໜ້ອຍໜຶ່ງ</string>
     <string name="fast_pair_device_not_found_dialog_title">ເຊື່ອມຕໍ່ບໍ່ສຳເລັດ</string>
-    <string name="fast_pair_device_not_found_other_device_description">ຍ້າຍອຸປະກອນເຄື່ອງນີ້ໄປຢູ່ໃກ້ກັບໂທລະສັບ Pixel ຂອງທ່ານຫຼາຍຂຶ້ນ ແລ້ວລອງໃໝ່.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">ເປີດ ແລະ ຍ້າຍເຄສໃສ່ຫູຟັງໄປຢູ່ໃກ້ກັບໂທລະສັບ Pixel ຂອງທ່ານຫຼາຍຂຶ້ນ, ຈາກນັ້ນລອງໃໝ່.</string>
+    <string name="fast_pair_device_not_found_other_device_description">ຍ້າຍອຸປະກອນເຄື່ອງນີ້ໄປຢູ່ໃກ້ກັບໂທລະສັບ %1$s ຂອງທ່ານຫຼາຍຂຶ້ນ ແລ້ວລອງໃໝ່.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">ເປີດ ແລະ ຍ້າຍເຄສໃສ່ຫູຟັງໄປຢູ່ໃກ້ກັບໂທລະສັບ %1$s ຂອງທ່ານຫຼາຍຂຶ້ນ, ຈາກນັ້ນລອງໃໝ່.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">ຕັ້ງຄ່າລາຍນິ້ວມື</string>
     <string name="firmware_update_accessory_version_number_title">ເຟີມແວອຸປະກອນເສີມ</string>
     <string name="firmware_update_status_category">ສະຖານະເຟີມແວຂອງອຸປະກອນ</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">ກຳລັງກວດຫາການອັບເດດ…</string>
     <string name="software_update_banner_up_to_date">ອຸປະກອນຂອງທ່ານອັບເດດຫຼ້າສຸດແລ້ວ</string>
     <string name="software_update_banner_update_available">ມີອັບເດດມາໃໝ່</string>
-    <string name="software_update_can_be_updated_header">ເຮັດໃຫ້ Pixel ຂອງທ່ານມີປະສິດທິພາບດີຍິ່ງຂຶ້ນ</string>
+    <string name="software_update_can_be_updated_header">ເຮັດໃຫ້ %1$s ຂອງທ່ານມີປະສິດທິພາບດີຍິ່ງຂຶ້ນ</string>
     <string name="software_update_detail_indication_1_update_available">ມີອັບເດດໃໝ່ 1 ລາຍການ</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">ມີອັບເດດໃໝ່ %1$d ລາຍການ</string>
     <string name="software_update_detail_indication_action_required">ຕ້ອງດຳເນີນການ</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">ອັບເດດ Pixel ຂອງທ່ານຢູ່ສະເໝີ</string>
     <string name="software_update_pending_update_summary">ກຳລັງລໍຖ້າການອັບເດດ</string>
     <string name="software_update_unknown_state_summary">ກະລຸນາກັບມາກວດເບິ່ງໃນພາຍຫຼັງ</string>
-    <string name="software_update_up_to_date_header">Pixel ຂອງທ່ານອັບເດດແລ້ວ</string>
+    <string name="software_update_up_to_date_header">%1$s ຂອງທ່ານອັບເດດແລ້ວ</string>
     <string name="software_update_up_to_date_summary">ອັບເດດແລ້ວ</string>
     <string name="software_update_up_to_specific_date_summary">ອັບເດດເມື່ອ %1$s</string>
     <string name="software_update_update_available_summary">ມີອັບເດດໃໝ່</string>

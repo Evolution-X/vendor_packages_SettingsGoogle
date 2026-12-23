@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">‏לדוגמה, ה-Pixel של יוסי.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">יש ללחוץ כדי להגדיר זיהוי פנים</string>
 
@@ -154,7 +151,7 @@
     <string name="battery_advance_info_menu">סיכומים של השימוש בסוללה</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">‏נתוני השימוש בסוללה וזמן המסך לא נמדדים כשהטלפון בטעינה.\nחיי הסוללה הרגילים מחושבים על סמך הפעילות שלך ב-14 הימים האחרונים.\nאפליקציות המערכת חיוניות ל-Pixel שלך ואי אפשר להשבית אותן. כדי לפשט את המידע, הסיכומים כוללים רק את האפליקציות שבהן השתמשת באופן פעיל.</string>
+    <string name="battery_usage_screen_advance_footer">‏נתוני השימוש בסוללה וזמן המסך לא נמדדים כשהטלפון בטעינה.\nחיי הסוללה הרגילים מחושבים על סמך הפעילות שלך ב-14 הימים האחרונים.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">הפעלת אופטימיזציה של ניצול הסוללה</string>

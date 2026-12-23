@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Ki / A képernyő-elrendezés egyszerűsítése és a szöveg olvashatóságának javítása</string>
     <string name="simple_mode_on_summary">Be / A képernyő-elrendezés egyszerűsítése és a szöveg olvashatóságának javítása</string>
     <string name="simple_mode_summary">Szöveg olvashatóságának javítása, valamint a képernyőelrendezés és a navigáció egyszerűsítése</string>
-    <string name="simple_mode_suw_description">A letisztultabb kinézet és a használat egyszerű megkezdése érdekében a Pixel automatikusan letöltheti az alapvető alkalmazásokat és modulokat, optimalizálhatja a képernyő elrendezését, beállíthatja a betűméretet, stb.</string>
+    <string name="simple_mode_suw_description">A letisztultabb kinézet és a használat egyszerű megkezdése érdekében a %1$s automatikusan letöltheti az alapvető alkalmazásokat és modulokat, optimalizálhatja a képernyő elrendezését, beállíthatja a betűméretet, stb.</string>
     <string name="simple_mode_suw_done_button">Kész</string>
     <string name="simple_mode_switch_title">Egyszerűsített nézet használata</string>
     <string name="simple_mode_title">Egyszerűsített nézet</string>

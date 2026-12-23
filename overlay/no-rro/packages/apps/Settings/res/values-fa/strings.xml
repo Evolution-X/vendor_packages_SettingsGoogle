@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">‏برای مثال، Ali’s Pixel (پیکسل علی)</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">برای راه‌اندازی چهره، تک‌ضرب بزنید</string>
 
@@ -154,7 +151,7 @@
     <string name="battery_advance_info_menu">خلاصه‌های مصرف باتری</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">‏وقتی که تلفن درحال شارژ شدن است، میزان مصرف باتری و مدت تماشای صفحه اندازه‌گیری نمی‌شوند.\nعمر معمول باتری براساس فعالیت ۱۴ روز گذشته شما محاسبه می‌شود.\nبرنامه‌های سیستم برای Pixel شما نرم‌افزار ضروری هستند و نمی‌توان آن‌ها را خاموش کرد. برای ساده‌سازی، خلاصه‌ها فقط شامل برنامه‌هایی هستند که به‌طور فعال استفاده می‌کنید.</string>
+    <string name="battery_usage_screen_advance_footer">‏وقتی که تلفن درحال شارژ شدن است، میزان مصرف باتری و مدت تماشای صفحه اندازه‌گیری نمی‌شوند.\nعمر معمول باتری براساس فعالیت ۱۴ روز گذشته شما محاسبه می‌شود.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">روشن کردن «باتری تطبیق‌پذیر»</string>

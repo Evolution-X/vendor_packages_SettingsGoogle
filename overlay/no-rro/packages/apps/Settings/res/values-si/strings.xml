@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">උදාහරණයක් ලෙස, ජෝගේ Pixel.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">මුහුණ පිහිටුවීමට තට්ටු කරන්න</string>
 
@@ -157,7 +154,7 @@
     <string name="battery_advance_info_menu">බැටරි භාවිත සාරාංශ</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">දුරකථනය ආරෝපණය වන අතරතුර බැටරි භාවිතය සහ තිර කාලය මනිනු නොලැබේ.\nසාමාන්‍ය බැටරි ආයු කාලය ඔබේ අවසන් දින 14 තුළ ක්‍රියාකාරකම් මත පදනම්ව ගණනය කරනු ලැබේ.\nපද්ධති යෙදුම් ඔබේ Pixel සඳහා අත්‍යවශ්‍ය මෘදුකාංග වන අතර ක්‍රියා විරහිත කළ නොහැකි ය. පහසු කිරීමට, සාරාංශවලට ඔබ සක්‍රියව භාවිතා කරන යෙදුම් පමණක් ඇතුළත් වේ.</string>
+    <string name="battery_usage_screen_advance_footer">දුරකථනය ආරෝපණය වන අතරතුර බැටරි භාවිතය සහ තිර කාලය මනිනු නොලැබේ.\nසාමාන්‍ය බැටරි ආයු කාලය ඔබේ අවසන් දින 14 තුළ ක්‍රියාකාරකම් මත පදනම්ව ගණනය කරනු ලැබේ.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">අනුවර්තනීය බැටරිය ක්‍රියාත්මක කරන්න</string>

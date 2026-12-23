@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Imezimwa / Rahisisha mpangilio wa skrini na ufanye maandishi yawe rahisi kusoma</string>
     <string name="simple_mode_on_summary">Imewashwa / Rahisisha mpangilio wa skrini na ufanye maandishi yawe rahisi kusoma</string>
     <string name="simple_mode_summary">Boresha hali ya kusomeka kwa maandishi na ufanye muundo na utumiaji wa skrini uwe rahisi</string>
-    <string name="simple_mode_suw_description">Ili kuweka muundo safi na utaratibu rahisi wa kuanza kutumia, Pixel inaweza kupakua kiotomatiki programu na wijeti muhimu, kuboresha muundo wa skrini, kurekebisha fonti na mengineyo</string>
+    <string name="simple_mode_suw_description">Ili kuweka muundo safi na utaratibu rahisi wa kuanza kutumia, %1$s inaweza kupakua kiotomatiki programu na wijeti muhimu, kuboresha muundo wa skrini, kurekebisha fonti na mengineyo</string>
     <string name="simple_mode_suw_done_button">Nimemaliza</string>
     <string name="simple_mode_switch_title">Tumia Mwonekano Rahisi</string>
     <string name="simple_mode_title">Mwonekano Rahisi</string>

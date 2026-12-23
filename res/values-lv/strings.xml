@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Noderīga informācija</string>
     <string name="battery_advance_info_positive_feedback_type_3">Viegli saprotama informācija</string>
     <string name="battery_advance_info_positive_feedback_type_4">Noderīgas darbības</string>
-    <string name="battery_advance_info_settings_footer">Parastais akumulatora darbības ilgums tiek aprēķināts, pamatojoties uz jūsu darbībām pēdējo 14 dienu laikā.\nSistēmas lietotnes ir būtiska programmatūra jūsu Pixel tālruņa darbībai, un tās nevar izslēgt. Īsumā — kopsavilkumos tiek iekļautas tikai tās lietotnes, kuras aktīvi izmantojat.</string>
+    <string name="battery_advance_info_settings_footer">Parastais akumulatora darbības ilgums tiek aprēķināts, pamatojoties uz jūsu darbībām pēdējo 14 dienu laikā.\nSistēmas lietotnes ir būtiska programmatūra jūsu %1$s tālruņa darbībai, un tās nevar izslēgt. Īsumā — kopsavilkumos tiek iekļautas tikai tās lietotnes, kuras aktīvi izmantojat.</string>
     <string name="battery_advance_info_since_last_full_charge">Kopsavilkums kopš pēdējās pilnās uzlādes</string>
     <string name="battery_advance_info_update_action">Atjaunināt Google Play veikalā</string>
     <string name="battery_advance_info_version_error">Lai skatītu kopsavilkumu, atjauniniet lietotni %1$s</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Pagrieziet galvu pret bultiņu.</string>
     <string name="face_enrolling_turned_too_far">Pagrieziet galvu nedaudz mazāk.</string>
     <string name="fast_pair_device_not_found_dialog_title">Neizdevās izveidot savienojumu</string>
-    <string name="fast_pair_device_not_found_other_device_description">Pietuviniet šo ierīci savam Pixel tālrunim un mēģiniet vēlreiz.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Atveriet austiņu futrāli un pietuviniet to savam Pixel tālrunim, pēc tam mēģiniet vēlreiz.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Pietuviniet šo ierīci savam %1$s tālrunim un mēģiniet vēlreiz.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Atveriet austiņu futrāli un pietuviniet to savam %1$s tālrunim, pēc tam mēģiniet vēlreiz.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Pirksta nospiedums</string>
     <string name="firmware_update_accessory_version_number_title">Piederumu aparātprogrammatūra</string>
     <string name="firmware_update_status_category">Ierīces aparātprogrammatūras statuss</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Notiek atjauninājumu pārbaude…</string>
     <string name="software_update_banner_up_to_date">Jūsu ierīce ir atjaunināta</string>
     <string name="software_update_banner_update_available">Ir pieejami atjauninājumi</string>
-    <string name="software_update_can_be_updated_header">Padariet savu Pixel ierīci vēl labāku</string>
+    <string name="software_update_can_be_updated_header">Padariet savu %1$s ierīci vēl labāku</string>
     <string name="software_update_detail_indication_1_update_available">Ir pieejams 1 atjauninājums</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Ir pieejami atjauninājumi (kopā %1$d).</string>
     <string name="software_update_detail_indication_action_required">Nepieciešama darbība.</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Atjauniniet savu Pixel ierīci.</string>
     <string name="software_update_pending_update_summary">Neapstiprināts atjauninājums</string>
     <string name="software_update_unknown_state_summary">Vēlāk pārbaudiet vēlreiz.</string>
-    <string name="software_update_up_to_date_header">Pixel ierīce ir atjaunināta</string>
+    <string name="software_update_up_to_date_header">%1$s ierīce ir atjaunināta</string>
     <string name="software_update_up_to_date_summary">Atjaunināta</string>
     <string name="software_update_up_to_specific_date_summary">Atjaunināta šādā datumā: %1$s.</string>
     <string name="software_update_update_available_summary">Ir pieejams atjauninājums</string>

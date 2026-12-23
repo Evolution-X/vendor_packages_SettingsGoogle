@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">有益な情報を含んでいる</string>
     <string name="battery_advance_info_positive_feedback_type_3">わかりやすい</string>
     <string name="battery_advance_info_positive_feedback_type_4">操作が役に立つ</string>
-    <string name="battery_advance_info_settings_footer">通常のバッテリー駆動時間は、過去 14 日間のアクティビティに基づいて計算されます。\nシステムアプリは Google Pixel に不可欠なソフトウェアで、OFF にすることはできません。視認性を考慮して、概要には実際によく利用されたアプリのみが表示されます。</string>
+    <string name="battery_advance_info_settings_footer">通常のバッテリー駆動時間は、過去 14 日間のアクティビティに基づいて計算されます。\nシステムアプリは %1$s に不可欠なソフトウェアで、OFF にすることはできません。視認性を考慮して、概要には実際によく利用されたアプリのみが表示されます。</string>
     <string name="battery_advance_info_since_last_full_charge">前回のフル充電以降の概要</string>
     <string name="battery_advance_info_update_action">Google Play ストアで更新</string>
     <string name="battery_advance_info_version_error">サマリーを表示するには %1$s アプリを更新してください</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">頭を矢印の方に向けてください</string>
     <string name="face_enrolling_turned_too_far">顔の向きを少し戻してください</string>
     <string name="fast_pair_device_not_found_dialog_title">接続できませんでした</string>
-    <string name="fast_pair_device_not_found_other_device_description">このデバイスを Google Pixel に近づけて、もう一度お試しください。</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">イヤホンケースを開けて Google Pixel に近づけてから、もう一度お試しください。</string>
+    <string name="fast_pair_device_not_found_other_device_description">このデバイスを %1$s に近づけて、もう一度お試しください。</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">イヤホンケースを開けて %1$s に近づけてから、もう一度お試しください。</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">指紋の設定</string>
     <string name="firmware_update_accessory_version_number_title">アクセサリーのファームウェア</string>
     <string name="firmware_update_status_category">デバイスのファームウェアのステータス</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">アップデートを確認中…</string>
     <string name="software_update_banner_up_to_date">お使いのデバイスは最新の状態です</string>
     <string name="software_update_banner_update_available">アップデート利用可能</string>
-    <string name="software_update_can_be_updated_header">Google Pixel がさらに便利に</string>
+    <string name="software_update_can_be_updated_header">Google %1$s がさらに便利に</string>
     <string name="software_update_detail_indication_1_update_available">利用可能なアップデートが 1 件あります</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">利用可能なアップデートが %1$d 件あります</string>
     <string name="software_update_detail_indication_action_required">対応が必要です</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Google Pixel を最新の状態に保つ</string>
     <string name="software_update_pending_update_summary">保留中の更新があります</string>
     <string name="software_update_unknown_state_summary">しばらくしてからもう一度ご確認ください</string>
-    <string name="software_update_up_to_date_header">お使いの Google Pixel は最新の状態です</string>
+    <string name="software_update_up_to_date_header">お使いの Google %1$s は最新の状態です</string>
     <string name="software_update_up_to_date_summary">最新の状態です</string>
     <string name="software_update_up_to_specific_date_summary">%1$sに更新しました</string>
     <string name="software_update_update_available_summary">アップデートが利用可能です</string>

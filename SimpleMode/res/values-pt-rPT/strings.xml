@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Desativado/Simplifique o esquema do ecrã e facilite a leitura do texto</string>
     <string name="simple_mode_on_summary">Ativado/Simplifique o esquema do ecrã e facilite a leitura do texto</string>
     <string name="simple_mode_summary">Melhore a legibilidade do texto e simplifique a navegação e o esquema do ecrã</string>
-    <string name="simple_mode_suw_description">Para um design mais limpo e um processo de integração simples, o Pixel pode, de forma automática, transferir as apps e os widgets essenciais, otimizar o esquema do ecrã, ajustar o tipo de letra e muito mais</string>
+    <string name="simple_mode_suw_description">Para um design mais limpo e um processo de integração simples, o %1$s pode, de forma automática, transferir as apps e os widgets essenciais, otimizar o esquema do ecrã, ajustar o tipo de letra e muito mais</string>
     <string name="simple_mode_suw_done_button">Concluir</string>
     <string name="simple_mode_switch_title">Usar Vista simples</string>
     <string name="simple_mode_title">Vista simples</string>

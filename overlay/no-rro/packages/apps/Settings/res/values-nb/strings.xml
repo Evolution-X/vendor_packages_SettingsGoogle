@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">F.eks. Petters Pixel.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Trykk for å konfigurere ansiktslås</string>
 
@@ -148,7 +145,7 @@
     <string name="battery_advance_info_menu">Sammendrag av batteribruk</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Batteribruken og skjermtiden måles ikke når telefonen lades.\nVanlig batterilevetid beregnes basert på aktiviteten din de siste 14 dagene.\nSystemapper er viktig programvare for Pixel-enheten og kan ikke slås av. For å gjøre det enklere inneholder sammendragene bare appene du bruker aktivt.</string>
+    <string name="battery_usage_screen_advance_footer">Batteribruken og skjermtiden måles ikke når telefonen lades.\nVanlig batterilevetid beregnes basert på aktiviteten din de siste 14 dagene.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Slå på Tilpasset batteri</string>

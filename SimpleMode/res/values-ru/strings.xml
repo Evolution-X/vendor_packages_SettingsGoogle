@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Отключено/Упростить дизайн и сделать текст более удобным для чтения</string>
     <string name="simple_mode_on_summary">Включено/Упростить дизайн и сделать текст более удобным для чтения</string>
     <string name="simple_mode_summary">Сделать текст более различимым, упростить дизайн и навигацию</string>
-    <string name="simple_mode_suw_description">Чтобы ваше знакомство с Pixel было проще, а интерфейс удобнее, устройство может автоматически скачать важные приложения и виджеты, а также настроить шрифт, расположение элементов на экране и другие параметры.</string>
+    <string name="simple_mode_suw_description">Чтобы ваше знакомство с %1$s было проще, а интерфейс удобнее, устройство может автоматически скачать важные приложения и виджеты, а также настроить шрифт, расположение элементов на экране и другие параметры.</string>
     <string name="simple_mode_suw_done_button">Готово</string>
     <string name="simple_mode_switch_title">Простой режим</string>
     <string name="simple_mode_title">Простой режим</string>

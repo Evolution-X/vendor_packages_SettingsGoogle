@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">ಉದಾ. ಜೋ ಅವರ Pixel.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">ಮುಖ ಸೆಟಪ್ ಮಾಡಲು ಟ್ಯಾಪ್ ಮಾಡಿ</string>
 
@@ -151,7 +148,7 @@
     <string name="battery_advance_info_menu">ಬ್ಯಾಟರಿ ಬಳಕೆಯ ಸಾರಾಂಶಗಳು</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">ಫೋನ್ ಚಾರ್ಜ್ ಆಗುತ್ತಿರುವಾಗ ಬ್ಯಾಟರಿ ಬಳಕೆ ಮತ್ತು ವೀಕ್ಷಣಾ ಅವಧಿಯನ್ನು ಮಾಪನ ಮಾಡಲಾಗುವುದಿಲ್ಲ.\nಸಾಮಾನ್ಯ ಬ್ಯಾಟರಿ ಬಾಳಿಕೆಯನ್ನು ನಿಮ್ಮ ಕಳೆದ 14 ದಿನಗಳ ಚಟುವಟಿಕೆಯನ್ನು ಆಧರಿಸಿ ಲೆಕ್ಕಹಾಕಲಾಗುತ್ತದೆ.\nಸಿಸ್ಟಂ ಆ್ಯಪ್‌ಗಳು ನಿಮ್ಮ Pixel ಗೆ ಅತ್ಯಗತ್ಯ ಸಾಫ್ಟ್‌ವೇರ್ ಆಗಿದ್ದು, ಅವುಗಳನ್ನು ಆಫ್ ಮಾಡಲು ಸಾಧ್ಯವಿಲ್ಲ. ಸರಳಗೊಳಿಸಲು, ಸಾರಾಂಶಗಳು ನೀವು ಸಕ್ರಿಯವಾಗಿ ಬಳಸುವ ಆ್ಯಪ್‌ಗಳನ್ನು ಮಾತ್ರ ಒಳಗೊಂಡಿರುತ್ತವೆ.</string>
+    <string name="battery_usage_screen_advance_footer">ಫೋನ್ ಚಾರ್ಜ್ ಆಗುತ್ತಿರುವಾಗ ಬ್ಯಾಟರಿ ಬಳಕೆ ಮತ್ತು ವೀಕ್ಷಣಾ ಅವಧಿಯನ್ನು ಮಾಪನ ಮಾಡಲಾಗುವುದಿಲ್ಲ.\nಸಾಮಾನ್ಯ ಬ್ಯಾಟರಿ ಬಾಳಿಕೆಯನ್ನು ನಿಮ್ಮ ಕಳೆದ 14 ದಿನಗಳ ಚಟುವಟಿಕೆಯನ್ನು ಆಧರಿಸಿ ಲೆಕ್ಕಹಾಕಲಾಗುತ್ತದೆ.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">ಅಡಾಪ್ಟಿವ್‌ ಬ್ಯಾಟರಿಯನ್ನು ಆನ್ ಮಾಡಿ</string>

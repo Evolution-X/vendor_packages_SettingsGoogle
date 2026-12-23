@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">已关闭/简化屏幕布局，方便阅读文字</string>
     <string name="simple_mode_on_summary">开启 / 简化屏幕布局，让文字更易于阅读</string>
     <string name="simple_mode_summary">提高文字易读性，简化屏幕布局和导航体验</string>
-    <string name="simple_mode_suw_description">想要界面简洁易上手？让 Pixel 自动下载必需应用和微件、优化界面布局、调整字体等</string>
+    <string name="simple_mode_suw_description">想要界面简洁易上手？让 %1$s 自动下载必需应用和微件、优化界面布局、调整字体等</string>
     <string name="simple_mode_suw_done_button">完成</string>
     <string name="simple_mode_switch_title">启用精简视图</string>
     <string name="simple_mode_title">精简视图</string>

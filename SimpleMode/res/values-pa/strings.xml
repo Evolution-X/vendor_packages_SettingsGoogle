@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">ਬੰਦ ਕਰੋ / ਸਕ੍ਰੀਨ ਦੇ ਖਾਕੇ ਨੂੰ ਸਰਲ ਬਣਾਓ ਅਤੇ ਲਿਖਤ ਨੂੰ ਪੜ੍ਹਨਾ ਆਸਾਨ ਬਣਾਓ</string>
     <string name="simple_mode_on_summary">ਚਾਲੂ ਕਰੋ / ਸਕ੍ਰੀਨ ਦੇ ਖਾਕੇ ਨੂੰ ਸਰਲ ਬਣਾਓ ਅਤੇ ਲਿਖਤ ਨੂੰ ਪੜ੍ਹਨਾ ਆਸਾਨ ਬਣਾਓ</string>
     <string name="simple_mode_summary">ਲਿਖਤ ਸਪਸ਼ਟਤਾ ਨੂੰ ਬਿਹਤਰ ਬਣਾਓ ਅਤੇ ਸਕ੍ਰੀਨ ਖਾਕੇ ਅਤੇ ਨੈਵੀਗੇਸ਼ਨ ਨੂੰ ਸਰਲ ਬਣਾਓ</string>
-    <string name="simple_mode_suw_description">ਬਿਹਤਰ ਡਿਜ਼ਾਈਨ ਅਤੇ ਸਰਲ ਆਨਬੋਰਡਿੰਗ ਲਈ, Pixel ਸਵੈਚਲਿਤ ਤੌਰ \'ਤੇ ਜ਼ਰੂਰੀ ਐਪਾਂ ਅਤੇ ਵਿਜੇਟਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰ ਸਕਦਾ ਹੈ, ਸਕ੍ਰੀਨ ਖਾਕੇ ਨੂੰ ਸੁਯੋਗ ਬਣਾ ਸਕਦਾ ਹੈ, ਫ਼ੌਂਟ ਨੂੰ ਵਿਵਸਥਿਤ ਕਰ ਸਕਦਾ ਹੈ ਅਤੇ ਹੋਰ ਬਹੁਤ ਕੁਝ ਕਰ ਸਕਦਾ ਹੈ</string>
+    <string name="simple_mode_suw_description">ਬਿਹਤਰ ਡਿਜ਼ਾਈਨ ਅਤੇ ਸਰਲ ਆਨਬੋਰਡਿੰਗ ਲਈ, %1$s ਸਵੈਚਲਿਤ ਤੌਰ \'ਤੇ ਜ਼ਰੂਰੀ ਐਪਾਂ ਅਤੇ ਵਿਜੇਟਾਂ ਨੂੰ ਡਾਊਨਲੋਡ ਕਰ ਸਕਦਾ ਹੈ, ਸਕ੍ਰੀਨ ਖਾਕੇ ਨੂੰ ਸੁਯੋਗ ਬਣਾ ਸਕਦਾ ਹੈ, ਫ਼ੌਂਟ ਨੂੰ ਵਿਵਸਥਿਤ ਕਰ ਸਕਦਾ ਹੈ ਅਤੇ ਹੋਰ ਬਹੁਤ ਕੁਝ ਕਰ ਸਕਦਾ ਹੈ</string>
     <string name="simple_mode_suw_done_button">ਹੋ ਗਿਆ</string>
     <string name="simple_mode_switch_title">ਸਿੰਪਲ ਵਿਊ ਵਰਤੋ</string>
     <string name="simple_mode_title">ਸਿੰਪਲ ਵਿਊ</string>

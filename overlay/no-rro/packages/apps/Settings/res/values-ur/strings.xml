@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">‏جیسے، شمائلہ کا Pixel۔</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">فیس سیٹ اپ کرنے کے لیے تھپتھپائیں</string>
 
@@ -151,7 +148,7 @@
     <string name="battery_advance_info_menu">بیٹری کے استعمال کے خلاصے</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">‏فون چارج ہونے کے دوران بیٹری کے استعمال اور اسکرین کے وقت کی پیمائش نہیں کی جاتی ہے۔\nحسب معمول بیٹری لائف کا حساب آپ کی پچھلی 14 دنوں کی سرگرمی کی بنیاد پر کیا جاتا ہے۔\nسسٹم ایپس آپ کے Pixel کے لیے ضروری سافٹ ویئر ہیں اور انہیں آف نہیں کیا جا سکتا۔ آسان بنانے کے لیے، خلاصوں میں صرف وہ ایپس شامل ہیں جنہیں آپ فعال طور پر استعمال کرتے ہیں۔</string>
+    <string name="battery_usage_screen_advance_footer">‏فون چارج ہونے کے دوران بیٹری کے استعمال اور اسکرین کے وقت کی پیمائش نہیں کی جاتی ہے۔\nحسب معمول بیٹری لائف کا حساب آپ کی پچھلی 14 دنوں کی سرگرمی کی بنیاد پر کیا جاتا ہے۔</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">تغیر پذیر بیٹری آن کریں</string>

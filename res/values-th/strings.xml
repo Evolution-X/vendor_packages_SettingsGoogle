@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">ให้ข้อมูลแบบเจาะลึก</string>
     <string name="battery_advance_info_positive_feedback_type_3">เข้าใจง่าย</string>
     <string name="battery_advance_info_positive_feedback_type_4">การดำเนินการที่มีประโยชน์</string>
-    <string name="battery_advance_info_settings_footer">ระบบจะคำนวณระยะเวลาการใช้งานแบตเตอรี่ตามปกติโดยอิงตามกิจกรรมในช่วง 14 วันที่ผ่านมา\nแอปของระบบเป็นซอฟต์แวร์สำคัญสำหรับ Pixel และปิดไม่ได้ เพื่อให้เข้าใจง่าย สรุปจึงรวมเฉพาะแอปที่คุณใช้งานอยู่</string>
+    <string name="battery_advance_info_settings_footer">ระบบจะคำนวณระยะเวลาการใช้งานแบตเตอรี่ตามปกติโดยอิงตามกิจกรรมในช่วง 14 วันที่ผ่านมา\nแอปของระบบเป็นซอฟต์แวร์สำคัญสำหรับ %1$s และปิดไม่ได้ เพื่อให้เข้าใจง่าย สรุปจึงรวมเฉพาะแอปที่คุณใช้งานอยู่</string>
     <string name="battery_advance_info_since_last_full_charge">สรุปตั้งแต่ชาร์จจนเต็มครั้งล่าสุด</string>
     <string name="battery_advance_info_update_action">อัปเดตใน Google Play Store</string>
     <string name="battery_advance_info_version_error">อัปเดตแอป %1$s เพื่อดูข้อมูลสรุป</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">หันศีรษะไปทางลูกศร</string>
     <string name="face_enrolling_turned_too_far">หันศีรษะกลับมาเล็กน้อย</string>
     <string name="fast_pair_device_not_found_dialog_title">เชื่อมต่อไม่สำเร็จ</string>
-    <string name="fast_pair_device_not_found_other_device_description">ย้ายอุปกรณ์นี้ให้ใกล้กับโทรศัพท์ Pixel มากขึ้นแล้วลองอีกครั้ง</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">เปิดแล้วขยับกล่องหูฟังไปอยู่ใกล้กับโทรศัพท์ Pixel มากขึ้น จากนั้นลองอีกครั้ง</string>
+    <string name="fast_pair_device_not_found_other_device_description">ย้ายอุปกรณ์นี้ให้ใกล้กับโทรศัพท์ %1$s มากขึ้นแล้วลองอีกครั้ง</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">เปิดแล้วขยับกล่องหูฟังไปอยู่ใกล้กับโทรศัพท์ %1$s มากขึ้น จากนั้นลองอีกครั้ง</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">ตั้งค่าลายนิ้วมือ</string>
     <string name="firmware_update_accessory_version_number_title">เฟิร์มแวร์อุปกรณ์เสริม</string>
     <string name="firmware_update_status_category">สถานะเฟิร์มแวร์ของอุปกรณ์</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">กำลังตรวจหาอัปเดต…</string>
     <string name="software_update_banner_up_to_date">อุปกรณ์ของคุณเป็นเวอร์ชันล่าสุดแล้ว</string>
     <string name="software_update_banner_update_available">มีการอัปเดต</string>
-    <string name="software_update_can_be_updated_header">ทำให้ Pixel มีประสิทธิภาพดียิ่งขึ้น</string>
+    <string name="software_update_can_be_updated_header">ทำให้ %1$s มีประสิทธิภาพดียิ่งขึ้น</string>
     <string name="software_update_detail_indication_1_update_available">มีการอัปเดต 1 รายการ</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">มีการอัปเดต %1$d รายการ</string>
     <string name="software_update_detail_indication_action_required">ขอให้ดำเนินการ</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">อัปเดต Pixel เป็นเวอร์ชันล่าสุดอยู่เสมอ</string>
     <string name="software_update_pending_update_summary">กำลังรอดำเนินการอัปเดต</string>
     <string name="software_update_unknown_state_summary">กลับมาตรวจสอบอีกครั้งในภายหลัง</string>
-    <string name="software_update_up_to_date_header">Pixel ของคุณเป็นเวอร์ชันล่าสุด</string>
+    <string name="software_update_up_to_date_header">%1$s ของคุณเป็นเวอร์ชันล่าสุด</string>
     <string name="software_update_up_to_date_summary">อัปเดตแล้ว</string>
     <string name="software_update_up_to_specific_date_summary">อัปเดตถึงวันที่ %1$s</string>
     <string name="software_update_update_available_summary">มีเวอร์ชันอัปเดต</string>

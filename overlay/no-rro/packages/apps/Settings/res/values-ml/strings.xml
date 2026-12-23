@@ -6,9 +6,6 @@
     <!-- Button label for remove action [CHAR LIMIT=20] -->
     <string name="remove">നീക്കം ചെയ്യുക</string>
 
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">ഉദാ, ജോയുടെ Pixel.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">മുഖം സജ്ജീകരിക്കാൻ ടാപ്പ് ചെയ്യുക</string>
 
@@ -163,7 +160,7 @@
     <string name="battery_advance_info_menu">ബാറ്ററി ഉപയോഗ സംഗ്രഹങ്ങൾ</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">ഫോൺ ചാർജ് ചെയ്യുമ്പോൾ ബാറ്ററി ഉപയോഗവും സ്‌ക്രീൻ സമയവും അളക്കില്ല.\nനിങ്ങളുടെ കഴിഞ്ഞ 14 ദിവസത്തെ ആക്റ്റിവിറ്റിയുടെ അടിസ്ഥാനത്തിലാണ് സാധാരണ ബാറ്ററി ലൈഫ് കണക്കാക്കുന്നത്.\nനിങ്ങളുടെ Pixel-ന് അത്യാവശ്യമായ സോഫ്റ്റ്‌വെയറാണ് സിസ്റ്റം ആപ്പുകൾ, അവ ഓഫാക്കാനാകില്ല. ലളിതമാക്കാൻ, നിങ്ങൾ സജീവമായി ഉപയോഗിക്കുന്ന ആപ്പുകൾ മാത്രമേ സംഗ്രഹങ്ങളിൽ ഉൾപ്പെടുത്തൂ.</string>
+    <string name="battery_usage_screen_advance_footer">ഫോൺ ചാർജ് ചെയ്യുമ്പോൾ ബാറ്ററി ഉപയോഗവും സ്‌ക്രീൻ സമയവും അളക്കില്ല.\nനിങ്ങളുടെ കഴിഞ്ഞ 14 ദിവസത്തെ ആക്റ്റിവിറ്റിയുടെ അടിസ്ഥാനത്തിലാണ് സാധാരണ ബാറ്ററി ലൈഫ് കണക്കാക്കുന്നത്.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">അഡാപ്റ്റീവ് ബാറ്ററി ഓണാക്കുക</string>

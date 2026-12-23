@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Foydali</string>
     <string name="battery_advance_info_positive_feedback_type_3">Tushunarli</string>
     <string name="battery_advance_info_positive_feedback_type_4">Foydali amallar</string>
-    <string name="battery_advance_info_settings_footer">Odatdagi batareya quvvati oxirgi 14 kunlik faoliyatingiz asosida hisoblanadi.\nTizim ilovalari Pixel uchun zarur dasturiy taʼminot boʻlib, ularni faolsizlantirish imkonsiz. Soddalashtirish uchun xulosalarga faqat faol foydalanadigan ilovalaringiz kiritiladi.</string>
+    <string name="battery_advance_info_settings_footer">Odatdagi batareya quvvati oxirgi 14 kunlik faoliyatingiz asosida hisoblanadi.\nTizim ilovalari %1$s uchun zarur dasturiy taʼminot boʻlib, ularni faolsizlantirish imkonsiz. Soddalashtirish uchun xulosalarga faqat faol foydalanadigan ilovalaringiz kiritiladi.</string>
     <string name="battery_advance_info_since_last_full_charge">Toʻliq quvvat olganidan keyingi xulosa</string>
     <string name="battery_advance_info_update_action">Google Play Market orqali yangilash</string>
     <string name="battery_advance_info_version_error">Xulosani koʻrish uchun %1$s ilovasini yangilang</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Boshingizni strelka tomon buring</string>
     <string name="face_enrolling_turned_too_far">Boshingizni ozgina buring</string>
     <string name="fast_pair_device_not_found_dialog_title">Ulanmadi</string>
-    <string name="fast_pair_device_not_found_other_device_description">Bu qurilmani Pixel telefoningizga yaqinroq tuting va qaytadan urining.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Quloqlik qutisini oching va uni Pixel telefoningizga yaqinroq tuting, keyin qaytadan urining.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Bu qurilmani %1$s telefoningizga yaqinroq tuting va qaytadan urining.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Quloqlik qutisini oching va uni %1$s telefoningizga yaqinroq tuting, keyin qaytadan urining.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Barmoq izini qo‘shish</string>
     <string name="firmware_update_accessory_version_number_title">Aksessuar mikrodasturi</string>
     <string name="firmware_update_status_category">Qurilma mikrodasturi holati</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Yangilanish borligi tekshirilmoqda…</string>
     <string name="software_update_banner_up_to_date">Qurilmangiz dasturi yangilandi</string>
     <string name="software_update_banner_update_available">Yangilanish chiqqanda</string>
-    <string name="software_update_can_be_updated_header">Pixel qurilmangizni yanada yaxshilang</string>
+    <string name="software_update_can_be_updated_header">%1$s qurilmangizni yanada yaxshilang</string>
     <string name="software_update_detail_indication_1_update_available">1 ta yangilanish chiqdi</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d ta yangilanish chiqdi</string>
     <string name="software_update_detail_indication_action_required">Harakat talab qilinadi</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Pixel qurilmangizni yangilab turing</string>
     <string name="software_update_pending_update_summary">Yangilanish kutilmoqda</string>
     <string name="software_update_unknown_state_summary">Keyinroq xabar oling</string>
-    <string name="software_update_up_to_date_header">Pixel qurilmangiz yangilandi</string>
+    <string name="software_update_up_to_date_header">%1$s qurilmangiz yangilandi</string>
     <string name="software_update_up_to_date_summary">Yangilangan</string>
     <string name="software_update_up_to_specific_date_summary">Yangilandi: %1$s</string>
     <string name="software_update_update_available_summary">Yangilanish chiqdi</string>

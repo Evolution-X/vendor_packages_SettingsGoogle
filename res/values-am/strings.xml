@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">ግንዛቤ ሰጪ</string>
     <string name="battery_advance_info_positive_feedback_type_3">ለመረዳት ቀላል</string>
     <string name="battery_advance_info_positive_feedback_type_4">ጠቃሚ እርምጃዎች</string>
-    <string name="battery_advance_info_settings_footer">የተለመደው የባትሪ ዕድሜ የሚሰላው ባለፉት 14 ቀናት እንቅስቃሴዎ ላይ በመመሥረት ነው።\nየሥርዓት መተግበሪያዎች ለPixelዎ አስፈላጊ ሶፍትዌር ናቸው እና ሊጠፉ አይችሉም። ለማቃለል ማጠቃለያዎች እርስዎ በንቃት የሚጠቀሙባቸውን መተግበሪያዎች ብቻ ያካትታሉ።</string>
+    <string name="battery_advance_info_settings_footer">የተለመደው የባትሪ ዕድሜ የሚሰላው ባለፉት 14 ቀናት እንቅስቃሴዎ ላይ በመመሥረት ነው።\nየሥርዓት መተግበሪያዎች ለ%1$sዎ አስፈላጊ ሶፍትዌር ናቸው እና ሊጠፉ አይችሉም። ለማቃለል ማጠቃለያዎች እርስዎ በንቃት የሚጠቀሙባቸውን መተግበሪያዎች ብቻ ያካትታሉ።</string>
     <string name="battery_advance_info_since_last_full_charge">ከመጨረሻው ሙሉ ኃይል ሙሌት በኋላ ያለው ማጠቃለያ</string>
     <string name="battery_advance_info_update_action">Google Play መደብር ውስጥ ያዘምኑ</string>
     <string name="battery_advance_info_version_error">ማጠቃለያን ለማየት %1$s መተግበሪያን ያዘምኑ</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">ወደ ቀስቱ አቅጣጫ የእርስዎን ጭንቅላት ያዙሩ</string>
     <string name="face_enrolling_turned_too_far">ጭንቅላት ትንሽ ብቻ ያዙሩት</string>
     <string name="fast_pair_device_not_found_dialog_title">መገናኘት አልተሳካም</string>
-    <string name="fast_pair_device_not_found_other_device_description">ይህን መሣሪያ ወደ Pixel ስልክዎ ያስጠጉ እና እንደገና ይሞክሩ።</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">የጆሮ ማዳመጫዎች መያዣውን ይክፈቱ እና ወደ Pixel ስልክዎ ያስጠጉት፣ ከዚያም እንደገና ይሞክሩ።</string>
+    <string name="fast_pair_device_not_found_other_device_description">ይህን መሣሪያ ወደ %1$s ስልክዎ ያስጠጉ እና እንደገና ይሞክሩ።</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">የጆሮ ማዳመጫዎች መያዣውን ይክፈቱ እና ወደ %1$s ስልክዎ ያስጠጉት፣ ከዚያም እንደገና ይሞክሩ።</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">የጣት አሻራ ያዋቅሩ</string>
     <string name="firmware_update_accessory_version_number_title">የመለዋወጫ ፊርምዌር</string>
     <string name="firmware_update_status_category">የመሣሪያ ፊርምዌር ሁኔታ</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">ዝማኔዎችን በመፈለግ ላይ…</string>
     <string name="software_update_banner_up_to_date">የእርስዎ መሣሪያ የተዘመነ ነው</string>
     <string name="software_update_banner_update_available">ዝማኔዎች አሉ</string>
-    <string name="software_update_can_be_updated_header">የእርስዎን Pixel ይበልጥ የተሻለ ያድርጉ</string>
+    <string name="software_update_can_be_updated_header">የእርስዎን %1$s ይበልጥ የተሻለ ያድርጉ</string>
     <string name="software_update_detail_indication_1_update_available">1 ዝማኔ ይገኛል</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d ዝማኔዎች ይገኛሉ</string>
     <string name="software_update_detail_indication_action_required">የሚያስፈልግ እርምጃ</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">የእርስዎን Pixel ወቅታዊ አድርገው ያቆዩ</string>
     <string name="software_update_pending_update_summary">በመጠባበቅ ላይ ያለ ዝማኔ</string>
     <string name="software_update_unknown_state_summary">ቆይተው እንደገና ይፈትሹ</string>
-    <string name="software_update_up_to_date_header">የእርስዎ Pixel ወቅታዊ ነው</string>
+    <string name="software_update_up_to_date_header">የእርስዎ %1$s ወቅታዊ ነው</string>
     <string name="software_update_up_to_date_summary">ወቅታዊ</string>
     <string name="software_update_up_to_specific_date_summary">ወደ %1$s ተዘምኗል</string>
     <string name="software_update_update_available_summary">ዝማኔ ይገኛል</string>

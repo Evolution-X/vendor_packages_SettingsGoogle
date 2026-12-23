@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Изкл./Опростяване на оформлението на екрана и улесняване на четенето на текста</string>
     <string name="simple_mode_on_summary">Вкл./Опростяване на оформлението на екрана и улесняване на четенето на текста</string>
     <string name="simple_mode_summary">Подобрете четливостта на текста и опростете навигацията и оформлението на екрана</string>
-    <string name="simple_mode_suw_description">За по-изчистен дизайн и лесно използване на устройството Pixel може автоматично да изтегли основните приложения и приспособления, да оптимизира оформлението на екрана, да коригира шрифта и др.</string>
+    <string name="simple_mode_suw_description">За по-изчистен дизайн и лесно използване на устройството %1$s може автоматично да изтегли основните приложения и приспособления, да оптимизира оформлението на екрана, да коригира шрифта и др.</string>
     <string name="simple_mode_suw_done_button">Готово</string>
     <string name="simple_mode_switch_title">Използване на опростения изглед</string>
     <string name="simple_mode_title">Опростен изглед</string>

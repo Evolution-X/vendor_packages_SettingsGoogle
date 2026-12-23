@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Por exemplo, Pixel de Brais.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Toca aquí para configurar o desbloqueo facial</string>
 
@@ -151,7 +148,7 @@
     <string name="battery_advance_info_menu">Resumos do uso da batería</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">O uso da batería e o tempo diante da pantalla non se miden mentres o teléfono está cargando.\nA duración habitual da batería calcúlase en función da túa actividade dos últimos 14 días.\nAs aplicacións do sistema son software esencial para o teu Pixel e non se poden desactivar. Para facelo máis sinxelo, os resumos só inclúen as aplicacións que usas de forma activa.</string>
+    <string name="battery_usage_screen_advance_footer">O uso da batería e o tempo diante da pantalla non se miden mentres o teléfono está cargando.\nA duración habitual da batería calcúlase en función da túa actividade dos últimos 14 días.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Activa a batería intelixente</string>

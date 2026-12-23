@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Naka-off / Pasimplehin ang layout ng screen at gawing mas madaling basahin ang text</string>
     <string name="simple_mode_on_summary">Naka-on / Pasimplehin ang layout ng screen at gawing mas madaling basahin ang text</string>
     <string name="simple_mode_summary">Padaliing mabasa ang text, at pasimplehin ang layout ng screen at navigation</string>
-    <string name="simple_mode_suw_description">Para sa mas maayos na disenyo at simpleng onboarding, awtomatikong magagawa ng Pixel na i-download ang mga mahalagang app at widget, i-optimize ang layout ng screen, i-adjust ang font, at higit pa</string>
+    <string name="simple_mode_suw_description">Para sa mas maayos na disenyo at simpleng onboarding, awtomatikong magagawa ng %1$s na i-download ang mga mahalagang app at widget, i-optimize ang layout ng screen, i-adjust ang font, at higit pa</string>
     <string name="simple_mode_suw_done_button">Tapos na</string>
     <string name="simple_mode_switch_title">Gamitin ang Simple View</string>
     <string name="simple_mode_title">Simple View</string>

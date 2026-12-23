@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Geeft inzicht</string>
     <string name="battery_advance_info_positive_feedback_type_3">Makkelijk te begrijpen</string>
     <string name="battery_advance_info_positive_feedback_type_4">Nuttige acties</string>
-    <string name="battery_advance_info_settings_footer">De normale batterijduur wordt berekend op basis van je activiteit in de afgelopen 14 dagen.\nSysteem-apps zijn essentiële software voor je Pixel en kunnen niet worden uitgezet. Kort gezegd: de overzichten bevatten alleen de apps die je actief gebruikt.</string>
+    <string name="battery_advance_info_settings_footer">De normale batterijduur wordt berekend op basis van je activiteit in de afgelopen 14 dagen.\nSysteem-apps zijn essentiële software voor je %1$s en kunnen niet worden uitgezet. Kort gezegd: de overzichten bevatten alleen de apps die je actief gebruikt.</string>
     <string name="battery_advance_info_since_last_full_charge">Overzicht sinds laatste volledige lading</string>
     <string name="battery_advance_info_update_action">Updaten via de Google Play Store</string>
     <string name="battery_advance_info_version_error">Update de %1$s-app om het overzicht te bekijken</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Draai je hoofd richting de pijl</string>
     <string name="face_enrolling_turned_too_far">Draai je hoofd iets minder ver</string>
     <string name="fast_pair_device_not_found_dialog_title">Kan geen verbinding maken</string>
-    <string name="fast_pair_device_not_found_other_device_description">Plaats dit apparaat dichter bij je Pixel-telefoon en probeer het opnieuw.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Open de case voor de oordopjes, plaats deze dichter bij je Pixel-telefoon en probeer het opnieuw.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Plaats dit apparaat dichter bij je %1$s-telefoon en probeer het opnieuw.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Open de case voor de oordopjes, plaats deze dichter bij je %1$s-telefoon en probeer het opnieuw.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Vingerafdruk instellen</string>
     <string name="firmware_update_accessory_version_number_title">Firmware van accessoire</string>
     <string name="firmware_update_status_category">Firmwarestatus van apparaat</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Checken op updates…</string>
     <string name="software_update_banner_up_to_date">Je apparaat is up-to-date</string>
     <string name="software_update_banner_update_available">Updates beschikbaar</string>
-    <string name="software_update_can_be_updated_header">Maak je Pixel nog beter</string>
+    <string name="software_update_can_be_updated_header">Maak je %1$s nog beter</string>
     <string name="software_update_detail_indication_1_update_available">1 update beschikbaar</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d updates beschikbaar</string>
     <string name="software_update_detail_indication_action_required">Actie vereist</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Houd je Pixel up-to-date</string>
     <string name="software_update_pending_update_summary">Update in behandeling</string>
     <string name="software_update_unknown_state_summary">Check het later opnieuw</string>
-    <string name="software_update_up_to_date_header">Je Pixel is up-to-date</string>
+    <string name="software_update_up_to_date_header">Je %1$s is up-to-date</string>
     <string name="software_update_up_to_date_summary">Up-to-date</string>
     <string name="software_update_up_to_specific_date_summary">Geüpdatet op %1$s</string>
     <string name="software_update_update_available_summary">Update beschikbaar</string>

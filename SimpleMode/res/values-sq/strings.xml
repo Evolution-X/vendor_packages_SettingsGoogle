@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Joaktiv / Thjeshto strukturën e ekranit dhe bëje tekstin më të lehtë për ta lexuar</string>
     <string name="simple_mode_on_summary">Aktiv / Thjeshto strukturën e ekranit dhe bëje tekstin më të lehtë për ta lexuar</string>
     <string name="simple_mode_summary">Përmirëso lexueshmërinë e tekstit dhe thjeshto navigimin dhe strukturën e ekranit</string>
-    <string name="simple_mode_suw_description">Për një dizajn më të pastër dhe integrim më të thjeshtë, Pixel mund të shkarkojë automatikisht aplikacionet dhe miniaplikacionet thelbësore, të optimizojë strukturën e ekranit, të rregullojë fontin etj.</string>
+    <string name="simple_mode_suw_description">Për një dizajn më të pastër dhe integrim më të thjeshtë, %1$s mund të shkarkojë automatikisht aplikacionet dhe miniaplikacionet thelbësore, të optimizojë strukturën e ekranit, të rregullojë fontin etj.</string>
     <string name="simple_mode_suw_done_button">U krye</string>
     <string name="simple_mode_switch_title">Përdor \"Pamjen e thjeshtë\"</string>
     <string name="simple_mode_title">Pamja e thjeshtë</string>

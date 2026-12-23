@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">ጠፍቷል / የማያ ገፅ አቀማመጥን አቅልል እና ጽሑፍን ለማንበብ ቀላል አድርግ</string>
     <string name="simple_mode_on_summary">በርቷል / የማያ ገፅ አቀማመጥን አቅልል እና ጽሑፍን ለማንበብ ቀላል አድርግ</string>
     <string name="simple_mode_summary">የጽሁፍ ተነባቢነትን ያሻሽሉ እና የማያ ገፅ አቀማመጥን እና አሰሳን ያቅልሉ</string>
-    <string name="simple_mode_suw_description">የበለጠ ንጹህ ለሆነ ንድፍ እና ቀላል ማሳፈር፣ Pixel በራስ ሰር መሠረታዊ መተግበሪያዎች እና ምግብሮችን ማውረድ፣ የማያ ገፅ አቀማመጥ ማትባት፣ ቅርጸ-ቁምፊ ማስተካከል እና ሌሎችንም ማድረግ ይችላል</string>
+    <string name="simple_mode_suw_description">የበለጠ ንጹህ ለሆነ ንድፍ እና ቀላል ማሳፈር፣ %1$s በራስ ሰር መሠረታዊ መተግበሪያዎች እና ምግብሮችን ማውረድ፣ የማያ ገፅ አቀማመጥ ማትባት፣ ቅርጸ-ቁምፊ ማስተካከል እና ሌሎችንም ማድረግ ይችላል</string>
     <string name="simple_mode_suw_done_button">ተከናውኗል</string>
     <string name="simple_mode_switch_title">ቀላል ዕይታን ይጠቀሙ</string>
     <string name="simple_mode_title">ቀላል ዕይታ</string>

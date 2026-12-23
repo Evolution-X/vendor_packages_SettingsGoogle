@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Kapupulutan ng insight</string>
     <string name="battery_advance_info_positive_feedback_type_3">Madaling maunawaan</string>
     <string name="battery_advance_info_positive_feedback_type_4">Mga kapaki-pakinabang na aksyon</string>
-    <string name="battery_advance_info_settings_footer">Kinakalkula ang karaniwang tagal ng baterya batay sa iyong aktibidad sa nakalipas na 14 na araw.\nMahalagang software ang mga app ng system para sa iyong Pixel at hindi puwedeng i-off ang mga ito. Para pasimplehin, kasama lang sa mga buod ang mga app na aktibo mong ginagamit.</string>
+    <string name="battery_advance_info_settings_footer">Kinakalkula ang karaniwang tagal ng baterya batay sa iyong aktibidad sa nakalipas na 14 na araw.\nMahalagang software ang mga app ng system para sa iyong %1$s at hindi puwedeng i-off ang mga ito. Para pasimplehin, kasama lang sa mga buod ang mga app na aktibo mong ginagamit.</string>
     <string name="battery_advance_info_since_last_full_charge">Buod mula noong huling ma-full charge</string>
     <string name="battery_advance_info_update_action">I-update sa Google Play Store</string>
     <string name="battery_advance_info_version_error">I-update ang %1$s app para makita ang buod</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Pihitin ang iyong ulo patungo sa arrow</string>
     <string name="face_enrolling_turned_too_far">Bahagyang dumiretso ng tingin</string>
     <string name="fast_pair_device_not_found_dialog_title">Hindi nakakonekta</string>
-    <string name="fast_pair_device_not_found_other_device_description">Ilapit sa Pixel phone mo ang device na ito at subukan ulit.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Buksan at ilapit sa Pixel phone ang earbuds case, pagkatapos ay subukan ulit.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Ilapit sa %1$s phone mo ang device na ito at subukan ulit.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Buksan at ilapit sa %1$s phone ang earbuds case, pagkatapos ay subukan ulit.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">I-set up ang fingerprint</string>
     <string name="firmware_update_accessory_version_number_title">Firmware ng accessory</string>
     <string name="firmware_update_status_category">Status ng firmware ng device</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Tinitingnan kung may mga update…</string>
     <string name="software_update_banner_up_to_date">Up to date ang iyong device</string>
     <string name="software_update_banner_update_available">May mga available na update</string>
-    <string name="software_update_can_be_updated_header">Gawing mas mahusay pa ang iyong Pixel</string>
+    <string name="software_update_can_be_updated_header">Gawing mas mahusay pa ang iyong %1$s</string>
     <string name="software_update_detail_indication_1_update_available">May 1 update</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">May %1$d (na) update</string>
     <string name="software_update_detail_indication_action_required">Nangangailangan ng pagkilos</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Panatilihing up to date ang iyong Pixel</string>
     <string name="software_update_pending_update_summary">Nakabinbing pag-update</string>
     <string name="software_update_unknown_state_summary">Tingnan ulit sa ibang pagkakataon</string>
-    <string name="software_update_up_to_date_header">Up to date ang iyong Pixel</string>
+    <string name="software_update_up_to_date_header">Up to date ang iyong %1$s</string>
     <string name="software_update_up_to_date_summary">Up to date</string>
     <string name="software_update_up_to_specific_date_summary">Na-update sa %1$s</string>
     <string name="software_update_update_available_summary">May update</string>

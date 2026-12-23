@@ -8,7 +8,7 @@
     <string name="simple_mode_on_summary">On / Simplify screen layout and make text easier to read</string>
     <string name="simple_mode_settings_purpose" translatable="false">Allows users to simplify the device\'s home screen and interface by increasing the size of text and icons, streamlining the layout, and enabling persistent on-screen navigation buttons for easier interaction.</string>
     <string name="simple_mode_summary">Improve text legibility, and simplify screen layout and navigation</string>
-    <string name="simple_mode_suw_description">For a cleaner design and simple onboarding, Pixel can automatically download essential apps and widgets, optimize screen layout, adjust font, and more</string>
+    <string name="simple_mode_suw_description">For a cleaner design and simple onboarding, %1$s can automatically download essential apps and widgets, optimize screen layout, adjust font, and more</string>
     <string name="simple_mode_suw_done_button">Done</string>
     <string name="simple_mode_switch_title">Use Simple View</string>
     <string name="simple_mode_title">Simple View</string>

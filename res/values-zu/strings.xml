@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Ulwazi olunzulu</string>
     <string name="battery_advance_info_positive_feedback_type_3">Iqondakala kalula</string>
     <string name="battery_advance_info_positive_feedback_type_4">Izenzo eziwusizo</string>
-    <string name="battery_advance_info_settings_footer">Impilo yebhethri evamile ibalwa ngokusekelwe ezinsukwini zakho eziyi-14 zokugcina zomsebenzi.\nAma-app esistimu abalulekile kuPixel yakho futhi awakwazi ukuvalwa. Ukuze kube lula, izifinyezo zifaka kuphela ama-app owasebenzisa ngokuqhubekayo.</string>
+    <string name="battery_advance_info_settings_footer">Impilo yebhethri evamile ibalwa ngokusekelwe ezinsukwini zakho eziyi-14 zokugcina zomsebenzi.\nAma-app esistimu abalulekile ku%1$s yakho futhi awakwazi ukuvalwa. Ukuze kube lula, izifinyezo zifaka kuphela ama-app owasebenzisa ngokuqhubekayo.</string>
     <string name="battery_advance_info_since_last_full_charge">Isifinyezo kusukela ekushajweni okugcwele kokugcina</string>
     <string name="battery_advance_info_update_action">Buyekeza kuGoogle Play Store</string>
     <string name="battery_advance_info_version_error">Buyekeza i-app ye-%1$s ukuze ubone isifinyezo</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Jikisela ikhanda lakho ngakumcibisholo</string>
     <string name="face_enrolling_turned_too_far">Guqula ikhanda kancane</string>
     <string name="fast_pair_device_not_found_dialog_title">Yehlulekile ukuxhuma</string>
-    <string name="fast_pair_device_not_found_other_device_description">Sondeza le divayisi kufoni yakho yePixel bese uyazama futhi.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Vula ikhesi le-earbuds bese ulisondeza kufoni yakho yePixel, bese uyazama futhi.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Sondeza le divayisi kufoni yakho ye%1$s bese uyazama futhi.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Vula ikhesi le-earbuds bese ulisondeza kufoni yakho ye%1$s, bese uyazama futhi.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Setha izigxivizo zeminwe</string>
     <string name="firmware_update_accessory_version_number_title">I-firmware yensiza</string>
     <string name="firmware_update_status_category">Isimo se-firmware yedivayisi</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Kuhlolwa okubuyekeziwe…</string>
     <string name="software_update_banner_up_to_date">Idivayisi yakho ikahle</string>
     <string name="software_update_banner_update_available">Okubuyekeziwe okutholakalayo</string>
-    <string name="software_update_can_be_updated_header">Yenza i-Pixel yakho ibe ngcono</string>
+    <string name="software_update_can_be_updated_header">Yenza i-%1$s yakho ibe ngcono</string>
     <string name="software_update_detail_indication_1_update_available">Kunesibuyekezo esisodwa</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Kunezibuyekezo ezingu-%1$d</string>
     <string name="software_update_detail_indication_action_required">Kudingeka isenzo</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Hlala ubuyekeza iPixel yakho</string>
     <string name="software_update_pending_update_summary">Ilinde ukubuyekezwa</string>
     <string name="software_update_unknown_state_summary">Phinda uhlole futhi kamuva</string>
-    <string name="software_update_up_to_date_header">Hlala ubuyekeza iPixel yakho</string>
+    <string name="software_update_up_to_date_header">Hlala ubuyekeza i%1$s yakho</string>
     <string name="software_update_up_to_date_summary">Ingeyakamuva</string>
     <string name="software_update_up_to_specific_date_summary">Kubuyekezwe ku-%1$s</string>
     <string name="software_update_update_available_summary">Isibuyekezo siyatholakala</string>

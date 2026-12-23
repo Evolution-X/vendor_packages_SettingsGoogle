@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Desactivado / Simplifica el diseño de la pantalla y facilita la lectura del texto</string>
     <string name="simple_mode_on_summary">Activado / Simplifica el diseño de la pantalla y facilita la lectura del texto</string>
     <string name="simple_mode_summary">Mejora la legibilidad del texto y simplifica el diseño de la pantalla y la navegación</string>
-    <string name="simple_mode_suw_description">Diseño más limpio y configuración inicial más sencilla. Pixel descarga automáticamente las apps y widgets esenciales, optimiza el diseño de la pantalla, ajusta la fuente y más.</string>
+    <string name="simple_mode_suw_description">Diseño más limpio y configuración inicial más sencilla. %1$s descarga automáticamente las apps y widgets esenciales, optimiza el diseño de la pantalla, ajusta la fuente y más.</string>
     <string name="simple_mode_suw_done_button">Hecho</string>
     <string name="simple_mode_switch_title">Usar Vista simple</string>
     <string name="simple_mode_title">Vista simple</string>

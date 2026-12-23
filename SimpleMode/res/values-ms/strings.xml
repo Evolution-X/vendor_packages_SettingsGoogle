@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Mati / Ringkaskan reka letak skrin dan jadikan teks lebih mudah dibaca</string>
     <string name="simple_mode_on_summary">Dihidupkan / Meringkaskan reka letak skrin dan menjadikan teks lebih mudah dibaca</string>
     <string name="simple_mode_summary">Tingkatkan kemudahbacaan teks dan ringkaskan reka letak serta navigasi skrin</string>
-    <string name="simple_mode_suw_description">Untuk mendapatkan reka bentuk yang lebih kemas dan permulaan yang lebih ringkas, Pixel boleh memuat turun apl dan widget asas, mengoptimumkan reka letak skrin, melaraskan fon dan pelbagai lagi secara automatik</string>
+    <string name="simple_mode_suw_description">Untuk mendapatkan reka bentuk yang lebih kemas dan permulaan yang lebih ringkas, %1$s boleh memuat turun apl dan widget asas, mengoptimumkan reka letak skrin, melaraskan fon dan pelbagai lagi secara automatik</string>
     <string name="simple_mode_suw_done_button">Selesai</string>
     <string name="simple_mode_switch_title">Gunakan Paparan Ringkas</string>
     <string name="simple_mode_title">Paparan Ringkas</string>

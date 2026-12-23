@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Esempio: telefono di Anna</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Tocca per configurare il volto</string>
 
@@ -154,7 +151,7 @@
     <string name="battery_advance_info_menu">Riepiloghi dell\'utilizzo della batteria</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">L\'utilizzo della batteria e il tempo di utilizzo non vengono misurati quando lo smartphone è in carica.\nLa durata della batteria \"normale\" viene calcolata in base agli ultimi 14 giorni di attività.\nLe app di sistema sono software essenziale per il tuo Pixel e non possono essere disattivate. Per semplicità, i riepiloghi includono solo le app che utilizzi attivamente.</string>
+    <string name="battery_usage_screen_advance_footer">L\'utilizzo della batteria e il tempo di utilizzo non vengono misurati quando lo smartphone è in carica.\nLa durata della batteria \"normale\" viene calcolata in base agli ultimi 14 giorni di attività.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Attiva Batteria Adattiva</string>

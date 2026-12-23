@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Esim. Rikun Pixel</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Ota kasvot käyttöön napauttamalla</string>
 
@@ -154,7 +151,7 @@
     <string name="battery_advance_info_menu">Yhteenvedot akun käytöstä</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Akun käyttöä ja laitteen käyttöaikaa ei mitata puhelimen latautuessa.\nTavallinen akunkesto lasketaan 14 viime päivän toiminnan perusteella.\nJärjestelmäsovellukset ovat välttämättömiä ohjelmistoja Pixelille, eikä niitä voi laittaa pois päältä. Yhteenvedot sisältävät vain aktiivisesti käyttämäsi sovellukset.</string>
+    <string name="battery_usage_screen_advance_footer">Akun käyttöä ja laitteen käyttöaikaa ei mitata puhelimen latautuessa.\nTavallinen akunkesto lasketaan 14 viime päivän toiminnan perusteella.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Ota käyttöön mukautuva virta</string>

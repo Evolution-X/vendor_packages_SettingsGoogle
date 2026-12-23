@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Жишээ нь Joe-н Pixel.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Царай тохируулахын тулд товшино уу</string>
 
@@ -151,7 +148,7 @@
     <string name="battery_advance_info_menu">Батарей ашиглалтын хураангуй</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Утсыг цэнэглэж байхад батарей ашиглалт, дэлгэцийн цагийг хэмждэггүй.\nБатарейн ердийн ажиллах хугацааг таны сүүлийн 14 хоногийн хэрэглээнд тулгуурлан тооцоолдог.\nСистемийн аппууд таны Pixel-д зайлшгүй шаардлагатай программ хангамж бөгөөд тэдгээрийг унтраах боломжгүй. Хялбаршуулахын тулд хураангуйд зөвхөн таны идэвхтэй ашигладаг аппуудыг оруулдаг.</string>
+    <string name="battery_usage_screen_advance_footer">Утсыг цэнэглэж байхад батарей ашиглалт, дэлгэцийн цагийг хэмждэггүй.\nБатарейн ердийн ажиллах хугацааг таны сүүлийн 14 хоногийн хэрэглээнд тулгуурлан тооцоолдог.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Дасан зохицох батарейг асаах</string>

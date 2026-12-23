@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Vypnuto / Jednodušší rozvržení obrazovky a snadnější čtení textu</string>
     <string name="simple_mode_on_summary">Zapnuto / Jednodušší rozvržení obrazovky a snadnější čtení textu</string>
     <string name="simple_mode_summary">Lepší čitelnost textu, jednodušší rozvržení obrazovky a snazší navigace</string>
-    <string name="simple_mode_suw_description">Pixel může automaticky stáhnout důležité aplikace a widgety, optimalizovat rozvržení obrazovky, upravit písmo a podobně. Výsledkem je přehlednější design a jednodušší prvotní nastavení.</string>
+    <string name="simple_mode_suw_description">%1$s může automaticky stáhnout důležité aplikace a widgety, optimalizovat rozvržení obrazovky, upravit písmo a podobně. Výsledkem je přehlednější design a jednodušší prvotní nastavení.</string>
     <string name="simple_mode_suw_done_button">Hotovo</string>
     <string name="simple_mode_switch_title">Používat jednoduchý režim</string>
     <string name="simple_mode_title">Jednoduchý režim</string>

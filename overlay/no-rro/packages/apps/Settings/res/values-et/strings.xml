@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Nt Karli Pixel.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Puudutage näo seadistamiseks</string>
 
@@ -151,7 +148,7 @@
     <string name="battery_advance_info_menu">Akukasutuse kokkuvõtted</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Telefoni laadimise ajal akukasutust ja ekraaniaega ei mõõdeta.\nTavapärane aku tööiga arvutatakse teie viimase 14 päeva tegevuse põhjal.\nSüsteemirakendused on teie Pixeli jaoks hädavajalik tarkvara ja neid ei saa välja lülitada. Lihtsustamiseks hõlmavad kokkuvõtted ainult rakendusi, mida aktiivselt kasutate.</string>
+    <string name="battery_usage_screen_advance_footer">Telefoni laadimise ajal akukasutust ja ekraaniaega ei mõõdeta.\nTavapärane aku tööiga arvutatakse teie viimase 14 päeva tegevuse põhjal.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Kohanduva akuhalduri sisselülitamine</string>

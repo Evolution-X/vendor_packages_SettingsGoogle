@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Ойлголт өгсөн</string>
     <string name="battery_advance_info_positive_feedback_type_3">Ойлгоход хялбар</string>
     <string name="battery_advance_info_positive_feedback_type_4">Хэрэгтэй үйлдлүүд</string>
-    <string name="battery_advance_info_settings_footer">Батарейн ажиллах ердийн хугацааг таны сүүлийн 14 хоногийн хэрэглээнд тулгуурлан тооцоолдог.\nСистемийн аппууд таны Pixel-д зайлшгүй шаардлагатай программ хангамж бөгөөд тэдгээрийг унтраах боломжгүй. Хялбаршуулахын тулд хураангуйд зөвхөн таны идэвхтэй ашигладаг аппуудыг оруулдаг.</string>
+    <string name="battery_advance_info_settings_footer">Батарейн ажиллах ердийн хугацааг таны сүүлийн 14 хоногийн хэрэглээнд тулгуурлан тооцоолдог.\nСистемийн аппууд таны %1$s-д зайлшгүй шаардлагатай программ хангамж бөгөөд тэдгээрийг унтраах боломжгүй. Хялбаршуулахын тулд хураангуйд зөвхөн таны идэвхтэй ашигладаг аппуудыг оруулдаг.</string>
     <string name="battery_advance_info_since_last_full_charge">Сүүлд бүрэн цэнэглэснээс хойших хураангуй</string>
     <string name="battery_advance_info_update_action">Google Play Store-д шинэчлэх</string>
     <string name="battery_advance_info_version_error">Хураангуйг харахын тулд %1$s аппыг шинэчилнэ үү</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Толгойгоо сумны зүг эргүүлнэ үү</string>
     <string name="face_enrolling_turned_too_far">Толгойгоо бага зэрэг эргүүлнэ үү</string>
     <string name="fast_pair_device_not_found_dialog_title">Холбогдож чадсангүй</string>
-    <string name="fast_pair_device_not_found_other_device_description">Уг төхөөрөмжийг Pixel-н утсандаа ойртуулаад, дахин оролдоно уу.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Чихэвчийн гэрийг нээж, Pixel-н утсандаа ойртуулаад, дараа нь дахин оролдоно уу.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Уг төхөөрөмжийг %1$s-н утсандаа ойртуулаад, дахин оролдоно уу.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Чихэвчийн гэрийг нээж, %1$s-н утсандаа ойртуулаад, дараа нь дахин оролдоно уу.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Хурууны хээ тохируулах</string>
     <string name="firmware_update_accessory_version_number_title">Дагалдах хэрэгслийн жижиг программ</string>
     <string name="firmware_update_status_category">Төхөөрөмжийн жижиг программын төлөв</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Шинэчлэлт байгаа эсэхийг шалгаж байна…</string>
     <string name="software_update_banner_up_to_date">Таны төхөөрөмж хамгийн шинэ байна</string>
     <string name="software_update_banner_update_available">Шинэчлэлт хийх боломжтой байна</string>
-    <string name="software_update_can_be_updated_header">Pixel-ээ илүү сайжруулаарай</string>
+    <string name="software_update_can_be_updated_header">%1$s-ээ илүү сайжруулаарай</string>
     <string name="software_update_detail_indication_1_update_available">1 шинэчлэлт боломжтой</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d шинэчлэлт боломжтой</string>
     <string name="software_update_detail_indication_action_required">Арга хэмжээ авах шаардлагатай</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Pixel-ээ хамгийн шинэ байлгаарай</string>
     <string name="software_update_pending_update_summary">Шинэчлэлт хүлээгдэж байна</string>
     <string name="software_update_unknown_state_summary">Дараа дахин шалгана уу</string>
-    <string name="software_update_up_to_date_header">Таны Pixel хамгийн шинэ байна</string>
+    <string name="software_update_up_to_date_header">Таны %1$s хамгийн шинэ байна</string>
     <string name="software_update_up_to_date_summary">Хамгийн шинэ</string>
     <string name="software_update_up_to_specific_date_summary">%1$s болгож шинэчилсэн</string>
     <string name="software_update_update_available_summary">Шинэчлэлт боломжтой</string>

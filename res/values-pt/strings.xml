@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Úteis</string>
     <string name="battery_advance_info_positive_feedback_type_3">Fáceis de entender</string>
     <string name="battery_advance_info_positive_feedback_type_4">Ações úteis</string>
-    <string name="battery_advance_info_settings_footer">A duração normal da bateria é calculada com base nos últimos 14 dias de atividade.\nOs apps do sistema são essenciais para o Pixel e não podem ser desativados. Para simplificar, os resumos incluem apenas os apps que você usa com frequência.</string>
+    <string name="battery_advance_info_settings_footer">A duração normal da bateria é calculada com base nos últimos 14 dias de atividade.\nOs apps do sistema são essenciais para o %1$s e não podem ser desativados. Para simplificar, os resumos incluem apenas os apps que você usa com frequência.</string>
     <string name="battery_advance_info_since_last_full_charge">Resumo desde a última carga completa</string>
     <string name="battery_advance_info_update_action">Atualizar na Google Play Store</string>
     <string name="battery_advance_info_version_error">Atualize o app %1$s para ver o resumo</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Incline a cabeça na direção da seta</string>
     <string name="face_enrolling_turned_too_far">Vire a cabeça um pouco menos</string>
     <string name="fast_pair_device_not_found_dialog_title">Falha na conexão</string>
-    <string name="fast_pair_device_not_found_other_device_description">Aproxime o dispositivo do celular Pixel e tente de novo.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Abra o estojo para fones de ouvido e o aproxime do celular Pixel, depois tente de novo.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Aproxime o dispositivo do celular %1$s e tente de novo.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Abra o estojo para fones de ouvido e o aproxime do celular %1$s, depois tente de novo.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Configurar impressão digital</string>
     <string name="firmware_update_accessory_version_number_title">Firmware do acessório</string>
     <string name="firmware_update_status_category">Status do firmware do dispositivo</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Verificando se há atualizações…</string>
     <string name="software_update_banner_up_to_date">O dispositivo está atualizado</string>
     <string name="software_update_banner_update_available">Atualizações disponíveis</string>
-    <string name="software_update_can_be_updated_header">Deixe seu Pixel ainda melhor</string>
+    <string name="software_update_can_be_updated_header">Deixe seu %1$s ainda melhor</string>
     <string name="software_update_detail_indication_1_update_available">1 atualização disponível</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d atualizações disponíveis</string>
     <string name="software_update_detail_indication_action_required">Ação necessária</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Mantenha seu Pixel atualizado</string>
     <string name="software_update_pending_update_summary">Atualização pendente</string>
     <string name="software_update_unknown_state_summary">Volte mais tarde</string>
-    <string name="software_update_up_to_date_header">Seu Pixel está atualizado</string>
+    <string name="software_update_up_to_date_header">Seu %1$s está atualizado</string>
     <string name="software_update_up_to_date_summary">Atualizado</string>
     <string name="software_update_up_to_specific_date_summary">Atualizado em %1$s</string>
     <string name="software_update_update_available_summary">Atualização disponível</string>

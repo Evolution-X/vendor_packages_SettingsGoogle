@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">উদাহরণ, সুমনের Pixel</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">ফেস সেট-আপ করতে ট্যাপ করুন</string>
 
@@ -154,7 +151,7 @@
     <string name="battery_advance_info_menu">ব্যাটারি ব্যবহারের সারসংক্ষেপ</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">ফোন চার্জ হওয়ার সময় ব্যাটারির ব্যবহার ও স্ক্রিন টাইম পরিমাপ করা হয় না।\nআপনার গত ১৪ দিনের অ্যাক্টিভিটির উপর ভিত্তি করে সাধারণত ব্যাটারির আয়ু কতক্ষণ হতে পারে তা হিসেব করা হয়।\nসিস্টেম অ্যাপ আপনার Pixel-এর জন্য প্রয়োজনীয় সফ্টওয়্যার এবং তা বন্ধ করা যায় না। সহজ করে বললে, সারসংক্ষেপে শুধুমাত্র আপনার অ্যাক্টিভভাবে ব্যবহার করা অ্যাপ অন্তর্ভুক্ত থাকে।</string>
+    <string name="battery_usage_screen_advance_footer">ফোন চার্জ হওয়ার সময় ব্যাটারির ব্যবহার ও স্ক্রিন টাইম পরিমাপ করা হয় না।\nআপনার গত ১৪ দিনের অ্যাক্টিভিটির উপর ভিত্তি করে সাধারণত ব্যাটারির আয়ু কতক্ষণ হতে পারে তা হিসেব করা হয়।</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">অ্যাডাপটিভ ব্যাটারি চালু করুন</string>

@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Ina maarifa</string>
     <string name="battery_advance_info_positive_feedback_type_3">Ni rahisi kuelewa</string>
     <string name="battery_advance_info_positive_feedback_type_4">Vitendo muhimu</string>
-    <string name="battery_advance_info_settings_footer">Muda wa kawaida wa matumizi ya betri hukokotolewa kulingana na shughuli zako za siku 14 zilizopita.\nProgramu za mfumo ni muhimu kwenye Pixel yako na haziwezi kuzimwa. Kwa kifupi, mihtasari hujumuisha tu programu unazotumia mara kwa mara.</string>
+    <string name="battery_advance_info_settings_footer">Muda wa kawaida wa matumizi ya betri hukokotolewa kulingana na shughuli zako za siku 14 zilizopita.\nProgramu za mfumo ni muhimu kwenye %1$s yako na haziwezi kuzimwa. Kwa kifupi, mihtasari hujumuisha tu programu unazotumia mara kwa mara.</string>
     <string name="battery_advance_info_since_last_full_charge">Muhtasari tangu ilipojaa chaji mara ya mwisho</string>
     <string name="battery_advance_info_update_action">Sasisha katika Duka la Google Play</string>
     <string name="battery_advance_info_version_error">Sasisha programu ya %1$s ili uone muhtasari</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Geuza kichwa chako kuelekea kwenye mshale</string>
     <string name="face_enrolling_turned_too_far">Geuza kichwa kidogo tu</string>
     <string name="fast_pair_device_not_found_dialog_title">Imeshindwa kuunganisha</string>
-    <string name="fast_pair_device_not_found_other_device_description">Sogeza kifaa hiki karibu na simu yako ya Pixel kisha ujaribu tena.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Fungua kipochi cha vifaa vya sauti vya masikioni na ukisogeze karibu na simu yako ya Pixel, kisha ujaribu tena.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Sogeza kifaa hiki karibu na simu yako ya %1$s kisha ujaribu tena.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Fungua kipochi cha vifaa vya sauti vya masikioni na ukisogeze karibu na simu yako ya %1$s, kisha ujaribu tena.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Weka alama ya kidole</string>
     <string name="firmware_update_accessory_version_number_title">Programu dhibiti ya kifuasi</string>
     <string name="firmware_update_status_category">Hali ya programu dhibiti ya kifaa</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Inatafuta masasisho…</string>
     <string name="software_update_banner_up_to_date">Kifaa chako kimesasishwa</string>
     <string name="software_update_banner_update_available">Masasisho yanapatikana</string>
-    <string name="software_update_can_be_updated_header">Boresha Pixel yako hata zaidi</string>
+    <string name="software_update_can_be_updated_header">Boresha %1$s yako hata zaidi</string>
     <string name="software_update_detail_indication_1_update_available">Sasisho 1 linapatikana</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Masasisho %1$d yanapatikana</string>
     <string name="software_update_detail_indication_action_required">Chukua hatua</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Sasisha Pixel yako</string>
     <string name="software_update_pending_update_summary">Inasubiri sasisho</string>
     <string name="software_update_unknown_state_summary">Angalia tena baadaye</string>
-    <string name="software_update_up_to_date_header">Pixel yako imesasishwa</string>
+    <string name="software_update_up_to_date_header">%1$s yako imesasishwa</string>
     <string name="software_update_up_to_date_summary">Imesasishwa</string>
     <string name="software_update_up_to_specific_date_summary">Imesasishwa %1$s</string>
     <string name="software_update_update_available_summary">Sasisho linapatikana</string>

@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">ഇൻസൈറ്റ്ഫുൾ ആണ്</string>
     <string name="battery_advance_info_positive_feedback_type_3">മനസ്സിലാക്കാൻ എളുപ്പമുള്ളത്</string>
     <string name="battery_advance_info_positive_feedback_type_4">ഉപയോഗപ്രദമായ പ്രവർത്തനങ്ങൾ</string>
-    <string name="battery_advance_info_settings_footer">നിങ്ങളുടെ കഴിഞ്ഞ 14 ദിവസത്തെ ആക്റ്റിവിറ്റിയുടെ അടിസ്ഥാനത്തിലാണ് സാധാരണ ബാറ്ററി ലൈഫ് കണക്കാക്കുന്നത്.\nനിങ്ങളുടെ Pixel-ന് അത്യാവശ്യമായ സോഫ്റ്റ്‌വെയറാണ് സിസ്റ്റം ആപ്പുകൾ, അവ ഓഫാക്കാനാകില്ല. ലളിതമാക്കാൻ, നിങ്ങൾ സജീവമായി ഉപയോഗിക്കുന്ന ആപ്പുകൾ മാത്രമേ സംഗ്രഹങ്ങളിൽ ഉൾപ്പെടുത്തൂ.</string>
+    <string name="battery_advance_info_settings_footer">നിങ്ങളുടെ കഴിഞ്ഞ 14 ദിവസത്തെ ആക്റ്റിവിറ്റിയുടെ അടിസ്ഥാനത്തിലാണ് സാധാരണ ബാറ്ററി ലൈഫ് കണക്കാക്കുന്നത്.\nനിങ്ങളുടെ %1$s-ന് അത്യാവശ്യമായ സോഫ്റ്റ്‌വെയറാണ് സിസ്റ്റം ആപ്പുകൾ, അവ ഓഫാക്കാനാകില്ല. ലളിതമാക്കാൻ, നിങ്ങൾ സജീവമായി ഉപയോഗിക്കുന്ന ആപ്പുകൾ മാത്രമേ സംഗ്രഹങ്ങളിൽ ഉൾപ്പെടുത്തൂ.</string>
     <string name="battery_advance_info_since_last_full_charge">അവസാനം പൂർണ്ണമായി ചാർജ് ചെയ്തതിന് ശേഷമുള്ള സംഗ്രഹം</string>
     <string name="battery_advance_info_update_action">Google Play Store-ൽ അപ്ഡേറ്റ് ചെയ്യുക</string>
     <string name="battery_advance_info_version_error">സംഗ്രഹം കാണാൻ %1$s ആപ്പ് അപ്ഡേറ്റ് ചെയ്യുക</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">നിങ്ങളുടെ തല അമ്പടയാളത്തിന് നേരെ തിരിക്കുക</string>
     <string name="face_enrolling_turned_too_far">തല അൽപ്പം തിരിക്കുക</string>
     <string name="fast_pair_device_not_found_dialog_title">കണക്‌റ്റ് ചെയ്യാനായില്ല</string>
-    <string name="fast_pair_device_not_found_other_device_description">ഈ ഉപകരണം നിങ്ങളുടെ Pixel ഫോണിന്റെ അടുത്തേക്ക് നീക്കി വീണ്ടും ശ്രമിക്കുക.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">ഇയർ ബഡ് കെയ്‌സ് തുറന്ന്, അത് Pixel ഫോണിന്റെ അടുത്തേക്ക് നീക്കി വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="fast_pair_device_not_found_other_device_description">ഈ ഉപകരണം നിങ്ങളുടെ %1$s ഫോണിന്റെ അടുത്തേക്ക് നീക്കി വീണ്ടും ശ്രമിക്കുക.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">ഇയർ ബഡ് കെയ്‌സ് തുറന്ന്, അത് %1$s ഫോണിന്റെ അടുത്തേക്ക് നീക്കി വീണ്ടും ശ്രമിക്കുക.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">ഫിംഗർപ്രിന്റ് സജ്ജീകരിക്കൂ</string>
     <string name="firmware_update_accessory_version_number_title">ആക്‌സസറി ഫേംവെയർ</string>
     <string name="firmware_update_status_category">ഉപകരണ ഫേംവെയറിന്റെ നില</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">അപ്ഡേറ്റുകൾക്കായി പരിശോധിക്കുന്നു…</string>
     <string name="software_update_banner_up_to_date">നിങ്ങളുടെ ഉപകരണം അപ് ടു ഡേറ്റ് ആണ്</string>
     <string name="software_update_banner_update_available">അപ്‌ഡേറ്റുകൾ ലഭ്യമാണ്</string>
-    <string name="software_update_can_be_updated_header">നിങ്ങളുടെ Pixel കൂടുതൽ മികച്ചതാക്കൂ</string>
+    <string name="software_update_can_be_updated_header">നിങ്ങളുടെ %1$s കൂടുതൽ മികച്ചതാക്കൂ</string>
     <string name="software_update_detail_indication_1_update_available">ഒരു അപ്‌ഡേറ്റ് ലഭ്യമാണ്</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d അപ്ഡേറ്റുകൾ ലഭ്യമാണ്</string>
     <string name="software_update_detail_indication_action_required">നടപടി ആവശ്യമാണ്</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">നിങ്ങളുടെ Pixel അപ് ടു ഡേറ്റായി നിലനിർത്തുക</string>
     <string name="software_update_pending_update_summary">അപ്ഡേറ്റ് തീർപ്പാക്കിയിട്ടില്ല</string>
     <string name="software_update_unknown_state_summary">പിന്നീട് വീണ്ടും പരിശോധിക്കുക</string>
-    <string name="software_update_up_to_date_header">നിങ്ങളുടെ Pixel അപ് ടു ഡേറ്റാണ്</string>
+    <string name="software_update_up_to_date_header">നിങ്ങളുടെ %1$s അപ് ടു ഡേറ്റാണ്</string>
     <string name="software_update_up_to_date_summary">അപ് ടു ഡേറ്റ് ആണ്</string>
     <string name="software_update_up_to_specific_date_summary">%1$s-ന് അപ്‌ഡേറ്റ് ചെയ്‌തു</string>
     <string name="software_update_update_available_summary">അപ്‌ഡേറ്റ് ലഭ്യമാണ്</string>

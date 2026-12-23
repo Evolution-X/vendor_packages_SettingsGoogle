@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">அர்த்தமுள்ளதாக இருந்தது</string>
     <string name="battery_advance_info_positive_feedback_type_3">புரிந்துகொள்ள எளிதானது</string>
     <string name="battery_advance_info_positive_feedback_type_4">பயனுள்ள செயல்கள்</string>
-    <string name="battery_advance_info_settings_footer">கடந்த 14 நாட்களில் உங்கள் செயல்பாடுகளின் அடிப்படையில் வழக்கமான பேட்டரி ஆயுள் கணக்கிடப்படும்.\nசிஸ்டம் ஆப்ஸ் உங்கள் Pixel சாதனத்திற்கு அத்தியாவசியமான மென்பொருட்கள் ஆகும், அவற்றை ஆஃப் செய்ய முடியாது. எளிமையாக்க, சுருக்க விவரங்களில் நீங்கள் தொடர்ந்து பயன்படுத்தும் ஆப்ஸ் மட்டுமே சேர்க்கப்படும்.</string>
+    <string name="battery_advance_info_settings_footer">கடந்த 14 நாட்களில் உங்கள் செயல்பாடுகளின் அடிப்படையில் வழக்கமான பேட்டரி ஆயுள் கணக்கிடப்படும்.\nசிஸ்டம் ஆப்ஸ் உங்கள் %1$s சாதனத்திற்கு அத்தியாவசியமான மென்பொருட்கள் ஆகும், அவற்றை ஆஃப் செய்ய முடியாது. எளிமையாக்க, சுருக்க விவரங்களில் நீங்கள் தொடர்ந்து பயன்படுத்தும் ஆப்ஸ் மட்டுமே சேர்க்கப்படும்.</string>
     <string name="battery_advance_info_since_last_full_charge">சுருக்க விவரம்: கடைசியாக முழுமையாகச் சார்ஜானது முதல்</string>
     <string name="battery_advance_info_update_action">Google Play Storeரில் புதுப்பி</string>
     <string name="battery_advance_info_version_error">சுருக்க விவரத்தைப் பார்க்க %1$s ஆப்ஸைப் புதுப்பிக்கவும்</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">அம்புக்குறியை நோக்கி தலையைத் திருப்பவும்</string>
     <string name="face_enrolling_turned_too_far">சற்றே தலையைத் திருப்பவும்</string>
     <string name="fast_pair_device_not_found_dialog_title">இணைக்க முடியவில்லை</string>
-    <string name="fast_pair_device_not_found_other_device_description">இந்தச் சாதனத்தை Pixel ஃபோனுக்கு அருகில் நகர்த்தி மீண்டும் முயலவும்.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">இயர்பட்களுக்கான பெட்டியைத் திறந்து உங்கள் Pixel ஃபோனுக்கு அருகில் நகர்த்தி மீண்டும் முயலவும்.</string>
+    <string name="fast_pair_device_not_found_other_device_description">இந்தச் சாதனத்தை %1$s ஃபோனுக்கு அருகில் நகர்த்தி மீண்டும் முயலவும்.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">இயர்பட்களுக்கான பெட்டியைத் திறந்து உங்கள் %1$s ஃபோனுக்கு அருகில் நகர்த்தி மீண்டும் முயலவும்.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">கைரேகையை அமை</string>
     <string name="firmware_update_accessory_version_number_title">துணைக்கருவிக்கான ஃபர்ம்வேர்</string>
     <string name="firmware_update_status_category">சாதன நிலைபொருளின் நிலை</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">புதுப்பிப்புகளைத் தேடுகிறது…</string>
     <string name="software_update_banner_up_to_date">உங்கள் சாதனம் சமீபத்தியதாக உள்ளது</string>
     <string name="software_update_banner_update_available">புதுப்பிப்புகள் உள்ளன</string>
-    <string name="software_update_can_be_updated_header">உங்கள் Pixelலை மேலும் சிறப்பாக்குங்கள்</string>
+    <string name="software_update_can_be_updated_header">உங்கள் %1$sலை மேலும் சிறப்பாக்குங்கள்</string>
     <string name="software_update_detail_indication_1_update_available">1 புதுப்பிப்பு உள்ளது</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d புதுப்பிப்புகள் உள்ளன</string>
     <string name="software_update_detail_indication_action_required">நடவடிக்கை தேவை</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">உங்கள் Pixelலைப் புதுப்பித்த நிலையில் வைத்திருங்கள்</string>
     <string name="software_update_pending_update_summary">மீதமுள்ள புதுப்பிப்பு</string>
     <string name="software_update_unknown_state_summary">பின்னர் மீண்டும் பாருங்கள்</string>
-    <string name="software_update_up_to_date_header">உங்கள் Pixel புதுப்பிக்கப்பட்டுள்ளது</string>
+    <string name="software_update_up_to_date_header">உங்கள் %1$s புதுப்பிக்கப்பட்டுள்ளது</string>
     <string name="software_update_up_to_date_summary">சமீபத்தியது</string>
     <string name="software_update_up_to_specific_date_summary">%1$s அன்று புதுப்பிக்கப்பட்டது</string>
     <string name="software_update_update_available_summary">புதுப்பிப்பு கிடைக்கிறது</string>

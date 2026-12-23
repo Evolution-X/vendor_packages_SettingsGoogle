@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Aufschlussreich</string>
     <string name="battery_advance_info_positive_feedback_type_3">Einfach zu verstehen</string>
     <string name="battery_advance_info_positive_feedback_type_4">Nützliche Aktionen</string>
-    <string name="battery_advance_info_settings_footer">Die übliche Akkulaufzeit wird anhand deiner Aktivitäten der letzten 14 Tage berechnet.\nSystem-Apps sind essenzielle Software für dein Google Pixel und können nicht deaktiviert werden. Zur Vereinfachung enthalten die Zusammenfassungen nur die Apps, die du aktiv verwendest.</string>
+    <string name="battery_advance_info_settings_footer">Die übliche Akkulaufzeit wird anhand deiner Aktivitäten der letzten 14 Tage berechnet.\nSystem-Apps sind essenzielle Software für dein %1$s und können nicht deaktiviert werden. Zur Vereinfachung enthalten die Zusammenfassungen nur die Apps, die du aktiv verwendest.</string>
     <string name="battery_advance_info_since_last_full_charge">Zusammenfassung seit letztem vollständigen Aufladen</string>
     <string name="battery_advance_info_update_action">Im Google Play Store aktualisieren</string>
     <string name="battery_advance_info_version_error">%1$s App aktualisieren, um Zusammenfassung zu sehen</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Kopf in Richtung des Pfeils drehen</string>
     <string name="face_enrolling_turned_too_far">Kopf etwas weniger weit drehen</string>
     <string name="fast_pair_device_not_found_dialog_title">Verbindung fehlgeschlagen</string>
-    <string name="fast_pair_device_not_found_other_device_description">Platziere das Gerät näher an Pixel und versuch es noch mal.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Öffne das Kopfhörer-Case und platziere es näher an deinem Pixel. Versuch es dann noch einmal.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Platziere das Gerät näher an %1$s und versuch es noch mal.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Öffne das Kopfhörer-Case und platziere es näher an deinem %1$s. Versuch es dann noch einmal.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Fingerabdruck einrichten</string>
     <string name="firmware_update_accessory_version_number_title">Firmware des Zubehörs</string>
     <string name="firmware_update_status_category">Status der Gerätefirmware</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Suche nach Updates…</string>
     <string name="software_update_banner_up_to_date">Dein Gerät ist auf dem neuesten Stand</string>
     <string name="software_update_banner_update_available">Updates verfügbar</string>
-    <string name="software_update_can_be_updated_header">Neue und verbesserte Funktionen für dein Pixel</string>
+    <string name="software_update_can_be_updated_header">Neue und verbesserte Funktionen für dein %1$s</string>
     <string name="software_update_detail_indication_1_update_available">1 Update verfügbar</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d Updates verfügbar</string>
     <string name="software_update_detail_indication_action_required">Aktion erforderlich</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Halte dein Pixel auf dem neuesten Stand</string>
     <string name="software_update_pending_update_summary">Aktualisierung ausstehend</string>
     <string name="software_update_unknown_state_summary">Versuch es später noch einmal</string>
-    <string name="software_update_up_to_date_header">Dein Pixel ist auf dem neuesten Stand</string>
+    <string name="software_update_up_to_date_header">Dein %1$s ist auf dem neuesten Stand</string>
     <string name="software_update_up_to_date_summary">Auf dem neuesten Stand</string>
     <string name="software_update_up_to_specific_date_summary">Aktualisiert am %1$s</string>
     <string name="software_update_update_available_summary">Update verfügbar</string>

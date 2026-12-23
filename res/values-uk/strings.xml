@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Корисна інформація</string>
     <string name="battery_advance_info_positive_feedback_type_3">Зрозуміла інформація</string>
     <string name="battery_advance_info_positive_feedback_type_4">Корисні дії</string>
-    <string name="battery_advance_info_settings_footer">Час роботи акумулятора у звичайному режимі обчислюється на основі даних про вашу активність за останні 14 днів.\nСистемні додатки важливі для роботи пристрою Pixel, тому їх не можна вимкнути. Для спрощення у зведених даних указано лише додатки, які ви активно використовуєте.</string>
+    <string name="battery_advance_info_settings_footer">Час роботи акумулятора у звичайному режимі обчислюється на основі даних про вашу активність за останні 14 днів.\nСистемні додатки важливі для роботи пристрою %1$s, тому їх не можна вимкнути. Для спрощення у зведених даних указано лише додатки, які ви активно використовуєте.</string>
     <string name="battery_advance_info_since_last_full_charge">Підсумок після останнього повного заряджання</string>
     <string name="battery_advance_info_update_action">Оновити в Play Маркеті</string>
     <string name="battery_advance_info_version_error">Щоб переглянути підсумок, оновіть додаток %1$s</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Поверніть обличчя в напрямку стрілки</string>
     <string name="face_enrolling_turned_too_far">Трохи поверніть обличчя</string>
     <string name="fast_pair_device_not_found_dialog_title">Не вдалося підключитися</string>
-    <string name="fast_pair_device_not_found_other_device_description">Піднесіть цей пристрій ближче до телефона Pixel і повторіть спробу.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Відкрийте футляр для вакуумних навушників, піднесіть його ближче до телефона Pixel і повторіть спробу.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Піднесіть цей пристрій ближче до телефона %1$s і повторіть спробу.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Відкрийте футляр для вакуумних навушників, піднесіть його ближче до телефона %1$s і повторіть спробу.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Налаштувати</string>
     <string name="firmware_update_accessory_version_number_title">Мікропрограма аксесуара</string>
     <string name="firmware_update_status_category">Статус мікропрограми пристрою</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Пошук оновлень…</string>
     <string name="software_update_banner_up_to_date">Пристрій оновлено</string>
     <string name="software_update_banner_update_available">Доступні оновлення</string>
-    <string name="software_update_can_be_updated_header">Покращте роботу свого пристрою Pixel</string>
+    <string name="software_update_can_be_updated_header">Покращте роботу свого пристрою %1$s</string>
     <string name="software_update_detail_indication_1_update_available">Доступне 1 оновлення</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Доступно оновлень: %1$d</string>
     <string name="software_update_detail_indication_action_required">Потрібна дія</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Регулярно оновлюйте пристрій Pixel</string>
     <string name="software_update_pending_update_summary">Очікується оновлення</string>
     <string name="software_update_unknown_state_summary">Спробуйте пізніше</string>
-    <string name="software_update_up_to_date_header">Ваш пристрій Pixel оновлено</string>
+    <string name="software_update_up_to_date_header">Ваш пристрій %1$s оновлено</string>
     <string name="software_update_up_to_date_summary">Оновлено</string>
     <string name="software_update_up_to_specific_date_summary">Оновлено %1$s</string>
     <string name="software_update_update_available_summary">Доступне оновлення</string>

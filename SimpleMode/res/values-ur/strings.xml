@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">آف کریں / اسکرین لے آؤٹ کو آسان بنائیں اور ٹیکسٹ کو پڑھنے میں آسان بنائیں</string>
     <string name="simple_mode_on_summary">آن کریں / اسکرین لے آؤٹ کو آسان بنائیں اور ٹیکسٹ کو پڑھنے میں آسان بنائیں</string>
     <string name="simple_mode_summary">ٹیکسٹ کی شفافیت کو بہتر بنائیں اور اسکرین لے آؤٹ اور نیویگیشن کو آسان بنائیں</string>
-    <string name="simple_mode_suw_description">‏صاف ستھرا ڈیزائن اور آسان آن بورڈنگ کے لیے، Pixel خودکار طور پر ضروری ایپس اور ویجیٹس ڈاؤن لوڈ کر سکتا ہے، اسکرین لے آؤٹ کو بہتر بنا سکتا ہے، فونٹ کو ایڈجسٹ کر سکتا ہے اور بہت کچھ کر سکتا ہے</string>
+    <string name="simple_mode_suw_description">‏صاف ستھرا ڈیزائن اور آسان آن بورڈنگ کے لیے، %1$s خودکار طور پر ضروری ایپس اور ویجیٹس ڈاؤن لوڈ کر سکتا ہے، اسکرین لے آؤٹ کو بہتر بنا سکتا ہے، فونٹ کو ایڈجسٹ کر سکتا ہے اور بہت کچھ کر سکتا ہے</string>
     <string name="simple_mode_suw_done_button">ہو گیا</string>
     <string name="simple_mode_switch_title">آسان منظر استعمال کریں</string>
     <string name="simple_mode_title">آسان منظر</string>

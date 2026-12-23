@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">‏جهاز Pixel الخاص بهاني مثلاً</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">انقر لإعداد بصمة الوجه</string>
 
@@ -148,7 +145,7 @@
     <string name="battery_advance_info_menu">ملخّصات استخدام البطارية</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">‏لا يتم قياس نسبة استخدام البطارية ومدّة مشاهدة الشاشة أثناء شحن الهاتف.\nيتم احتساب عمر البطارية المعتاد استنادًا إلى نشاطك خلال آخر 14 يومًا.\nتُعدّ تطبيقات النظام برامج أساسية لهاتف Pixel ولا يمكن إيقافها. ولتسهيل التجربة، لا تتضمّن الملخّصات سوى التطبيقات المستخدَمة بشكل نشط.</string>
+    <string name="battery_usage_screen_advance_footer">‏لا يتم قياس نسبة استخدام البطارية ومدّة مشاهدة الشاشة أثناء شحن الهاتف.\nيتم احتساب عمر البطارية المعتاد استنادًا إلى نشاطك خلال آخر 14 يومًا.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">تفعيل ميزة \"البطارية التكيّفية\"</string>

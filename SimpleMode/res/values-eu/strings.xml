@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Desaktibatuta: sinplifikatu pantailaren diseinua, testua errazago irakurri ahal izateko</string>
     <string name="simple_mode_on_summary">Aktibatuta: sinplifikatu pantailaren diseinua, testua errazago irakurri ahal izateko</string>
     <string name="simple_mode_summary">Hobetu testuaren irakurgarritasuna eta sinplifikatu pantailaren diseinua eta nabigazioa</string>
-    <string name="simple_mode_suw_description">Diseinu garbiagoa eta hasierako prestakuntza errazagoa eskaintzeko, Pixel-ek automatikoki deskarga ditzake ezinbesteko aplikazio eta widgetak, baita pantailaren diseinua optimizatu, letra doitu, eta beste gauza asko egin ere</string>
+    <string name="simple_mode_suw_description">Diseinu garbiagoa eta hasierako prestakuntza errazagoa eskaintzeko, %1$s-ek automatikoki deskarga ditzake ezinbesteko aplikazio eta widgetak, baita pantailaren diseinua optimizatu, letra doitu, eta beste gauza asko egin ere</string>
     <string name="simple_mode_suw_done_button">Eginda</string>
     <string name="simple_mode_switch_title">Erabili Ikuspegi sinplea</string>
     <string name="simple_mode_title">Ikuspegi sinplea</string>

@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">P.sh. pajisja Pixel e Admirit</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Trokit për të konfiguruar fytyrën</string>
 
@@ -160,7 +157,7 @@
     <string name="battery_advance_info_menu">Përmbledhjet e përdorimit të baterisë</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Përdorimi i baterisë dhe koha para ekranit nuk maten ndërsa telefoni është në karikim.\nKohëzgjatja e zakonshme e baterisë llogaritet bazuar në 14 ditët e fundit të aktivitetit tënd.\nAplikacionet e sistemit janë softuerë thelbësorë për pajisjen tënde Pixel dhe nuk mund të çaktivizohen. Për ta thjeshtuar, përmbledhjet përfshijnë vetëm aplikacionet që përdor në mënyrë aktive.</string>
+    <string name="battery_usage_screen_advance_footer">Përdorimi i baterisë dhe koha para ekranit nuk maten ndërsa telefoni është në karikim.\nKohëzgjatja e zakonshme e baterisë llogaritet bazuar në 14 ditët e fundit të aktivitetit tënd.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Aktivizo \"Baterinë me përshtatje\"</string>

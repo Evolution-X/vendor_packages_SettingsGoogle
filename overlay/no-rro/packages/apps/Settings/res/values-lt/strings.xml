@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Pvz., Jurgio „Pixel“ įrenginys.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Palieskite, kad nustatytumėte veidą</string>
 
@@ -145,7 +142,7 @@
     <string name="battery_advance_info_menu">Akumuliatoriaus energijos vartojimo suvestinės</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Akumuliatoriaus energijos vartojimas ir įrenginio naudojimo laikas nėra vertinami, kai telefonas įkraunamas.\nĮprastas akumuliatoriaus veikimo laikas apskaičiuojamas pagal pastarųjų keturiolikos dienų veiklą.\nSistemos programos yra būtinos „Pixel“ įrenginiui ir jų negalima išjungti. Siekiant supaprastinti, suvestinėse pateikiamos tik aktyviai naudojamos programos.</string>
+    <string name="battery_usage_screen_advance_footer">Akumuliatoriaus energijos vartojimas ir įrenginio naudojimo laikas nėra vertinami, kai telefonas įkraunamas.\nĮprastas akumuliatoriaus veikimo laikas apskaičiuojamas pagal pastarųjų keturiolikos dienų veiklą.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Įjunkite prisitaikantį akumuliatorių</string>

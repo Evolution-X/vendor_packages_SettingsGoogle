@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Off / Semplifica il layout della schermata e facilita la lettura del testo</string>
     <string name="simple_mode_on_summary">On/Semplifica il layout della schermata e facilita la lettura del testo</string>
     <string name="simple_mode_summary">Migliora la leggibilità dei testi e semplifica la navigazione e il layout dello schermo</string>
-    <string name="simple_mode_suw_description">Per rendere il design più lineare e semplificare le operazioni preliminari, Pixel può scaricare automaticamente le app e i widget essenziali, ottimizzare il layout dello schermo, regolare i caratteri e molto altro</string>
+    <string name="simple_mode_suw_description">Per rendere il design più lineare e semplificare le operazioni preliminari, %1$s può scaricare automaticamente le app e i widget essenziali, ottimizzare il layout dello schermo, regolare i caratteri e molto altro</string>
     <string name="simple_mode_suw_done_button">Fine</string>
     <string name="simple_mode_switch_title">Usa Visualizzazione Semplice</string>
     <string name="simple_mode_title">Visualizzazione Semplice</string>

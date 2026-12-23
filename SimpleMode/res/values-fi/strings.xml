@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Pois päältä / Yksinkertaista näytön asettelua ja helpota tekstin lukemista</string>
     <string name="simple_mode_on_summary">Päällä / Yksinkertaista näytön asettelua ja helpota tekstin lukemista</string>
     <string name="simple_mode_summary">Paranna tekstin luettavuutta ja yksinkertaista näytöllä siirtymistä ja sen asettelua</string>
-    <string name="simple_mode_suw_description">Pixel voi esimerkiksi ladata tärkeät sovellukset ja widgetit, optimoida näytön asettelun ja säätää fonttia automaattisesti, jotta asettelu on selkeää ja käyttöönotto helppoa</string>
+    <string name="simple_mode_suw_description">%1$s voi esimerkiksi ladata tärkeät sovellukset ja widgetit, optimoida näytön asettelun ja säätää fonttia automaattisesti, jotta asettelu on selkeää ja käyttöönotto helppoa</string>
     <string name="simple_mode_suw_done_button">Valmis</string>
     <string name="simple_mode_switch_title">Käytä yksinkertaista näkymää</string>
     <string name="simple_mode_title">Yksinkertainen näkymä</string>

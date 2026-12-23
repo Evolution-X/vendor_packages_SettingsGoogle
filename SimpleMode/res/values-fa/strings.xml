@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">خاموش / چیدمان صفحه‌نمایش را ساده می‌کند و خواندن متن را آسان‌تر می‌کند</string>
     <string name="simple_mode_on_summary">روشن / چیدمان صفحه‌نمایش را ساده می‌کند و خواندن متن را آسان‌تر می‌کند</string>
     <string name="simple_mode_summary">می‌توانید خوانایی نوشتار را بهبود دهید و پیمایش و چیدمان صفحه را ساده کنید</string>
-    <string name="simple_mode_suw_description">‏برای داشتن طراحی ساده‌تر و آماده‌سازی آسان، Pixel می‌تواند برنامه‌ها و ابزاره‌های ضروری را به‌طور خودکار بارگیری کند، چیدمان صفحه را بهینه‌سازی کند، و قلم و موارد دیگر را تنظیم کند</string>
+    <string name="simple_mode_suw_description">‏برای داشتن طراحی ساده‌تر و آماده‌سازی آسان، %1$s می‌تواند برنامه‌ها و ابزاره‌های ضروری را به‌طور خودکار بارگیری کند، چیدمان صفحه را بهینه‌سازی کند، و قلم و موارد دیگر را تنظیم کند</string>
     <string name="simple_mode_suw_done_button">تمام</string>
     <string name="simple_mode_switch_title">استفاده از «نمای ساده»</string>
     <string name="simple_mode_title">نمای ساده</string>

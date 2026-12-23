@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Faydalı</string>
     <string name="battery_advance_info_positive_feedback_type_3">Anlamaq asandır</string>
     <string name="battery_advance_info_positive_feedback_type_4">Faydalı əməliyyatlar</string>
-    <string name="battery_advance_info_settings_footer">Adi batareya istifadəsi son 14 günlük fəaliyyətiniz əsasında hesablanır.\nSistem tətbiqləri Pixel üçün vacib proqram təminatıdır və deaktiv edilə bilməz. Sadə dillə desək, xülasələrə yalnız aktiv şəkildə istifadə etdiyiniz tətbiqlər daxildir.</string>
+    <string name="battery_advance_info_settings_footer">Adi batareya istifadəsi son 14 günlük fəaliyyətiniz əsasında hesablanır.\nSistem tətbiqləri %1$s üçün vacib proqram təminatıdır və deaktiv edilə bilməz. Sadə dillə desək, xülasələrə yalnız aktiv şəkildə istifadə etdiyiniz tətbiqlər daxildir.</string>
     <string name="battery_advance_info_since_last_full_charge">Son tam şarjdan sonra xülasə</string>
     <string name="battery_advance_info_update_action">Google Play Marketdə güncəlləyin</string>
     <string name="battery_advance_info_version_error">Xülasəyə baxmaq üçün %1$s tətbiqini güncəlləyin</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Başınızı oxa doğru çevirin</string>
     <string name="face_enrolling_turned_too_far">Başınızı biraz döndərin</string>
     <string name="fast_pair_device_not_found_dialog_title">Qoşulmadı</string>
-    <string name="fast_pair_device_not_found_other_device_description">Bu cihazı Pixel telefonuna yaxınlaşdırın və yenidən cəhd edin.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Qulaqlıq qutusunu açıb Pixel telefonuna yaxınlaşdırmaqla yenidən cəhd edin.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Bu cihazı %1$s telefonuna yaxınlaşdırın və yenidən cəhd edin.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Qulaqlıq qutusunu açıb %1$s telefonuna yaxınlaşdırmaqla yenidən cəhd edin.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Barmaq izi ayarla</string>
     <string name="firmware_update_accessory_version_number_title">Aksesuar mikroproqramı</string>
     <string name="firmware_update_status_category">Cihazın proqram statusu</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Güncəlləmə yoxlanılır…</string>
     <string name="software_update_banner_up_to_date">Cihazınız güncəldir</string>
     <string name="software_update_banner_update_available">Güncəlləmələr əlçatandır</string>
-    <string name="software_update_can_be_updated_header">Pixel-nizi daha da yaxşı edin</string>
+    <string name="software_update_can_be_updated_header">%1$s-nizi daha da yaxşı edin</string>
     <string name="software_update_detail_indication_1_update_available">1 güncəllənmə əlçatandır</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d güncəllənmə var</string>
     <string name="software_update_detail_indication_action_required">Tədbir görmək tələb edilir</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Pixel-i güncəl saxlayın</string>
     <string name="software_update_pending_update_summary">Güncəllənməyi gözləyir</string>
     <string name="software_update_unknown_state_summary">Sonra yenidən yoxlayın</string>
-    <string name="software_update_up_to_date_header">Pixel güncəldir</string>
+    <string name="software_update_up_to_date_header">%1$s güncəldir</string>
     <string name="software_update_up_to_date_summary">Güncəl</string>
     <string name="software_update_up_to_specific_date_summary">Güncəlləndi: %1$s</string>
     <string name="software_update_update_available_summary">Güncəllənmə əlçatandır</string>

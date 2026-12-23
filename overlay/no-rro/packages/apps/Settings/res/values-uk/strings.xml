@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Приклад: Pixel Олега.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Натисніть, щоб налаштувати фейс-контроль</string>
 
@@ -151,7 +148,7 @@
     <string name="battery_advance_info_menu">Зведені дані щодо використання заряду акумулятора</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Коли телефон заряджається, дані про використання заряду акумулятора й час використання пристрою не збираються.\nЧас роботи акумулятора у звичайному режимі обчислюється на основі даних про вашу активність за останні 14 днів.\nСистемні додатки важливі для роботи пристрою Pixel, тому їх не можна вимкнути. Для спрощення у зведених даних указано лише додатки, які ви активно використовуєте.</string>
+    <string name="battery_usage_screen_advance_footer">Коли телефон заряджається, дані про використання заряду акумулятора й час використання пристрою не збираються.\nЧас роботи акумулятора у звичайному режимі обчислюється на основі даних про вашу активність за останні 14 днів.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Увімкніть адаптивне енергоспоживання</string>

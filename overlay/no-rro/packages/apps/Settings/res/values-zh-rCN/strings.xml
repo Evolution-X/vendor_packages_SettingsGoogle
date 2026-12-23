@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">例如，小明的 Pixel。</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">点按即可设置人脸解锁</string>
 
@@ -151,7 +148,7 @@
     <string name="battery_advance_info_menu">电池用量摘要</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">手机充电时，系统不会衡量电池用量和屏幕使用时间。\n常规电池续航时间是根据您过去 14 天的使用情况计算得出的。\n系统应用对 Pixel 至关重要，因此无法关闭。为简化起见，摘要仅包含您主动使用的应用。</string>
+    <string name="battery_usage_screen_advance_footer">手机充电时，系统不会衡量电池用量和屏幕使用时间。\n常规电池续航时间是根据您过去 14 天的使用情况计算得出的。</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">开启自动调节电池用量功能</string>

@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">P. ex.: El Pixel de l\'Anna.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Toca per configurar la cara</string>
 
@@ -151,7 +148,7 @@
     <string name="battery_advance_info_menu">Resums de l\'ús de la bateria</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">L\'ús de la bateria i el temps de pantalla no es mesuren mentre el telèfon s\'està carregant.\nLa durada habitual de la bateria es calcula en funció de l\'activitat dels 14 darrers dies.\nLes aplicacions del sistema són programari essencial per al Pixel i no es poden desactivar. Per simplificar els resums, només s\'hi inclouen les aplicacions que utilitzes activament.</string>
+    <string name="battery_usage_screen_advance_footer">L\'ús de la bateria i el temps de pantalla no es mesuren mentre el telèfon s\'està carregant.\nLa durada habitual de la bateria es calcula en funció de l\'activitat dels 14 darrers dies.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Activa la bateria adaptativa</string>

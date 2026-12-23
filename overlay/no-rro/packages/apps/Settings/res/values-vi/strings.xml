@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Ví dụ: Pixel của Tuấn</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Nhấn để thiết lập khuôn mặt</string>
 
@@ -151,7 +148,7 @@
     <string name="battery_advance_info_menu">Tóm tắt mức sử dụng pin</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Mức sử dụng pin và thời gian sử dụng thiết bị không được đo lường trong khi sạc điện thoại.\nThời lượng pin thông thường được tính dựa trên hoạt động của bạn trong 14 ngày qua.\nCác ứng dụng hệ thống là phần mềm thiết yếu dành cho Pixel và không thể tắt. Để đơn giản hoá, bản tóm tắt chỉ bao gồm những ứng dụng bạn hay dùng.</string>
+    <string name="battery_usage_screen_advance_footer">Mức sử dụng pin và thời gian sử dụng thiết bị không được đo lường trong khi sạc điện thoại.\nThời lượng pin thông thường được tính dựa trên hoạt động của bạn trong 14 ngày qua.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Bật tùy chọn Pin thích ứng</string>

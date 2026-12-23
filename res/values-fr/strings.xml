@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Pertinent</string>
     <string name="battery_advance_info_positive_feedback_type_3">Facile à comprendre</string>
     <string name="battery_advance_info_positive_feedback_type_4">Actions utiles</string>
-    <string name="battery_advance_info_settings_footer">L\'autonomie habituelle de la batterie est calculée en fonction de votre activité sur les 14 derniers jours.\nLes applis système sont des composants logiciels essentiels pour votre Pixel et ne peuvent pas être désactivées. Pour simplifier les résumés, ils n\'incluent que les applis que vous utilisez activement.</string>
+    <string name="battery_advance_info_settings_footer">L\'autonomie habituelle de la batterie est calculée en fonction de votre activité sur les 14 derniers jours.\nLes applis système sont des composants logiciels essentiels pour votre %1$s et ne peuvent pas être désactivées. Pour simplifier les résumés, ils n\'incluent que les applis que vous utilisez activement.</string>
     <string name="battery_advance_info_since_last_full_charge">Résumé depuis la dernière recharge complète</string>
     <string name="battery_advance_info_update_action">Mettre à jour sur le Google Play Store</string>
     <string name="battery_advance_info_version_error">Mettez à jour l\'appli %1$s pour voir le résumé</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Tournez la tête en direction de la flèche</string>
     <string name="face_enrolling_turned_too_far">Tournez un peu moins la tête</string>
     <string name="fast_pair_device_not_found_dialog_title">Échec de la connexion</string>
-    <string name="fast_pair_device_not_found_other_device_description">Rapprochez cet appareil de votre téléphone Pixel et réessayez.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Ouvrez l\'étui pour écouteurs, rapprochez-le de votre téléphone Pixel, puis réessayez.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Rapprochez cet appareil de votre téléphone %1$s et réessayez.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Ouvrez l\'étui pour écouteurs, rapprochez-le de votre téléphone %1$s, puis réessayez.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Configurer l\'empreinte digitale</string>
     <string name="firmware_update_accessory_version_number_title">Micrologiciel d\'accessoire</string>
     <string name="firmware_update_status_category">État du micrologiciel de l\'appareil</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Recherche de mises à jour…</string>
     <string name="software_update_banner_up_to_date">Votre appareil est à jour</string>
     <string name="software_update_banner_update_available">Mises à jour disponibles</string>
-    <string name="software_update_can_be_updated_header">Rendez votre Pixel encore plus performant</string>
+    <string name="software_update_can_be_updated_header">Rendez votre %1$s encore plus performant</string>
     <string name="software_update_detail_indication_1_update_available">1 mise à jour disponible</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d mises à jour disponibles</string>
     <string name="software_update_detail_indication_action_required">Action requise</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Gardez votre Pixel à jour</string>
     <string name="software_update_pending_update_summary">Mise à jour en attente</string>
     <string name="software_update_unknown_state_summary">Réessayez plus tard</string>
-    <string name="software_update_up_to_date_header">Votre Pixel est à jour</string>
+    <string name="software_update_up_to_date_header">Votre %1$s est à jour</string>
     <string name="software_update_up_to_date_summary">À jour</string>
     <string name="software_update_up_to_specific_date_summary">Mise à jour le %1$s</string>
     <string name="software_update_update_available_summary">Mise à jour disponible</string>

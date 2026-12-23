@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Instructif</string>
     <string name="battery_advance_info_positive_feedback_type_3">Facile à comprendre</string>
     <string name="battery_advance_info_positive_feedback_type_4">Actions utiles</string>
-    <string name="battery_advance_info_settings_footer">L\'autonomie habituelle de la pile est calculée en fonction de votre activité des 14 derniers jours.\nLes applis système sont essentielles pour votre Pixel et ne peuvent pas être désactivées. Pour simplifier le processus, les résumés incluent uniquement les applis que vous utilisez activement.</string>
+    <string name="battery_advance_info_settings_footer">L\'autonomie habituelle de la pile est calculée en fonction de votre activité des 14 derniers jours.\nLes applis système sont essentielles pour votre %1$s et ne peuvent pas être désactivées. Pour simplifier le processus, les résumés incluent uniquement les applis que vous utilisez activement.</string>
     <string name="battery_advance_info_since_last_full_charge">Résumé depuis la dernière recharge complète</string>
     <string name="battery_advance_info_update_action">Mettre à jour dans la boutique Google Play Store</string>
     <string name="battery_advance_info_version_error">Mettre à jour l\'appli %1$s pour afficher le résumé</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Tournez votre tête vers la flèche</string>
     <string name="face_enrolling_turned_too_far">Tournez la tête un peu moins</string>
     <string name="fast_pair_device_not_found_dialog_title">Échec de connexion</string>
-    <string name="fast_pair_device_not_found_other_device_description">Rapprochez cet appareil de votre téléphone Pixel, puis réessayez.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Ouvrez l\'étui pour écouteurs et rapprochez-le de votre téléphone Pixel, puis réessayez.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Rapprochez cet appareil de votre téléphone %1$s, puis réessayez.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Ouvrez l\'étui pour écouteurs et rapprochez-le de votre téléphone %1$s, puis réessayez.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Configurer</string>
     <string name="firmware_update_accessory_version_number_title">Micrologiciel de l\'accessoire</string>
     <string name="firmware_update_status_category">État du micrologiciel de l\'appareil</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Recherche de mises à jour en cours…</string>
     <string name="software_update_banner_up_to_date">Votre appareil est à jour</string>
     <string name="software_update_banner_update_available">Mises à jour proposées</string>
-    <string name="software_update_can_be_updated_header">Rendez votre Pixel encore meilleur</string>
+    <string name="software_update_can_be_updated_header">Rendez votre %1$s encore meilleur</string>
     <string name="software_update_detail_indication_1_update_available">1 mise à jour proposée</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d mises à jour proposées</string>
     <string name="software_update_detail_indication_action_required">Action requise</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Gardez votre Pixel à jour</string>
     <string name="software_update_pending_update_summary">Mise à jour en attente</string>
     <string name="software_update_unknown_state_summary">Revenez plus tard</string>
-    <string name="software_update_up_to_date_header">Votre Pixel est à jour</string>
+    <string name="software_update_up_to_date_header">Votre %1$s est à jour</string>
     <string name="software_update_up_to_date_summary">À jour</string>
     <string name="software_update_up_to_specific_date_summary">Mis à jour le %1$s</string>
     <string name="software_update_update_available_summary">Mise à jour proposée</string>

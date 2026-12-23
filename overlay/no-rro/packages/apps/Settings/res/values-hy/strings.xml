@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">Օրինակ՝ Վարդանի Pixel-ը</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">Հպեք՝ դեմքով ապակողպումը կարգավորելու համար</string>
 
@@ -148,7 +145,7 @@
     <string name="battery_advance_info_menu">Մարտկոցի օգտագործման մասին ամփոփագրեր</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">Մարտկոցի օգտագործումը և սարքի օգտագործման ժամանակը չեն չափվում, երբ հեռախոսը լիցքավորվում է։\nՄարտկոցի սովորական աշխատաժամանակը հաշվարկվում է վերջին 14 օրվա ձեր ակտիվության հիման վրա։\nՀամակարգային հավելվածները կարևոր ծրագրեր են Pixel-ի աշխատանքի համար և չեն կարող անջատվել։ Ամփոփագրերում ներառված են միայն այն հավելվածները, որոնք դուք ակտիվորեն օգտագործում եք։</string>
+    <string name="battery_usage_screen_advance_footer">Մարտկոցի օգտագործումը և սարքի օգտագործման ժամանակը չեն չափվում, երբ հեռախոսը լիցքավորվում է։\nՄարտկոցի սովորական աշխատաժամանակը հաշվարկվում է վերջին 14 օրվա ձեր ակտիվության հիման վրա։</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">Միացրեք «Հարմարվող մարտկոց» գործառույթը</string>

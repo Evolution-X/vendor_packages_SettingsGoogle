@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Sisukas</string>
     <string name="battery_advance_info_positive_feedback_type_3">Lihtsasti mõistetav</string>
     <string name="battery_advance_info_positive_feedback_type_4">Kasulikud toimingud</string>
-    <string name="battery_advance_info_settings_footer">Tavapärane aku tööiga arvutatakse teie viimase 14 päeva tegevuse põhjal.\nSüsteemirakendused on teie Pixeli jaoks hädavajalik tarkvara ja neid ei saa välja lülitada. Lihtsustamiseks hõlmavad kokkuvõtted ainult rakendusi, mida aktiivselt kasutate.</string>
+    <string name="battery_advance_info_settings_footer">Tavapärane aku tööiga arvutatakse teie viimase 14 päeva tegevuse põhjal.\nSüsteemirakendused on teie %1$si jaoks hädavajalik tarkvara ja neid ei saa välja lülitada. Lihtsustamiseks hõlmavad kokkuvõtted ainult rakendusi, mida aktiivselt kasutate.</string>
     <string name="battery_advance_info_since_last_full_charge">Kokkuvõte alates viimasest täislaadimisest</string>
     <string name="battery_advance_info_update_action">Värskendage Google Play poes</string>
     <string name="battery_advance_info_version_error">Kokkuvõtte nägemiseks värskendage rakendust %1$s.</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Pöörake oma pead noole suunas</string>
     <string name="face_enrolling_turned_too_far">Pöörake pead veidi vähem</string>
     <string name="fast_pair_device_not_found_dialog_title">Ühendamine ebaõnnestus</string>
-    <string name="fast_pair_device_not_found_other_device_description">Viige see seade Pixeli telefonile lähemale ja proovige uuesti.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Avage kõrvaklappide ümbris, viige see Pixeli telefonile lähemale ja proovige uuesti.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Viige see seade %1$si telefonile lähemale ja proovige uuesti.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Avage kõrvaklappide ümbris, viige see %1$si telefonile lähemale ja proovige uuesti.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Seadista sõrmejälg</string>
     <string name="firmware_update_accessory_version_number_title">Tarviku püsivara</string>
     <string name="firmware_update_status_category">Seadme püsivara olek</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Värskenduste otsimine …</string>
     <string name="software_update_banner_up_to_date">Teie seade on ajakohane</string>
     <string name="software_update_banner_update_available">Värskendused on saadaval</string>
-    <string name="software_update_can_be_updated_header">Muutke oma Pixel veelgi paremaks</string>
+    <string name="software_update_can_be_updated_header">Muutke oma %1$s veelgi paremaks</string>
     <string name="software_update_detail_indication_1_update_available">1 värskendus on saadaval</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Saadaval on %1$d värskendust</string>
     <string name="software_update_detail_indication_action_required">Toiming on vajalik</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Hoidke oma Pixel ajakohasena</string>
     <string name="software_update_pending_update_summary">Ootelolev värskendus</string>
     <string name="software_update_unknown_state_summary">Vaadake hiljem uuesti</string>
-    <string name="software_update_up_to_date_header">Teie Pixel on ajakohane</string>
+    <string name="software_update_up_to_date_header">Teie %1$s on ajakohane</string>
     <string name="software_update_up_to_date_summary">Ajakohane</string>
     <string name="software_update_up_to_specific_date_summary">Värskendati: %1$s</string>
     <string name="software_update_update_available_summary">Värskendus on saadaval</string>

@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">जानकारीमूलक भएकाले</string>
     <string name="battery_advance_info_positive_feedback_type_3">बुझ्न सजिलो भएकाले</string>
     <string name="battery_advance_info_positive_feedback_type_4">उपयोगी कारबाहीहरू गरिएकाले</string>
-    <string name="battery_advance_info_settings_footer">ब्याट्रीको टिक्ने सामान्य अवधि तपाईंले पछिल्ला १४ दिनमा गर्नुभएका गतिविधिहरूका आधारमा गणना गरिन्छ।\nसिस्टम एपहरू तपाईंको Pixel का अत्यावश्यक सफ्टवेयर भएकाले तिनलाई बन्द गर्न मिल्दैन। बुझ्न सजिलो होस् भनेर सारांशमा तपाईंले सक्रिय रूपमा प्रयोग गर्ने एपहरू मात्र समावेश गरिन्छन्।</string>
+    <string name="battery_advance_info_settings_footer">ब्याट्रीको टिक्ने सामान्य अवधि तपाईंले पछिल्ला १४ दिनमा गर्नुभएका गतिविधिहरूका आधारमा गणना गरिन्छ।\nसिस्टम एपहरू तपाईंको %1$s का अत्यावश्यक सफ्टवेयर भएकाले तिनलाई बन्द गर्न मिल्दैन। बुझ्न सजिलो होस् भनेर सारांशमा तपाईंले सक्रिय रूपमा प्रयोग गर्ने एपहरू मात्र समावेश गरिन्छन्।</string>
     <string name="battery_advance_info_since_last_full_charge">पछिल्लो पटक पूरा चार्ज भएदेखिको सारांश</string>
     <string name="battery_advance_info_update_action">Google Play स्टोरमा गई अपडेट गर्नुहोस्</string>
     <string name="battery_advance_info_version_error">सारांश हेर्न %1$s एप अपडेट गर्नुहोस्</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">आफ्नो टाउको तीरतर्फ फर्काउनुहोस्</string>
     <string name="face_enrolling_turned_too_far">टाउको अलि थोरै घुमाउनुहोस्</string>
     <string name="fast_pair_device_not_found_dialog_title">कनेक्ट गर्न सकिएन</string>
-    <string name="fast_pair_device_not_found_other_device_description">यो डिभाइस आफ्नो Pixel फोन नजिकै लैजानुहोस् अनि फेरि प्रयास गर्नुहोस्।</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">इयरबडको केस खोल्नुहोस् र उक्त केस आफ्नो Pixel फोन नजिकै लैजानुहोस् अनि फेरि प्रयास गर्नुहोस्।</string>
+    <string name="fast_pair_device_not_found_other_device_description">यो डिभाइस आफ्नो %1$s फोन नजिकै लैजानुहोस् अनि फेरि प्रयास गर्नुहोस्।</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">इयरबडको केस खोल्नुहोस् र उक्त केस आफ्नो %1$s फोन नजिकै लैजानुहोस् अनि फेरि प्रयास गर्नुहोस्।</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">फिंगरप्रिन्ट सेट अप गर्नुहोस्</string>
     <string name="firmware_update_accessory_version_number_title">एक्सेसरीको फर्मवेयर</string>
     <string name="firmware_update_status_category">डिभाइसको फर्मवेयरको स्थिति</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">अपडेटहरू उपलब्ध भए नभएको कुरा जाँच गरिँदै छ…</string>
     <string name="software_update_banner_up_to_date">तपाईंको डिभाइस अप टू डेट छ</string>
     <string name="software_update_banner_update_available">अपडेटहरू उपलब्ध छन्</string>
-    <string name="software_update_can_be_updated_header">आफ्नो Pixel अझ राम्रो बनाउनुहोस्</string>
+    <string name="software_update_can_be_updated_header">आफ्नो %1$s अझ राम्रो बनाउनुहोस्</string>
     <string name="software_update_detail_indication_1_update_available">एउटा अपडेट उपलब्ध छ</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">%1$d वटा अपडेट उपलब्ध छन्</string>
     <string name="software_update_detail_indication_action_required">कारबाही गर्नु पर्ने हुन्छ</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">आफ्नो Pixel अप टू डेट राख्नुहोस्</string>
     <string name="software_update_pending_update_summary">अपडेट गर्न बाँकी छ</string>
     <string name="software_update_unknown_state_summary">पछि फेरि हेर्नुहोला</string>
-    <string name="software_update_up_to_date_header">तपाईंको Pixel अप टू डेट छ</string>
+    <string name="software_update_up_to_date_header">तपाईंको %1$s अप टू डेट छ</string>
     <string name="software_update_up_to_date_summary">हाल अपडेट गरिनु पर्ने कुनै पनि कुरा छैन</string>
     <string name="software_update_up_to_specific_date_summary">%1$s मा अपडेट गरिएको</string>
     <string name="software_update_update_available_summary">अपडेट उपलब्ध छ</string>

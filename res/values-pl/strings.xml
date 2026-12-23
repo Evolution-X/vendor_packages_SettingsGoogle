@@ -55,7 +55,7 @@
     <string name="battery_advance_info_positive_feedback_type_2">Informacje były przydatne</string>
     <string name="battery_advance_info_positive_feedback_type_3">Informacje były zrozumiałe</string>
     <string name="battery_advance_info_positive_feedback_type_4">Podane działania były pomocne</string>
-    <string name="battery_advance_info_settings_footer">Standardowy czas pracy na baterii jest obliczany na podstawie aktywności z ostatnich 14 dni.\nAplikacje systemowe są oprogramowaniem niezbędnym do działania Pixela i nie można ich wyłączyć. Aby uprościć podsumowanie, uwzględniamy tylko aplikacje, których aktywnie używasz.</string>
+    <string name="battery_advance_info_settings_footer">Standardowy czas pracy na baterii jest obliczany na podstawie aktywności z ostatnich 14 dni.\nAplikacje systemowe są oprogramowaniem niezbędnym do działania %1$sa i nie można ich wyłączyć. Aby uprościć podsumowanie, uwzględniamy tylko aplikacje, których aktywnie używasz.</string>
     <string name="battery_advance_info_since_last_full_charge">Podsumowanie od ostatniego pełnego naładowania</string>
     <string name="battery_advance_info_update_action">Zaktualizuj w Sklepie Google Play</string>
     <string name="battery_advance_info_version_error">Aby zobaczyć podsumowanie, zaktualizuj aplikację %1$s</string>
@@ -262,8 +262,8 @@
     <string name="face_enrolling_turn_head_to_arrow">Obróć głowę w stronę strzałki</string>
     <string name="face_enrolling_turned_too_far">Trochę mniej obróć głowę</string>
     <string name="fast_pair_device_not_found_dialog_title">Nie udało się nawiązać połączenia</string>
-    <string name="fast_pair_device_not_found_other_device_description">Zbliż to urządzenie do telefonu Pixel i spróbuj ponownie.</string>
-    <string name="fast_pair_device_not_found_tws_headphone_description">Otwórz etui na słuchawki i zbliż je do telefonu Pixel, a potem spróbuj ponownie.</string>
+    <string name="fast_pair_device_not_found_other_device_description">Zbliż to urządzenie do telefonu %1$s i spróbuj ponownie.</string>
+    <string name="fast_pair_device_not_found_tws_headphone_description">Otwórz etui na słuchawki i zbliż je do telefonu %1$s, a potem spróbuj ponownie.</string>
     <string name="fingerprint_udfps_enroll_find_sensor_start_button">Ustaw odcisk palca</string>
     <string name="firmware_update_accessory_version_number_title">Oprogramowanie akcesoriów</string>
     <string name="firmware_update_status_category">Stan oprogramowania układowego urządzenia</string>
@@ -426,7 +426,7 @@
     <string name="software_update_banner_checking">Sprawdzam dostępność aktualizacji…</string>
     <string name="software_update_banner_up_to_date">Urządzenie ma aktualną wersję oprogramowania</string>
     <string name="software_update_banner_update_available">Dostępne są aktualizacje</string>
-    <string name="software_update_can_be_updated_header">Ulepsz Pixela</string>
+    <string name="software_update_can_be_updated_header">Ulepsz %1$sa</string>
     <string name="software_update_detail_indication_1_update_available">Dostępna 1 aktualizacja</string>
     <string name="software_update_detail_indication_2_or_more_updates_available">Dostępne aktualizacje: %1$d</string>
     <string name="software_update_detail_indication_action_required">Wymagane działanie</string>
@@ -434,7 +434,7 @@
     <string name="software_update_entry_up_to_date_summary">Zadbaj o aktualność Pixela</string>
     <string name="software_update_pending_update_summary">Czeka na aktualizację</string>
     <string name="software_update_unknown_state_summary">Sprawdź ponownie później</string>
-    <string name="software_update_up_to_date_header">Pixel jest aktualny</string>
+    <string name="software_update_up_to_date_header">%1$s jest aktualny</string>
     <string name="software_update_up_to_date_summary">Aktualny</string>
     <string name="software_update_up_to_specific_date_summary">Zaktualizowano %1$s</string>
     <string name="software_update_update_available_summary">Dostępna aktualizacja</string>

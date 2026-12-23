@@ -62,9 +62,9 @@ class SoftwareUpdateScreen :
 
     override fun getSummary(context: Context): CharSequence =
         if (SystemUpdatePreferenceController.isSystemUpdatable(context)) {
-            context.getString(R.string.software_update_can_be_updated_header)
+            context.getString(R.string.software_update_can_be_updated_header, deviceName)
         } else {
-            context.getString(R.string.software_update_up_to_date_header)
+            context.getString(R.string.software_update_up_to_date_header, deviceName)
         }
 
     override fun getPreferenceHierarchy(

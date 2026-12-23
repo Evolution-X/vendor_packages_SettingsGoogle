@@ -3,9 +3,6 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources>
-    <!-- Hint text shown in owner info edit text [CHAR LIMIT=50] -->
-    <string name="owner_info_settings_edit_text_hint">जैसे, सुधीर का Pixel फ़ोन.</string>
-
     <!-- Message shown in summary field when Face Unlock is not set up. [CHAR LIMIT=54] -->
     <string name="security_settings_face_preference_summary_none">फ़ेस अनलॉक की सुविधा सेट अप करने के लिए टैप करें</string>
 
@@ -157,7 +154,7 @@
     <string name="battery_advance_info_menu">बैटरी खर्च की खास जानकारी</string>
 
     <!-- [CHAR_LIMIT=NONE] Battery usage main screen footer advance content -->
-    <string name="battery_usage_screen_advance_footer">फ़ोन चार्ज होने के दौरान, बैटरी खर्च और स्क्रीन टाइम का आकलन नहीं किया जाता.\nसामान्य बैटरी लाइफ़ का आकलन आपके पिछले 14 दिनों की गतिविधि के आधार पर किया जाता है.\nआपके Pixel के लिए सिस्टम ऐप्लिकेशन ज़रूरी हैं, इसलिए इन्हें बंद नहीं किया जा सकता. आसान शब्दों में कहें, तो खास जानकारी में सिर्फ़ वही ऐप्लिकेशन शामिल किए जाते हैं जिन्हें लगातार इस्तेमाल किया जाता है.</string>
+    <string name="battery_usage_screen_advance_footer">फ़ोन चार्ज होने के दौरान, बैटरी खर्च और स्क्रीन टाइम का आकलन नहीं किया जाता.\nसामान्य बैटरी लाइफ़ का आकलन आपके पिछले 14 दिनों की गतिविधि के आधार पर किया जाता है.</string>
 
     <!-- Summary for the smart battery tip [CHAR LIMIT=NONE] -->
     <string name="battery_tip_smart_battery_summary">ज़रूरत के हिसाब से बैटरी के इस्तेमाल की सुविधा चालू करें</string>

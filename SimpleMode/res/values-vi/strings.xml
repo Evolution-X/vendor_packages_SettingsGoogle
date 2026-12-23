@@ -7,7 +7,7 @@
     <string name="simple_mode_off_summary">Tắt/Đơn giản hoá bố cục màn hình và giúp văn bản dễ đọc hơn</string>
     <string name="simple_mode_on_summary">Bật/Đơn giản hoá bố cục màn hình và giúp văn bản dễ đọc hơn</string>
     <string name="simple_mode_summary">Cải thiện văn bản để dễ đọc hơn, đồng thời đơn giản hoá bố cục và cách điều hướng trên màn hình</string>
-    <string name="simple_mode_suw_description">Để mang đến một thiết kế gọn gàng hơn và giúp người dùng dễ làm quen, Pixel có thể tự động tải các ứng dụng và tiện ích thiết yếu xuống, tối ưu hoá bố cục màn hình, điều chỉnh phông chữ, v.v.</string>
+    <string name="simple_mode_suw_description">Để mang đến một thiết kế gọn gàng hơn và giúp người dùng dễ làm quen, %1$s có thể tự động tải các ứng dụng và tiện ích thiết yếu xuống, tối ưu hoá bố cục màn hình, điều chỉnh phông chữ, v.v.</string>
     <string name="simple_mode_suw_done_button">Xong</string>
     <string name="simple_mode_switch_title">Sử dụng Chế độ xem đơn giản</string>
     <string name="simple_mode_title">Chế độ xem đơn giản</string>
