@@ -13,8 +13,10 @@ object HardwareInfoFeatureProviderGoogleImpl : HardwareInfoFeatureProvider {
     private const val TAG = "HardwareInfoFeatureProviderImpl"
 
     override val manufacturedYear: String?
-        get() =
-            try {
+        get() {
+            // Only Pixel serials have the year in them.
+            if (Build.MANUFACTURER != "Google") return null
+            return try {
                 // The first serial digit is the last digit of the year: 9 is 2019, 0-8 are 2020s.
                 val yearDigit = Integer.valueOf(Build.getSerial().substring(0, 1))
                 ((if (yearDigit >= 9) 2010 else 2020) + yearDigit).toString()
@@ -22,6 +24,7 @@ object HardwareInfoFeatureProviderGoogleImpl : HardwareInfoFeatureProvider {
                 Log.e(TAG, "Could not parse manufactured year from serial.", e)
                 null
             }
+        }
 
     override val countryOfOriginLabel: String = getCountryOfOriginLabel(RegulatoryInfo.getCoo())
 
